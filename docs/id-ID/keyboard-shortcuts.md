@@ -7,7 +7,7 @@ Buka **Control Center → Desktop & Input → Keyboard Shortcuts**, atau jalanka
 
 ## Apa yang dilakukan halaman
 
-**Semua Pintasan** mencari dan mengelompokkan manifes pengikatan tombol aktif. Anda dapat memilih sebuah pengikatan, mengedit kombinasi tombolnya, menangkap kombinasi baru, mengaktifkan atau menonaktifkan pengikatan yang dapat dikonfigurasi, dan mengembalikan semua pintasan dari tindakan pemulihan halaman. Sebuah pintasan harus berisi tombol non-modifier; editor menormalkan nama-nama seperti Super/Win, Ctrl, Alt, Shift, panah, tombol fungsi, dan tombol media. `SUPER + Y` membuka **Pusat Kontrol → Tampilan → Wallpaper**.
+**Semua Pintasan** mencari dan mengelompokkan manifes pengikatan tombol aktif. Anda dapat memilih sebuah pengikatan, mengedit kombinasi tombolnya, menangkap kombinasi baru, mengaktifkan atau menonaktifkan pengikatan yang dapat dikonfigurasi, dan mengembalikan semua pintasan dari tindakan pemulihan halaman. Sebuah pintasan harus berisi tombol non-modifier; editor menormalkan nama-nama seperti Super/Win, Ctrl, Alt, Shift, panah, tombol fungsi, dan tombol media. `SUPER + Y` membuka **ARGVUS Wallpapers**.
 
 Perubahan pintasan resmi disimpan di `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, yang diwakili oleh `/keyboard_shortcuts` dalam model logis; fragmen Hyprland yang dihasilkan ditulis di bawah `~/.config/argvus/data/generated/hypr/`. Pintasan yang dinonaktifkan diwakili oleh `null`. Kunci adalah kunci konfigurasi bahasa Inggris yang stabil, independen dari lokal yang dipilih: ID manifes seperti `window.close` dipetakan ke `close_window`, sementara `window.drag_mouse` dipetakan ke `drag_window__floating_window_only`. Bagian `/hyprland/keybindings` lama dan `keybindings.toml` hanya untuk migrasi. ARGVUS menjadwalkan pemuatan ulang sesi hanya ketika rencana proyeksi melaporkan perubahan nyata.
 
@@ -168,7 +168,7 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 
 | Pintasan | Deskripsi |
 | --- | --- |
-| `SUPER + Y` | Buka wallpaper Pusat Kontrol |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Buka pemilih tema |
 | `SUPER + Shift + A` | Buka pemilih warna aksen |
 | `SUPER + Shift + M` | Buka pemilih mode Lengket/Spasi |

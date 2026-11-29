@@ -6,7 +6,7 @@ description: Finden Sie die Tastenkombinationen, die von der ARGVUS Hyprland-Kon
 
 ## Was die Seite macht
 
-**Alle Tastenkombinationen** durchsucht und gruppiert das aktive Keybinding-Manifest. Sie können eine Bindung auswählen, ihre Tastenkombination bearbeiten, eine neue Kombination erfassen, eine konfigurierbare Bindung aktivieren oder deaktivieren und alle Tastenkombinationen über die Wiederherstellungsaktion der Seite zurücksetzen. Eine Tastenkombination muss eine Nicht-Modifikatortaste enthalten; der Editor normalisiert Namen wie Super/Win, Strg, Alt, Umschalt, Pfeile, Funktionstasten und Medientasten. `SUPER + Y` öffnet **Systemsteuerung → Erscheinungsbild → Hintergrundbilder**.
+**Alle Tastenkombinationen** durchsucht und gruppiert das aktive Keybinding-Manifest. Sie können eine Bindung auswählen, ihre Tastenkombination bearbeiten, eine neue Kombination erfassen, eine konfigurierbare Bindung aktivieren oder deaktivieren und alle Tastenkombinationen über die Wiederherstellungsaktion der Seite zurücksetzen. Eine Tastenkombination muss eine Nicht-Modifikatortaste enthalten; der Editor normalisiert Namen wie Super/Win, Strg, Alt, Umschalt, Pfeile, Funktionstasten und Medientasten. `SUPER + Y` öffnet **ARGVUS Wallpapers**.
 
 Offizielle Tastenkürzeländerungen werden in `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json` gespeichert, dargestellt durch `/keyboard_shortcuts` im logischen Modell; das generierte Hyprland-Fragment wird unter `~/.config/argvus/data/generated/hypr/` geschrieben. Ein deaktiviertes Tastenkürzel wird durch `null` dargestellt. Tasten sind stabile englische Konfigurationsschlüssel, unabhängig von der gewählten Spracheinstellung: Eine Manifest-ID wie `window.close` wird `close_window` zugeordnet, während `window.drag_mouse` `drag_window__floating_window_only` zugeordnet wird. Der alte Abschnitt `/hyprland/keybindings` und `keybindings.toml` sind nur für Migrationen. ARGVUS plant ein Sitzungsneuladen nur, wenn der Projektionsplan eine tatsächliche Änderung meldet.
 
@@ -165,7 +165,7 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 
 | Shortcut | Beschreibung |
 | --- | --- |
-| `SUPER + Y` | Control Center Hintergrundbilder öffnen |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Theme-Auswahl öffnen |
 | `SUPER + Shift + A` | Akzentfarbauswahl öffnen |
 | `SUPER + Shift + M` | Sticky/Spaced-Modus-Auswahl öffnen |

@@ -6,7 +6,7 @@ Ouvrez **Centre de Contrôle → Bureau & Saisie → Raccourcis Clavier**, ou ex
 
 ## Ce que fait la page
 
-**Tous les Raccourcis** recherche et regroupe le manifeste des raccourcis actifs. Vous pouvez sélectionner un raccourci, modifier sa combinaison de touches, capturer une nouvelle combinaison, activer ou désactiver un raccourci configurable et restaurer tous les raccourcis depuis l'action de restauration de la page. Un raccourci doit contenir une touche non-modificatrice ; l'éditeur normalise les noms tels que Super/Win, Ctrl, Alt, Maj, flèches, touches de fonction et touches multimédia. `SUPER + Y` ouvre **Centre de Contrôle → Apparence → Fonds d'Écran**.
+**Tous les Raccourcis** recherche et regroupe le manifeste des raccourcis actifs. Vous pouvez sélectionner un raccourci, modifier sa combinaison de touches, capturer une nouvelle combinaison, activer ou désactiver un raccourci configurable et restaurer tous les raccourcis depuis l'action de restauration de la page. Un raccourci doit contenir une touche non-modificatrice ; l'éditeur normalise les noms tels que Super/Win, Ctrl, Alt, Maj, flèches, touches de fonction et touches multimédia. `SUPER + Y` ouvre **ARGVUS Wallpapers**.
 
 Les changements officiels de raccourcis sont stockés dans `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, représentés par `/keyboard_shortcuts` dans le modèle logique ; le fragment Hyprland généré est écrit sous `~/.config/argvus/data/generated/hypr/`. Un raccourci désactivé est représenté par `null`. Les touches sont des clés de configuration anglaises stables, indépendamment de la langue sélectionnée : un ID de manifeste tel que `window.close` correspond à `close_window`, tandis que `window.drag_mouse` correspond à `drag_window__floating_window_only`. L'ancienne section `/hyprland/keybindings` et `keybindings.toml` sont uniquement destinées à la migration. ARGVUS planifie un rechargement de session uniquement lorsque le plan de projection signale un changement réel.
 
@@ -165,7 +165,7 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 
 | Raccourci | Description |
 | --- | --- |
-| `SUPER + Y` | Ouvrir le Centre de contrôle des fonds d'écran |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Ouvrir le sélecteur de thèmes |
 | `SUPER + Shift + A` | Ouvrir le sélecteur de couleur d’accentuation |
 | `SUPER + Shift + M` | Ouvrir le sélecteur de mode Collé/Espacé |

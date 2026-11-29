@@ -6,7 +6,7 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 
 ## 页面功能
 
-**所有快捷键** 会搜索并分组活动的按键绑定清单。您可以选择一个绑定，编辑其按键组合，捕获一个新的组合，启用或禁用可配置绑定，并通过页面的恢复操作恢复所有快捷键。一个快捷键必须包含一个非修饰键；编辑器会规范化名称，例如 Super/Win、Ctrl、Alt、Shift、方向键、功能键和媒体键。`SUPER + Y` 打开 **控制中心 → 外观 → 壁纸**。
+**所有快捷键** 会搜索并分组活动的按键绑定清单。您可以选择一个绑定，编辑其按键组合，捕获一个新的组合，启用或禁用可配置绑定，并通过页面的恢复操作恢复所有快捷键。一个快捷键必须包含一个非修饰键；编辑器会规范化名称，例如 Super/Win、Ctrl、Alt、Shift、方向键、功能键和媒体键。`SUPER + Y` 打开 **ARGVUS Wallpapers**。
 
 官方快捷键更改存储在 `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json` 中，在逻辑模型中表示为 `/keyboard_shortcuts`；生成的 Hyprland 片段写入 `~/.config/argvus/data/generated/hypr/` 下面。禁用的快捷键表示为 `null`。键是稳定的英文配置键，与所选语言无关：诸如 `window.close` 的清单 ID 映射到 `close_window`，而 `window.drag_mouse` 映射到 `drag_window__floating_window_only`。旧的 `/hyprland/keybindings` 部分和 `keybindings.toml` 仅用于迁移。当投影计划报告实际更改时，ARGVUS 才会安排会话重新加载。
 
@@ -165,7 +165,7 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 
 | 快捷键 | 描述 |
 | --- | --- |
-| `SUPER + Y` | 打开控制中心壁纸 |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | 打开主题选择器 |
 | `SUPER + Shift + A` | 打开强调色选择器 |
 | `SUPER + Shift + M` | 打开黏性/间距模式选择器 |

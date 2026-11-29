@@ -168,7 +168,7 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 
 | شارٹ کٹ | تفصیل |
 | --- | --- |
-| `SUPER + Y` | کنٹرول سینٹر وال پیپر کھولیں |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | تھیم سلیکٹر کھولیں |
 | `SUPER + Shift + A` | نمایاں رنگ کا انتخاب کھولیں |
 | `SUPER + Shift + M` | سٹکی/اسپیسڈ موڈ چنندہ کھولیں |

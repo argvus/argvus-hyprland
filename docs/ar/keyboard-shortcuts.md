@@ -168,7 +168,7 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 
 | الاختصار | الوصف |
 | --- | --- |
-| `SUPER + Y` | فتح خلفيات مركز التحكم |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | فتح محدد الموضوع |
 | `SUPER + Shift + A` | فتح منتقي لون التمييز |
 | `SUPER + Shift + M` | افتح منتقي الوضع الثابت/المتباعد |

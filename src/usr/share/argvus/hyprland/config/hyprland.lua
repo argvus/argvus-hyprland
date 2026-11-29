@@ -1369,7 +1369,7 @@ _argvus_bind(
 )
 
 -- Wallpaper settings ------------------------------------------------------------------------------
-_argvus_bind("appearance.wallpaper", mod .. " + Y", hl.dsp.exec_cmd("argvus --control-center appearance wallpapers"))
+_argvus_bind("appearance.wallpaper", mod .. " + Y", hl.dsp.exec_cmd("argvus wallpapers"))
 
 -- Theme switcher ----------------------------------------------------------------------------------
 _argvus_bind("appearance.theme", mod .. " + SHIFT + T", hl.dsp.exec_cmd("argvus theme-switch"))

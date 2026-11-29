@@ -6,7 +6,7 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 
 ## 페이지 기능
 
-모든 단축키는 활성 키 바인딩 매니페스트를 검색하고 그룹화합니다. 바인딩을 선택하고, 키 조합을 편집하거나, 새로운 조합을 캡처하고, 구성 가능한 바인딩을 활성화 또는 비활성화하며, 페이지의 복원 기능을 사용하여 모든 단축키를 복원할 수 있습니다. 단축키는 하나 이상의 수정 키가 아닌 키를 포함해야 하며, 편집기는 Super/Win, Ctrl, Alt, Shift, 화살표, 기능 키와 미디어 키와 같은 이름을 표준화합니다. `SUPER + Y`는 제어 센터 → 모양 → 바탕화면 배경을 엽니다.
+모든 단축키는 활성 키 바인딩 매니페스트를 검색하고 그룹화합니다. 바인딩을 선택하고, 키 조합을 편집하거나, 새로운 조합을 캡처하고, 구성 가능한 바인딩을 활성화 또는 비활성화하며, 페이지의 복원 기능을 사용하여 모든 단축키를 복원할 수 있습니다. 단축키는 하나 이상의 수정 키가 아닌 키를 포함해야 하며, 편집기는 Super/Win, Ctrl, Alt, Shift, 화살표, 기능 키와 미디어 키와 같은 이름을 표준화합니다. `SUPER + Y`는 ARGVUS Wallpapers을 엽니다.
 
 공식 단축키 변경 사항은 `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`에 저장되며, 논리 모델에서는 `/keyboard_shortcuts`로 표시됩니다; 생성된 Hyprland 조각은 `~/.config/argvus/data/generated/hypr/` 아래에 기록됩니다. 비활성화된 단축키는 `null`로 표시됩니다. 키는 선택한 로케일과 상관없이 안정적인 영어 구성 키입니다: `window.close`와 같은 매니페스트 ID는 `close_window`에 매핑되며, `window.drag_mouse`는 `drag_window__floating_window_only`에 매핑됩니다. 오래된 `/hyprland/keybindings` 섹션과 `keybindings.toml`는 마이그레이션 전용입니다. ARGVUS는 프로젝션 계획이 실제 변경 사항을 보고할 때만 세션 재로드를 예약합니다.
 
@@ -165,7 +165,7 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 
 | 바로 가기 | 설명 |
 | --- | --- |
-| `SUPER + Y` | 제어 센터 배경화면 열기 |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | 테마 선택기 열기 |
 | `SUPER + Shift + A` | 강조 색상 선택기 열기 |
 | `SUPER + Shift + M` | 스티키/스페이스 모드 선택기 열기 |

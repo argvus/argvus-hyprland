@@ -7,7 +7,7 @@ description: ARGVUS Hyprland yapılandırması tarafından sağlanan kısayollar
 
 ## Sayfanın yaptığı şey
 
-**Tüm Kısayollar** aktif tuş atama manifestosunu arar ve gruplar. Bir atamayı seçebilir, tuş kombinasyonunu düzenleyebilir, yeni bir kombinasyon yakalayabilir, yapılandırılabilir bir atamayı etkinleştirebilir veya devre dışı bırakabilir ve sayfanın geri yükleme işlemiyle tüm kısayolları geri yükleyebilirsiniz. Bir kısayol, değiştirici olmayan bir tuş içermelidir; editör Super/Win, Ctrl, Alt, Shift, ok tuşları, fonksiyon tuşları ve medya tuşları gibi isimleri normalleştirir. `SUPER + Y` **Kontrol Merkezi → Görünüm → Duvar Kağıtları** öğesini açar.
+**Tüm Kısayollar** aktif tuş atama manifestosunu arar ve gruplar. Bir atamayı seçebilir, tuş kombinasyonunu düzenleyebilir, yeni bir kombinasyon yakalayabilir, yapılandırılabilir bir atamayı etkinleştirebilir veya devre dışı bırakabilir ve sayfanın geri yükleme işlemiyle tüm kısayolları geri yükleyebilirsiniz. Bir kısayol, değiştirici olmayan bir tuş içermelidir; editör Super/Win, Ctrl, Alt, Shift, ok tuşları, fonksiyon tuşları ve medya tuşları gibi isimleri normalleştirir. `SUPER + Y` **ARGVUS Wallpapers** öğesini açar.
 
 Resmî kısayol değişiklikleri `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json` içinde saklanır, mantıksal modelde `/keyboard_shortcuts` ile temsil edilir; oluşturulan Hyprland parçası `~/.config/argvus/data/generated/hypr/` altında yazılır. Devre dışı bırakılmış bir kısayol `null` ile temsil edilir. Tuşlar, seçilen yerel ayardan bağımsız olarak sabit İngilizce yapılandırma tuşlarıdır: `window.close` gibi bir manifest ID, `close_window` ile eşleştirilirken, `window.drag_mouse` `drag_window__floating_window_only` ile eşleştirilir. Eski `/hyprland/keybindings` bölümü ve `keybindings.toml` yalnızca geçiş içindir. ARGVUS, yalnızca projeksiyon planı gerçek bir değişiklik bildirdiğinde bir oturum yeniden yüklemesini planlar.
 
@@ -168,7 +168,7 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 
 | Kısayol | Açıklama |
 | --- | --- |
-| `SUPER + Y` | Kontrol Merkezi duvar kağıtlarını açın |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Tema seçiciyi aç |
 | `SUPER + Shift + A` | Vurgu rengi seçicisini aç |
 | `SUPER + Shift + M` | Yapışkan/Aralıklı mod seçiciyi aç |

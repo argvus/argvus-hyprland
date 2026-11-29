@@ -7,7 +7,7 @@ Open **Control Center → Desktop & Input → Keyboard Shortcuts**, or run `argv
 
 ## What the page does
 
-**All Shortcuts** searches and groups the active keybinding manifest. You can select a binding, edit its key combination, capture a new combination, enable or disable a configurable binding and restore all shortcuts from the page's restore action. A shortcut must contain a non-modifier key; the editor normalizes names such as Super/Win, Ctrl, Alt, Shift, arrows, function keys and media keys. `SUPER + Y` opens **Control Center → Appearance → Wallpapers**.
+**All Shortcuts** searches and groups the active keybinding manifest. You can select a binding, edit its key combination, capture a new combination, enable or disable a configurable binding and restore all shortcuts from the page's restore action. A shortcut must contain a non-modifier key; the editor normalizes names such as Super/Win, Ctrl, Alt, Shift, arrows, function keys and media keys. `SUPER + Y` opens **ARGVUS Wallpapers**.
 
 Official shortcut changes are stored in `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, represented by `/keyboard_shortcuts` in the logical model; the generated Hyprland fragment is written below `~/.config/argvus/data/generated/hypr/`. A disabled shortcut is represented by `null`. Keys are stable English config keys, independent of the selected locale: a manifest ID such as `window.close` maps to `close_window`, while `window.drag_mouse` maps to `drag_window__floating_window_only`. The old `/hyprland/keybindings` section and `keybindings.toml` are migration-only. ARGVUS schedules a session reload only when the projection plan reports a real change.
 
@@ -168,7 +168,7 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 
 | Shortcut | Description |
 | --- | --- |
-| `SUPER + Y` | Open Control Center wallpapers |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Open theme selector |
 | `SUPER + Shift + A` | Open accent color picker |
 | `SUPER + Shift + M` | Open Sticky/Spaced mode picker |

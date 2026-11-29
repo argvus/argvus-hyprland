@@ -7,7 +7,7 @@ Mở **Trung tâm điều khiển → Màn hình & Nhập → Phím tắt bàn p
 
 ## Trang này làm gì
 
-**Tất cả Phím tắt** tìm kiếm và nhóm các biểu mẫu phím tắt đang hoạt động. Bạn có thể chọn một phím tắt, chỉnh sửa tổ hợp phím của nó, ghi lại tổ hợp mới, bật hoặc tắt một phím tắt có thể cấu hình và khôi phục tất cả các phím tắt từ hành động khôi phục của trang. Một phím tắt phải chứa ít nhất một phím không phải phím sửa đổi; trình chỉnh sửa chuẩn hóa các tên như Super/Win, Ctrl, Alt, Shift, các phím mũi tên, phím chức năng và phím phương tiện. `SUPER + Y` mở **Trung Tâm Điều Khiển → Giao Diện → Hình nền**.
+**Tất cả Phím tắt** tìm kiếm và nhóm các biểu mẫu phím tắt đang hoạt động. Bạn có thể chọn một phím tắt, chỉnh sửa tổ hợp phím của nó, ghi lại tổ hợp mới, bật hoặc tắt một phím tắt có thể cấu hình và khôi phục tất cả các phím tắt từ hành động khôi phục của trang. Một phím tắt phải chứa ít nhất một phím không phải phím sửa đổi; trình chỉnh sửa chuẩn hóa các tên như Super/Win, Ctrl, Alt, Shift, các phím mũi tên, phím chức năng và phím phương tiện. `SUPER + Y` mở **ARGVUS Wallpapers**.
 
 Các phím tắt chính thức được lưu trữ trong `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, được đại diện bởi `/keyboard_shortcuts` trong mô hình logic; đoạn Hyprland được tạo ra được ghi bên dưới `~/.config/argvus/data/generated/hypr/`. Một phím tắt bị vô hiệu hóa được đại diện bởi `null`. Các phím là các phím cấu hình tiếng Anh ổn định, độc lập với ngôn ngữ được chọn: một ID manifest như `window.close` ánh xạ đến `close_window`, trong khi `window.drag_mouse` ánh xạ đến `drag_window__floating_window_only`. Phần `/hyprland/keybindings` cũ và `keybindings.toml` chỉ dành cho di cư. ARGVUS lên lịch nạp lại phiên chỉ khi kế hoạch chiếu báo cáo một thay đổi thực sự.
 
@@ -166,7 +166,7 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 
 | Phím tắt | Mô tả |
 | --- | --- |
-| `SUPER + Y` | Hình nền Trung tâm điều khiển mở |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Mở bộ chọn chủ đề |
 | `SUPER + Shift + A` | Mở bộ chọn màu nhấn |
 | `SUPER + Shift + M` | Mở bộ chọn chế độ Chú ý/Dải cách |

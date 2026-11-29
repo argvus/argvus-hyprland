@@ -7,7 +7,7 @@ Abra **Control Center → Desktop e entrada → Atalhos de Teclado**, ou execute
 
 ## O que a página faz
 
-**Todos os atalhos** busca e agrupa o manifesto de atalhos ativo. Você pode selecionar um atalho, editar sua combinação, capturar uma nova combinação, ativar ou desativar um atalho configurável e restaurar todos os atalhos pela ação de restauração da página. Um atalho precisa conter uma tecla que não seja apenas modificador; o editor normaliza nomes como Super/Win, Ctrl, Alt, Shift, setas, teclas de função e teclas multimídia. `SUPER + Y` abre **Control Center → Appearance → Wallpapers**.
+**Todos os atalhos** busca e agrupa o manifesto de atalhos ativo. Você pode selecionar um atalho, editar sua combinação, capturar uma nova combinação, ativar ou desativar um atalho configurável e restaurar todos os atalhos pela ação de restauração da página. Um atalho precisa conter uma tecla que não seja apenas modificador; o editor normaliza nomes como Super/Win, Ctrl, Alt, Shift, setas, teclas de função e teclas multimídia. `SUPER + Y` abre **ARGVUS Wallpapers**.
 
 As alterações de atalhos oficiais são salvas em `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, representadas por `/keyboard_shortcuts` no modelo lógico; o fragmento Hyprland gerado fica em `~/.config/argvus/data/generated/hypr/`. Um atalho desativado é representado por `null`. As chaves são estáveis, em inglês e independentes do locale: um ID como `window.close` vira `close_window`, enquanto `window.drag_mouse` vira `drag_window__floating_window_only`. A seção antiga `/hyprland/keybindings` e `keybindings.toml` servem apenas como fontes de migração. O ARGVUS agenda reload da sessão somente quando o plano de projeção informa uma mudança real.
 
@@ -168,7 +168,7 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 
 | Atalho | Descrição |
 | --- | --- |
-| `SUPER + Y` | Abre os wallpapers do Control Center |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Abre o seletor de temas |
 | `SUPER + Shift + A` | Abre o seletor de cor de destaque |
 | `SUPER + Shift + M` | Abre o seletor de modo Sticky/Spaced |

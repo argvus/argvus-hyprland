@@ -6,7 +6,7 @@ Apri **Centro di Controllo → Desktop & Input → Scorciatoie da Tastiera**, op
 
 ## Cosa fa la pagina
 
-**Tutte le Scorciatoie** cerca e raggruppa il manifesto dei tasti attivi. Puoi selezionare un collegamento, modificare la sua combinazione di tasti, acquisire una nuova combinazione, abilitare o disabilitare un collegamento configurabile e ripristinare tutte le scorciatoie dall'azione di ripristino della pagina. Una scorciatoia deve contenere un tasto non modificatore; l'editor normalizza nomi come Super/Win, Ctrl, Alt, Shift, frecce, tasti funzione e tasti multimediali. `SUPER + Y` apre **Centro di Controllo → Aspetto → Sfondi**.
+**Tutte le Scorciatoie** cerca e raggruppa il manifesto dei tasti attivi. Puoi selezionare un collegamento, modificare la sua combinazione di tasti, acquisire una nuova combinazione, abilitare o disabilitare un collegamento configurabile e ripristinare tutte le scorciatoie dall'azione di ripristino della pagina. Una scorciatoia deve contenere un tasto non modificatore; l'editor normalizza nomi come Super/Win, Ctrl, Alt, Shift, frecce, tasti funzione e tasti multimediali. `SUPER + Y` apre **ARGVUS Wallpapers**.
 
 Le modifiche ufficiali alle scorciatoie sono memorizzate in `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, rappresentate da `/keyboard_shortcuts` nel modello logico; il frammento generato di Hyprland viene scritto sotto `~/.config/argvus/data/generated/hypr/`. Una scorciatoia disabilitata è rappresentata da `null`. I tasti sono chiavi di configurazione inglesi stabili, indipendenti dalla lingua selezionata: un ID del manifesto come `window.close` mappa su `close_window`, mentre `window.drag_mouse` mappa su `drag_window__floating_window_only`. La vecchia sezione `/hyprland/keybindings` e `keybindings.toml` sono solo per la migrazione. ARGVUS programma un ricaricamento della sessione solo quando il piano di proiezione segnala un cambiamento reale.
 
@@ -165,7 +165,7 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 
 | Scorciatoia | Descrizione |
 | --- | --- |
-| `SUPER + Y` | Apri i wallpaper del Centro di Controllo |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Apri il selettore di temi |
 | `SUPER + Shift + A` | Apri il selettore del colore di accento |
 | `SUPER + Shift + M` | Apri il selettore modalità Sticky/Spaced |

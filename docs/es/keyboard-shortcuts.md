@@ -6,7 +6,7 @@ Abre **Centro de Control → Escritorio y Entrada → Atajos de Teclado**, o eje
 
 ## Qué hace la página
 
-**Todos los Atajos** busca y agrupa el manifiesto de teclas activas. Puedes seleccionar un atajo, editar su combinación de teclas, capturar una nueva combinación, habilitar o deshabilitar un atajo configurable y restaurar todos los atajos desde la acción de restaurar de la página. Un atajo debe contener una tecla que no sea modificadora; el editor normaliza nombres como Super/Win, Ctrl, Alt, Shift, flechas, teclas de función y teclas de medios. `SUPER + Y` abre **Centro de Control → Apariencia → Fondos de Pantalla**.
+**Todos los Atajos** busca y agrupa el manifiesto de teclas activas. Puedes seleccionar un atajo, editar su combinación de teclas, capturar una nueva combinación, habilitar o deshabilitar un atajo configurable y restaurar todos los atajos desde la acción de restaurar de la página. Un atajo debe contener una tecla que no sea modificadora; el editor normaliza nombres como Super/Win, Ctrl, Alt, Shift, flechas, teclas de función y teclas de medios. `SUPER + Y` abre **ARGVUS Wallpapers**.
 
 Los cambios oficiales de atajos se almacenan en `$XDG_CONFIG_HOME/argvus/config/keyboard_shortcuts.json`, representados por `/keyboard_shortcuts` en el modelo lógico; el fragmento generado de Hyprland se escribe debajo de `~/.config/argvus/data/generated/hypr/`. Un atajo deshabilitado se representa por `null`. Las claves son claves de configuración estables en inglés, independientes de la localidad seleccionada: un ID de manifiesto como `window.close` se asigna a `close_window`, mientras que `window.drag_mouse` se asigna a `drag_window__floating_window_only`. La antigua sección `/hyprland/keybindings` y `keybindings.toml` son solo para migración. ARGVUS programa una recarga de sesión solo cuando el plan de proyección informa un cambio real.
 
@@ -165,7 +165,7 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 
 | Atajo | Descripción |
 | --- | --- |
-| `SUPER + Y` | Abrir fondos de pantalla del Centro de Control |
+| `SUPER + Y` | ARGVUS Wallpapers |
 | `SUPER + Shift + T` | Abrir selector de temas |
 | `SUPER + Shift + A` | Abrir el selector de color de énfasis |
 | `SUPER + Shift + M` | Abrir selector de modo Fijo/Espaciado |
