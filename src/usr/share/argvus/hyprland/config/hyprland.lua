@@ -1201,8 +1201,9 @@ hl.layer_rule({ match = { namespace = "argvus-lifecycle(-shield)?" }, no_anim = 
 -- The color picker is a layer surface; keep it immediate even when window animations are enabled.
 hl.layer_rule({ match = { namespace = "hyprpicker" }, no_anim = true })
 
--- Fade both selectors while keeping the color picker immediate.
+-- Fade the selectors while keeping the color picker immediate.
 hl.layer_rule({ match = { namespace = "argvus-theme-selector" }, animation = "fade" })
+hl.layer_rule({ match = { namespace = "argvus-wallpapers" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-layout-mode-selector" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-keybindings" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-emoji" }, animation = "fade" })

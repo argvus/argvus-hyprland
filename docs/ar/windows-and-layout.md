@@ -58,6 +58,8 @@ description:                        .ARGVUS ﻲﻓ ﺕﺎﺣﻮﻠﻟﺍ ﺔﺣ�
 
  argvus-clock-alarm  1399 × 920  SUPER + SHIFT + Space  `argvus-config`  `SUPER + SHIFT + Space`  `1399 × 920`  `argvus-clock-alarm` `hyprpicker`، ﻊﻣ ﺡﻮﺘﻔﻤﻟﺍ `SUPER + P`، ﺕﺎﻣﻮﺳﺭ ﻡﺪﺨﺘﺴﻳ ﻻ﻿ Hyprland ﺔﻣﺎﻌ
 
+يظهر ARGVUS Wallpapers تدريجيًا عند فتحه.
+
 ###                             ﺕﺎﻴﺠﻣﺮﺒﻟﺍ ﺮﻳﻮﻄﺗ ﺕﺎﺌﻴﺑﻭ ﺕﺎﺤﻔﺼﺘﻤﻠﻟ ﻞﻤﻌﻟﺍ ﺔﺣﺎﺴﻣ ﻊﻳﺯﻮﺗ
 
 ```sh

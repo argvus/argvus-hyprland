@@ -56,6 +56,8 @@ Le Panneau de Contrôle utilise une surface de couche plein écran pendant que s
 
 `hyprpicker`, ouvert avec `SUPER + P`, n'utilise pas les animations de calque de Hyprland. Les sélecteurs de thème et de disposition utilisent un fondu à l'ouverture et à la fermeture. Les autres animations continuent à suivre les paramètres globaux.
 
+ARGVUS Wallpapers s’ouvre avec un fondu.
+
 ### Placement des espaces de travail pour les navigateurs et les IDE
 
 Aucune règle de fenêtre n'est définie par défaut sur une installation vierge. Vous pouvez ajouter vos propres règles de placement d'espace de travail par application sous `hyprland.window_rules` dans `argvus-config`, par exemple :

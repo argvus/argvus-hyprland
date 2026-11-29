@@ -56,6 +56,8 @@ ARGVUS는 타일 및 플로팅 창 배치를 위해 Hyprland를 사용합니다.
 
 `hyprpicker`은 `SUPER + P`와 함께 열렸을 때 Hyprland 애니메이션을 사용하지 않습니다. 이 예외는 색상 선택기에만 영향을 미치며, 다른 애니메이션은 계속 전역 설정을 따릅니다.
 
+ARGVUS Wallpapers는 열릴 때 페이드 인 효과를 사용합니다.
+
 ### 브라우저 및 IDE를 위한 작업 공간 배치
 
 새 설치에서는 기본적으로 창 규칙이 정의되어 있지 않습니다. 예를 들어, argvus-config의 `hyprland.window_rules` 아래에서 애플리케이션별 작업 공간 배치 규칙을 추가할 수 있습니다:

@@ -57,6 +57,8 @@ Panel Kontrol menggunakan permukaan lapisan layar penuh saat modalnya terbuka. A
 
 `hyprpicker`, dibuka dengan `SUPER + P`, tidak menggunakan animasi Hyprland. Pengecualian ini hanya memengaruhi pemilih warna; animasi lain tetap mengikuti pengaturan global.
 
+ARGVUS Wallpapers muncul dengan efek pudar saat dibuka.
+
 ### Penempatan workspace untuk browser dan IDE
 
 Tidak ada aturan jendela yang ditentukan secara default pada instalasi baru. Anda dapat menambahkan aturan penempatan workspace per-aplikasi sendiri di bawah `hyprland.window_rules` dalam `argvus-config`, misalnya:

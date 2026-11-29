@@ -56,6 +56,8 @@ Il Pannello di Controllo utilizza una superficie layer a schermo intero mentre i
 
 `hyprpicker`, aperto con `SUPER + P`, non utilizza le animazioni di Hyprland. Questa eccezione riguarda solo il selettore di colori; le altre animazioni continuano a seguire le impostazioni globali.
 
+ARGVUS Wallpapers si apre con una dissolvenza.
+
 ### Posizionamento dello spazio di lavoro per browser e IDE
 
 Nessuna regola per le finestre è definita di default su un'installazione fresca. Puoi aggiungere le tue regole di posizionamento dello spazio di lavoro per applicazione sotto `hyprland.window_rules` in `argvus-config`, per esempio:

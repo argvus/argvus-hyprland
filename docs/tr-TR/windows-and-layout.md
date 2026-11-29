@@ -57,6 +57,8 @@ Kontrol Paneli, modali açıkken tam ekran katman yüzeyi kullanır. Paketlenmi�
 
 `hyprpicker`, `SUPER + P` ile açıldığında, Hyprland animasyonlarını kullanmaz. Bu istisna yalnızca renk seçiciyi etkiler; diğer animasyonlar küresel ayarları takip etmeye devam eder.
 
+ARGVUS Wallpapers açılırken yavaşça görünür.
+
 ### Tarayıcılar ve IDE'ler için çalışma alanı yerleşimi
 
 Temiz bir kurulumda varsayılan olarak pencere kuralları tanımlanmamıştır. Kendi uygulama başına çalışma alanı yerleştirme kurallarınızı argvus-config altında `hyprland.window_rules` içinde ekleyebilirsiniz, örneğin:

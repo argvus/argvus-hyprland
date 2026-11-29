@@ -56,6 +56,8 @@ Das Kontrollpanel verwendet eine Layer-Oberfläche im Vollbildmodus, während se
 
 `hyprpicker`, geöffnet mit `SUPER + P`, verwendet keine Hyprland-Animationen. Diese Ausnahme betrifft nur den Farbwähler; andere Animationen folgen weiterhin den globalen Einstellungen.
 
+ARGVUS Wallpapers wird beim Öffnen eingeblendet.
+
 ### Arbeitsbereichsplatzierung für Browser und IDEs
 
 Es sind standardmäßig keine Fensterregeln auf einer frischen Installation definiert. Sie können Ihre eigenen Anwendungs-spezifischen Arbeitsbereichsplatzierungsregeln unter `hyprland.window_rules` in `argvus-config` hinzufügen, zum Beispiel:

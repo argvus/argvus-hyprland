@@ -58,6 +58,8 @@ O Control Panel usa uma superfície layer-shell em ecrã cheia enquanto o modal 
 
 O `hyprpicker`, aberto por `SUPER + P`, não usa animação do Hyprland. Essa exceção afeta apenas o seletor de cores; as demais animações continuam seguindo as definições globais.
 
+O ARGVUS Wallpapers abre com um efeito de fade.
+
 ### Posicionamento de workspace para navegadores e IDEs
 
 Nenhuma regra de janela é definida por padrão em uma instalação nova. Você pode adicionar suas próprias regras de posicionamento por aplicação em `hyprland.window_rules` no `argvus-config`, por exemplo:

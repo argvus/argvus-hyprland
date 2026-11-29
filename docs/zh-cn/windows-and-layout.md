@@ -57,6 +57,8 @@ Hyprland 会在活动工作区安排平铺窗口。ARGVUS 也支持浮动实用�
 
 `hyprpicker` 与 `SUPER + P` 一起打开时，不使用 Hyprland 动画。此例外仅影响颜色选择器；其他动画继续遵循全局设置。
 
+ARGVUS Wallpapers 打开时会淡入。
+
 ### 浏览器和 IDE 的工作区放置
 
 在全新安装的系统上默认没有定义任何窗口规则。您可以在 argvus-config 下的 `hyprland.window_rules` 为每个应用程序添加自己的工作区放置规则，例如：

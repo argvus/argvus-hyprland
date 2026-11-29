@@ -58,6 +58,8 @@ The Control Panel uses a full-monitor layer surface while its modal is open. The
 
 `hyprpicker`, opened with `SUPER + P`, does not use Hyprland layer animations. The theme and layout selectors use a fade animation when they open and close. Other animations continue to follow the global settings.
 
+ARGVUS Wallpapers fades in when opened.
+
 ### Workspace placement for browsers and IDEs
 
 No window rules are defined by default on a fresh install. You can add your own per-application workspace placement rules under `hyprland.window_rules` in `argvus-config`, for example:

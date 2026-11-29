@@ -57,6 +57,8 @@ Bảng điều khiển sử dụng một bề mặt lớp toàn màn hình khi h
 
 `hyprpicker`, mở bằng `SUPER + P`, không sử dụng các hiệu ứng hoạt hình Hyprland. Ngoại lệ này chỉ ảnh hưởng đến công cụ chọn màu; các hiệu ứng hoạt hình khác vẫn tiếp tục theo cài đặt toàn cục.
 
+ARGVUS Wallpapers hiện dần khi mở.
+
 ### Vị trí không gian làm việc cho trình duyệt và IDE
 
 Không có quy tắc cửa sổ nào được định nghĩa theo mặc định trên một cài đặt mới. Bạn có thể thêm các quy tắc đặt vị trí không gian làm việc theo ứng dụng của riêng bạn dưới `hyprland.window_rules` trong `argvus-config`, ví dụ:
