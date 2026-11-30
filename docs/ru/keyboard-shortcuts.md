@@ -156,7 +156,7 @@ description: Найдите сочетания клавиш, предостав�
 | --- | --- |
 | `SUPER + ,` | Открыть/Закрыть панель уведомлений |
 | `Middle mouse button (mouse:274)` | Открыть/Закрыть панель уведомлений |
-| `SUPER + Backspace` | Переключить Taskbar сверху |
+| `SUPER + Backspace` | Показать/скрыть панель задач (затухание); в режиме Floating Windows также ARGVUS Dock |
 | `SUPER + Shift + W` | ARGVUS Погода (`argvus weather-location`) |
 | `SUPER + ALT + Up Arrow` | Переместить панель задач вверх |
 | `SUPER + ALT + Down Arrow` | Переместить панель задач вниз |

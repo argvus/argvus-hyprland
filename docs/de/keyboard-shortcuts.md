@@ -156,7 +156,7 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 | --- | --- |
 | `SUPER + ,` | Benachrichtigungsleiste öffnen/schließen |
 | `Middle mouse button (mouse:274)` | Benachrichtigungsleiste öffnen/schließen |
-| `SUPER + Backspace` | Taskbar oben umschalten |
+| `SUPER + Backspace` | Taskleiste ein-/ausblenden (Fade); im Floating-Modus auch das ARGVUS Dock |
 | `SUPER + Shift + W` | ARGVUS Wetter (`argvus weather-location`) |
 | `SUPER + ALT + Up Arrow` | Taskleiste nach oben verschieben |
 | `SUPER + ALT + Down Arrow` | Taskleiste nach unten verschieben |

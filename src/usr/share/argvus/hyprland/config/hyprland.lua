@@ -1212,6 +1212,10 @@ hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade
 hl.layer_rule({ match = { namespace = "argvus-weather" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, animation = "fade" })
 
+-- The Shell fades the taskbar itself when SUPER + Backspace toggles it, so the
+-- compositor must map and unmap the surface without a layer animation.
+hl.layer_rule({ match = { namespace = "^argvus-taskbar(-visual)?$" }, no_anim = true })
+
 -- Window Rules  -----------------------------------------------------------------------------------
 -- Transparency is a client-side contract: any surface that wants the wallpaper
 -- visible behind it renders its own background with alpha from the

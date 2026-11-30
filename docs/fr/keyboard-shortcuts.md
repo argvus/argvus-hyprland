@@ -156,7 +156,7 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 | --- | --- |
 | `SUPER + ,` | Ouvrir/Fermer la barre latérale de notifications |
 | `Middle mouse button (mouse:274)` | Ouvrir/Fermer la barre latérale de notifications |
-| `SUPER + Backspace` | Basculer la Taskbar en haut |
+| `SUPER + Backspace` | Afficher/masquer la barre des tâches (fondu) ; en Floating Windows également le Dock ARGVUS |
 | `SUPER + Shift + W` | ARGVUS Météo (`argvus weather-location`) |
 | `SUPER + ALT + Up Arrow` | Déplacer la barre des tâches en haut |
 | `SUPER + ALT + Down Arrow` | Déplacer la barre des tâches en bas |

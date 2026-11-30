@@ -1,1 +1,2 @@
 SUPER + ALT + D    ARGVUS Dock
+SUPER + Backspace  Show/hide taskbar (fade) and Dock (Floating Windows)
