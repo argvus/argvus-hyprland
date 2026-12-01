@@ -1178,7 +1178,6 @@ if _blur_enabled then
     hl.layer_rule({ match = { namespace = "argvus-keybindings" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-emoji" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-clipboard" }, blur = true, ignore_alpha = 0.01 })
-    hl.layer_rule({ match = { namespace = "argvus-password-generator" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-weather" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, blur = true })
@@ -1209,7 +1208,6 @@ hl.layer_rule({ match = { namespace = "argvus-layout-mode-selector" }, animation
 hl.layer_rule({ match = { namespace = "argvus-keybindings" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-emoji" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-clipboard" }, animation = "fade" })
-hl.layer_rule({ match = { namespace = "argvus-password-generator" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-weather" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, animation = "fade" })
@@ -1303,6 +1301,12 @@ hl.window_rule({
   maximize = false,
   center = true,
   size = "1380 840",
+})
+hl.window_rule({
+  match = { class = "argvus-password-generator" },
+  float = true,
+  center = true,
+  size = "720 480",
 })
 hl.window_rule({
   match = { class = "argvus-game-snake" },
