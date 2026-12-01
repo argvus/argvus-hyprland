@@ -232,3 +232,9 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 **ARGVUS کلپ بورڈ** · `argvus clipboard` · `Super + H` · `↑` `↓` (نیویگیٹ کریں) · `/` (تلاش کریں) · `Enter` (کاپی کریں) · `Delete` (تاریخ صاف کریں) · `Esc` (بند کریں)
 
 **ARGVUS Dock** · **Super+Alt+D** · ڈاک دکھائیں اور فوکس کریں
+
+## ARGVUS پاس ورڈ جنریٹر
+
+**ARGVUS پاس ورڈ جنریٹر** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → نقل و حمل اور اندراج → فوری ردِعمل → تمام مختصر

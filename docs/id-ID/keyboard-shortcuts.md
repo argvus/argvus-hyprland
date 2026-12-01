@@ -230,3 +230,9 @@ Peluncur utama memakai Quickshell/QML dan mesin Rust lokal untuk aplikasi, jende
 **ARGVUS Papan klip** · `argvus clipboard` · `Super + H` · `↑` `↓` (Navigasi) · `/` (Cari) · `Enter` (Salin) · `Delete` (Hapus riwayat) · `Esc` (Tutup)
 
 **ARGVUS Dock** · **Super+Alt+D** · Tampilkan dan fokuskan Dock
+
+## ARGVUS Pembuat Kata Sandi
+
+**ARGVUS Pembuat Kata Sandi** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → & Masukan Desktop → Jalan Pintas Papan Ketik → Semua Jalan Pintas

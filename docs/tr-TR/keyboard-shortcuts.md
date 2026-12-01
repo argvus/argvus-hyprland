@@ -230,3 +230,9 @@ Ana başlatıcı Quickshell/QML ve yerel Rust arama motoruyla uygulama, pencere,
 **ARGVUS Pano** · `argvus clipboard` · `Super + H` · `↑` `↓` (Gezin) · `/` (Ara) · `Enter` (Kopyala) · `Delete` (Geçmişi temizle) · `Esc` (Kapat)
 
 **ARGVUS Dock** · **Super+Alt+D** · Dock’u göster ve odakla
+
+## ARGVUS Parola Üretici
+
+**ARGVUS Parola Üretici** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Masaüstü & Access → Finger Shortcuts → all_shortcuts

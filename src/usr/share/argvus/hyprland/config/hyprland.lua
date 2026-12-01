@@ -1178,6 +1178,7 @@ if _blur_enabled then
     hl.layer_rule({ match = { namespace = "argvus-keybindings" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-emoji" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-clipboard" }, blur = true, ignore_alpha = 0.01 })
+    hl.layer_rule({ match = { namespace = "argvus-password-generator" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-weather" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, blur = true })
@@ -1208,6 +1209,7 @@ hl.layer_rule({ match = { namespace = "argvus-layout-mode-selector" }, animation
 hl.layer_rule({ match = { namespace = "argvus-keybindings" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-emoji" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-clipboard" }, animation = "fade" })
+hl.layer_rule({ match = { namespace = "argvus-password-generator" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-weather" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, animation = "fade" })
@@ -1637,6 +1639,7 @@ _argvus_bind("record.stop", mod .. " + SHIFT + G", hl.dsp.exec_cmd("argvus hypr-
 
 -- Clipboard history -------------------------------------------------------------------------------
 _argvus_bind("system.clipboard", mod .. " + H", hl.dsp.exec_cmd("argvus clipboard"))
+_argvus_bind("app.password_generator", mod .. " + SHIFT + P", hl.dsp.exec_cmd("argvus password-generator"))
 
 -- Screenshot / Print ------------------------------------------------------------------------------
 _argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-region"))

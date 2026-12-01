@@ -234,3 +234,9 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 **ARGVUS الحافظة** · `argvus clipboard` · `Super + H` · `↑` `↓` (التنقل) · `/` (بحث) · `Enter` (نسخ) · `Delete` (مسح السجل) · `Esc` (إغلاق)
 
 **ARGVUS Dock** · **Super+Alt+D** · إظهار شريط التطبيقات وتركيزه
+
+## ARGVUS مولّد كلمات المرور
+
+**ARGVUS مولّد كلمات المرور** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Desktop " Input → مختصرات لوحة المفاتيح → جميع الطرق القصيرة

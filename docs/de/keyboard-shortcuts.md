@@ -224,3 +224,9 @@ Der Hauptstarter verwendet Quickshell/QML mit einer lokalen Rust-Suche für Apps
 **ARGVUS Zwischenablage** · `argvus clipboard` · `Super + H` · `↑` `↓` (Navigieren) · `/` (Suchen) · `Enter` (Kopieren) · `Delete` (Verlauf löschen) · `Esc` (Schließen)
 
 **ARGVUS Dock** · **Super+Alt+D** · Dock anzeigen und fokussieren
+
+## ARGVUS Passwortgenerator
+
+**ARGVUS Passwortgenerator** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Desktop & Eingabe → Tastaturkürzel → Alle Verknüpfungen

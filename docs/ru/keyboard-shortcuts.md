@@ -224,3 +224,9 @@ description: Найдите сочетания клавиш, предостав�
 **ARGVUS Буфер обмена** · `argvus clipboard` · `Super + H` · `↑` `↓` (Навигация) · `/` (Поиск) · `Enter` (Копировать) · `Delete` (Очистить историю) · `Esc` (Закрыть)
 
 **ARGVUS Dock** · **Super+Alt+D** · Показать док и перевести на него фокус
+
+## ARGVUS Генератор паролей
+
+**ARGVUS Генератор паролей** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Рабочий стол и ввод → Сочетания клавиш → Все ярлыки

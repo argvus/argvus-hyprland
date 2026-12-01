@@ -225,3 +225,9 @@ Le lanceur principal utilise Quickshell/QML et un moteur local en Rust. Il reche
 **ARGVUS Presse-papiers** · `argvus clipboard` · `Super + H` · `↑` `↓` (Naviguer) · `/` (Rechercher) · `Enter` (Copier) · `Delete` (Effacer l’historique) · `Esc` (Fermer)
 
 **ARGVUS Dock** · **Super+Alt+D** · Afficher le Dock et lui donner le focus
+
+## ARGVUS Générateur de mots de passe
+
+**ARGVUS Générateur de mots de passe** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Bureau et saisie → Raccourcis clavier → Tous les raccourcis

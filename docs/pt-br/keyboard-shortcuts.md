@@ -230,3 +230,9 @@ O launcher principal usa Quickshell/QML com um motor local de busca em Rust. Pes
 **ARGVUS Clipboard** · `argvus clipboard` · `Super + H` · `↑` `↓` (Navegar) · `/` (Buscar) · `Enter` (Copiar) · `Delete` (Limpar histórico) · `Esc` (Fechar)
 
 **Super+Alt+D** revela e foca a ARGVUS Dock no modo Floating Windows.
+
+## ARGVUS Gerador de Senhas
+
+**ARGVUS Gerador de Senhas** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Desktop e entrada → Atalhos de Teclado → Todos os atalhos

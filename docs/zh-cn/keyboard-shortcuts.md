@@ -224,3 +224,9 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 **ARGVUS 剪贴板** · `argvus clipboard` · `Super + H` · `↑` `↓` (导航) · `/` (搜索) · `Enter` (复制) · `Delete` (清除历史记录) · `Esc` (关闭)
 
 **ARGVUS Dock** · **Super+Alt+D** · 显示并聚焦 Dock
+
+## ARGVUS 密码生成器
+
+**ARGVUS 密码生成器** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → 桌面和输入 → 键盘快捷键 → 所有快捷键

@@ -230,3 +230,9 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 **ARGVUS ক্লিপবোর্ড** · `argvus clipboard` · `Super + H` · `↑` `↓` (নেভিগেট করুন) · `/` (খুঁজুন) · `Enter` (কপি করুন) · `Delete` (ইতিহাস মুছুন) · `Esc` (বন্ধ করুন)
 
 **ARGVUS Dock** · **Super+Alt+D** · ডক দেখান ও ফোকাস করুন
+
+## ARGVUS পাসওয়ার্ড জেনারেটর
+
+**ARGVUS পাসওয়ার্ড জেনারেটর** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → ডেস্কটপ & ইনপুট → কি-বোর্ড শর্টকাট → সমস্ত শর্টকাট

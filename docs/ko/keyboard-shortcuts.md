@@ -225,3 +225,9 @@ Packages에서는 `/`가 상단 **검색** 바에 포커스를 맞춥니다. `En
 **ARGVUS 클립보드** · `argvus clipboard` · `Super + H` · `↑` `↓` (이동) · `/` (검색) · `Enter` (복사) · `Delete` (기록 지우기) · `Esc` (닫기)
 
 **ARGVUS Dock** · **Super+Alt+D** · Dock 표시 및 포커스
+
+## ARGVUS 비밀번호 생성기
+
+**ARGVUS 비밀번호 생성기** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → 데스크탑 및 입력 → 키보드 단축키 → 모든 단축키

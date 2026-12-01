@@ -224,3 +224,9 @@ Packages では、`/` が最上部の **Search** バーにフォーカスしま�
 **ARGVUS クリップボード** · `argvus clipboard` · `Super + H` · `↑` `↓` (移動) · `/` (検索) · `Enter` (コピー) · `Delete` (履歴を消去) · `Esc` (閉じる)
 
 **ARGVUS Dock** · **Super+Alt+D** · Dock を表示してフォーカスする
+
+## ARGVUS パスワード生成
+
+**ARGVUS パスワード生成** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → デスクトップと入力 → キーボードショートカット → すべてのショートカット

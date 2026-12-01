@@ -74,6 +74,7 @@
     {"id":"system.color_picker","category":"system","description_key":"keybindings.action.color_picker","keys":"SUPER + P","action":"hyprpicker -a"},
     {"id":"system.emoji_picker","category":"system","description_key":"keybindings.action.emoji_picker","keys":"SUPER + period","action":"emoji-picker"},
     {"id":"system.clipboard","category":"system","description_key":"keybindings.action.clipboard","keys":"SUPER + H","action":"argvus clipboard"},
+    {"id":"app.password_generator","category":"applications","description_key":"keybindings.action.password_generator","keys":"SUPER + SHIFT + P","action":"argvus password-generator"},
     {"id":"session.dpms","category":"session","description_key":"keybindings.action.dpms","keys":"SUPER + SHIFT + S","action":"dispatcher:dpms:toggle"},
     {"id":"widget.sidebar","category":"widgets","description_key":"keybindings.action.sidebar","keys":"SUPER + comma","action":"toggle-sidebar"},
     {"id":"widget.sidebar_mouse","category":"widgets","description_key":"keybindings.action.sidebar","keys":"mouse:274","action":"toggle-sidebar","input":"mouse_button"},

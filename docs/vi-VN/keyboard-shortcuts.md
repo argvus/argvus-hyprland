@@ -233,3 +233,9 @@ Trình khởi chạy chính dùng Quickshell/QML và công cụ Rust cục bộ 
 **ARGVUS Bảng tạm** · `argvus clipboard` · `Super + H` · `↑` `↓` (Điều hướng) · `/` (Tìm kiếm) · `Enter` (Sao chép) · `Delete` (Xóa lịch sử) · `Esc` (Đóng)
 
 **ARGVUS Dock** · **Super+Alt+D** · Hiện và chuyển tiêu điểm đến Dock
+
+## ARGVUS Trình tạo mật khẩu
+
+**ARGVUS Trình tạo mật khẩu** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Nhập & vào màn hình nền → Phím tắt → all_shortcuts

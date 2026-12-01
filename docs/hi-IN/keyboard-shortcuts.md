@@ -230,3 +230,9 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 **ARGVUS क्लिपबोर्ड** · `argvus clipboard` · `Super + H` · `↑` `↓` (नेविगेट करें) · `/` (खोजें) · `Enter` (कॉपी करें) · `Delete` (इतिहास मिटाएँ) · `Esc` (बंद करें)
 
 **ARGVUS Dock** · **Super+Alt+D** · डॉक दिखाएँ और फ़ोकस करें
+
+## ARGVUS पासवर्ड जनरेटर
+
+**ARGVUS पासवर्ड जनरेटर** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → डेस्कटॉप और इनपुट → कीबोर्ड शॉर्टकट → सभी शॉर्टकट

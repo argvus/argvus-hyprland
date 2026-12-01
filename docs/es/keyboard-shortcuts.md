@@ -224,3 +224,9 @@ El lanzador principal usa Quickshell/QML con un motor local en Rust. Busca aplic
 **ARGVUS Portapapeles** · `argvus clipboard` · `Super + H` · `↑` `↓` (Navegar) · `/` (Buscar) · `Enter` (Copiar) · `Delete` (Borrar historial) · `Esc` (Cerrar)
 
 **ARGVUS Dock** · **Super+Alt+D** · Mostrar y enfocar el Dock
+
+## ARGVUS Generador de contraseñas
+
+**ARGVUS Generador de contraseñas** · `argvus password-generator` · `Super + Shift + P`
+
+Control Center → Escritorio y entrada → Atajos de teclado → Todos los atajos
