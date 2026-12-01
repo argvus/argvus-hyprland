@@ -144,3 +144,5 @@ ARGVUS Emoji는 제어 센터의 흐림, 투명도 및 모서리 설정을 따�
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle은 창의 실제 모서리 반경과 Hyprland의 전역 흐림 설정을 따릅니다. 애니메이션이 켜져 있으면 항상 페이드를 사용합니다.
+
+Floating Windows 모드에서는 ARGVUS 제목 표시줄의 ×가 유휴 셸 또는 인식된 ARGVUS 앱만 있는 관리 대상 Kitty 창을 즉시 닫습니다. 다른 탭, 분할 창 또는 백그라운드를 포함해 AI 에이전트, 패키지 관리자 또는 알 수 없는 명령이 실행 중이면 Kitty가 확인을 요청합니다. 업데이트 후 Kitty를 다시 여세요. 창을 식별할 수 없으면 Kitty의 기본 닫기 정책이 적용됩니다.

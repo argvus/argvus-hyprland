@@ -143,3 +143,5 @@ ARGVUS Emoji berücksichtigt die Einstellungen für Unschärfe, Transparenz und 
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle übernimmt den wirksamen Eckenradius und die globale Unschärfe von Hyprland. Bei aktivierten Animationen verwendet es immer eine Überblendung.
+
+Im Modus Floating Windows schließt das × der ARGVUS-Titelleiste verwaltete Kitty-Fenster mit ausschließlich untätigen Shells oder bekannten ARGVUS-Anwendungen sofort. Bei aktiven KI-Agenten, Paketmanagern oder unbekannten Befehlen fragt Kitty nach, auch in anderen Tabs, Splits oder im Hintergrund. Öffne Kitty nach dem Update erneut. Kann die Integration das Fenster nicht identifizieren, gilt die übliche Kitty-Regel.

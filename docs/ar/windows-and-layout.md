@@ -170,3 +170,5 @@ pacman → argvus-hyprland → systemctl --user try-restart argvus-session-reloa
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 يتبع ARGVUS Lifecycle نصف قطر زوايا النوافذ الفعلي وإعدادات التمويه العامة في Hyprland. ويستخدم التلاشي عند تفعيل الحركات.
+
+في وضع Floating Windows، يغلق زر × في شريط عنوان ARGVUS نوافذ Kitty المُدارة فورًا إذا كانت تحتوي فقط على جلسات طرفية خاملة أو تطبيقات ARGVUS معروفة. يطلب Kitty التأكيد عند تشغيل وكيل ذكاء اصطناعي أو مدير حزم أو أمر غير معروف، حتى في تبويب أو جزء آخر أو في الخلفية. أعد فتح Kitty بعد التحديث. إذا تعذّر تحديد النافذة، يطبّق Kitty سياسة الإغلاق المعتادة.

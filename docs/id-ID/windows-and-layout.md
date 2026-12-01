@@ -164,3 +164,5 @@ ARGVUS Emoji mengikuti pengaturan blur, transparansi, dan sudut di Pusat Kontrol
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle mengikuti radius sudut jendela yang berlaku dan pengaturan blur global Hyprland. Saat animasi aktif, transisi selalu memakai fade.
+
+Dalam Floating Windows, tombol × pada bilah judul ARGVUS langsung menutup jendela Kitty terkelola yang hanya berisi shell menganggur atau aplikasi ARGVUS yang dikenali. Kitty meminta konfirmasi jika agen AI, pengelola paket, atau perintah tak dikenal sedang berjalan, termasuk di tab lain, panel terpisah, atau latar belakang. Buka kembali Kitty setelah memperbarui. Jika jendela tidak dapat diidentifikasi, Kitty memakai kebijakan penutupan biasa.

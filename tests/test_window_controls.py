@@ -149,6 +149,65 @@ argvus_window_mode = dofile("''' + str(ROOT / "src/usr/share/argvus/hyprland/lua
                 self.assertEqual(ipc('/eval for _,w in ipairs(hl.get_windows()) do if w.address=="' + dialog + '" then hl.dispatch(hl.dsp.window.float({action="set",window=w})) end end'), "ok")
                 cli("config", "window-mode", "set", "floating")
                 until(lambda: json.loads(cli("windows", "list", "--json"))["ready"])
+                if shutil.which("kitty") and shutil.which("zsh"):
+                    watcher = WORKSPACE / (
+                        "de/argvus/packaging/archlinux/src/usr/share/argvus/terminal/close-watcher.py"
+                    )
+                    (root / ".zshrc").touch()
+                    env["ZDOTDIR"] = str(root)
+                    kitty_args = ["kitty", "--config", "NONE", "-o", f"watcher={watcher}",
+                                  "-o", "shell=/usr/bin/zsh", "--class", "argvus-test-kitty",
+                                  "--title", "ARGVUS Kitty close test"]
+                    idle = spawn(kitty_args)
+                    active = spawn([*kitty_args, "-o", "confirm_os_window_close=0", "sleep", "60"])
+
+                    def kitty_window(process):
+                        return until(lambda: next(
+                            (window for window in clients()
+                             if window["pid"] == process.pid and window["mapped"]), None
+                        ))["address"]
+
+                    idle_address = kitty_window(idle)
+                    active_address = kitty_window(active)
+                    for kitty_process in (idle, active):
+                        until(lambda: (root / "argvus-kitty" / f"{kitty_process.pid}.sock").is_socket())
+                    # The title-bar action works during a service restart or upgrade.
+                    service.terminate()
+                    service.wait(timeout=5)
+                    cli("windows", "close-titlebar", idle_address)
+                    self.assertEqual(idle.wait(timeout=5), 0)
+                    cli("windows", "close-titlebar", active_address)
+
+                    def kitty_confirmation():
+                        result = subprocess.run(
+                            ["ps", "-o", "args=", "--ppid", str(active.pid)],
+                            capture_output=True, text=True,
+                        )
+                        return "Are you sure you want to close this OS Window?" in result.stdout
+
+                    until(kitty_confirmation)
+                    self.assertIsNone(active.poll())
+                    service = spawn([ARTIFACTS[0], "windows", "service"])
+                    until(lambda: json.loads(cli("windows", "list", "--json")))
+                    cli("windows", "activate", active_address)
+                    self.assertEqual(ipc(
+                        '/eval hl.dispatch(hl.dsp.send_shortcut({mods="",key="Escape",window="address:'
+                        + active_address + '"}))'
+                    ), "ok")
+                    until(lambda: not kitty_confirmation())
+                    self.assertIsNone(active.poll())
+                    cli("windows", "close-titlebar", active_address)
+                    until(kitty_confirmation)
+                    time.sleep(.3)  # Let Kitty initialize the new confirmation overlay.
+                    self.assertEqual(ipc(
+                        '/eval hl.dispatch(hl.dsp.send_shortcut({mods="",key="y",window="address:'
+                        + active_address + '"}))'
+                    ), "ok")
+                    self.assertEqual(active.wait(timeout=5), 0)
+
+                    ordinary = spawn([*kitty_args, "-o", "confirm_os_window_close=0", "sleep", "60"])
+                    cli("windows", "close", kitty_window(ordinary))
+                    self.assertEqual(ordinary.wait(timeout=5), 0)
                 # Taskbar clicks focus an inactive window, minimize the active
                 # one, then restore it. Explicit activate never minimizes.
                 def click_normal():

@@ -143,3 +143,5 @@ ARGVUS Emoji 遵循控制中心的模糊、透明度和圆角设置。Rofi 的�
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle 遵循窗口实际的圆角半径和 Hyprland 的全局模糊设置。启用动画时始终使用淡入淡出。
+
+在 Floating Windows 模式下，点击 ARGVUS 标题栏的 × 会立即关闭仅包含空闲 shell 或已识别 ARGVUS 应用的受管 Kitty 窗口。如果 AI 代理、软件包管理器或其他未知命令仍在运行，包括在其他标签页、分屏或后台运行，Kitty 会要求确认。更新后请重新打开 Kitty。如果无法识别窗口，Kitty 会采用常规关闭策略。

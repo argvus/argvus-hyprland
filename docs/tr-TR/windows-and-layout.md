@@ -164,3 +164,5 @@ ARGVUS Emoji, Denetim Merkezi’nin bulanıklık, saydamlık ve köşe ayarları
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle, etkin pencere köşe yarıçapını ve Hyprland genel bulanıklık ayarlarını izler. Animasyonlar açıkken her zaman solma geçişini kullanır.
+
+Floating Windows modunda ARGVUS başlık çubuğundaki ×, yalnızca boşta kabuklar veya tanınan ARGVUS uygulamaları içeren yönetilen Kitty pencerelerini hemen kapatır. Başka bir sekmede, bölmede veya arka planda olsa bile bir yapay zekâ aracısı, paket yöneticisi veya bilinmeyen komut çalışıyorsa Kitty onay ister. Güncellemeden sonra Kitty’yi yeniden açın. Pencere belirlenemezse Kitty her zamanki kapatma kuralını uygular.

@@ -161,3 +161,5 @@ O ARGVUS Emoji segue as definições de desfoque, transparência e arredondament
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 O ARGVUS Lifecycle segue o arredondamento efetivo das janelas e o desfoque global do Hyprland. Utiliza sempre o estilo de transição gradual quando as animações estão ativas.
+
+Em Floating Windows, o × da barra de título do ARGVUS fecha imediatamente janelas geridas do Kitty que contenham apenas shells inativas ou aplicações reconhecidas do ARGVUS. O Kitty pede confirmação se estiver ativo um agente de IA, gestor de pacotes ou outro comando desconhecido, incluindo noutro separador, divisão ou em segundo plano. Reabra o Kitty após atualizar. Se a integração não identificar a janela, aplica-se a política habitual do Kitty.

@@ -55,7 +55,7 @@ return function(mode)
   -- Buttons are declared right-to-left by hyprbars. Its patched placeholder
   -- captures the clicked window before any external process can change focus.
   for _, button in ipairs({
-    { colors.close, "×", "close" },
+    { colors.close, "×", "close-titlebar" },
     { colors.accent, "□", "maximize" },
     { colors.accent, "−", "minimize" },
   }) do

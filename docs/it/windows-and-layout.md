@@ -143,3 +143,5 @@ ARGVUS Emoji segue le impostazioni di sfocatura, trasparenza e angoli del Centro
 ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*`, `argvus-*`, `argvus.*`).
 
 ARGVUS Lifecycle segue il raggio effettivo degli angoli e la sfocatura globale di Hyprland. Usa sempre una dissolvenza quando le animazioni sono attive.
+
+In Floating Windows, la × della barra del titolo ARGVUS chiude subito le finestre Kitty gestite che contengono solo shell inattive o applicazioni ARGVUS riconosciute. Kitty chiede conferma in presenza di un agente IA, un gestore di pacchetti o un altro comando sconosciuto attivo, anche in un’altra scheda, pannello o in background. Riapri Kitty dopo l’aggiornamento. Se la finestra non è identificabile, Kitty applica la propria regola abituale.
