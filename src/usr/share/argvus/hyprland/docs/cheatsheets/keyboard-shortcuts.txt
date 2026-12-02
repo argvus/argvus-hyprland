@@ -1,1 +1,2 @@
 SUPER + SHIFT + P    ARGVUS Password Generator
+Super + Shift + W · ARGVUS Weather

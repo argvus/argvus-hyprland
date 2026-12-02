@@ -160,7 +160,7 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 | `SUPER + ,` | Buka/Tutup sidebar notifikasi |
 | `Middle mouse button (mouse:274)` | Buka/Tutup sidebar notifikasi |
 | `SUPER + Backspace` | Tampilkan/sembunyikan bilah tugas (fade); dalam Floating Windows juga ARGVUS Dock |
-| `SUPER + Shift + W` | ARGVUS Cuaca (`argvus weather-location`) |
+| `SUPER + Shift + W` | ARGVUS Cuaca (`argvus weather`) |
 | `SUPER + ALT + Up Arrow` | Pindahkan bilah tugas ke atas |
 | `SUPER + ALT + Down Arrow` | Pindahkan bilah tugas ke bawah |
 

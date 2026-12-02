@@ -160,7 +160,7 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 | `SUPER + ,` | अधिसूचना साइडबार खोलें/बंद करें |
 | `Middle mouse button (mouse:274)` | अधिसूचना साइडबार खोलें/बंद करें |
 | `SUPER + Backspace` | टास्कबार दिखाएँ/छिपाएँ (फ़ेड); Floating Windows में ARGVUS Dock भी |
-| `SUPER + Shift + W` | ARGVUS मौसम (`argvus weather-location`) |
+| `SUPER + Shift + W` | ARGVUS मौसम (`argvus weather`) |
 | `SUPER + ALT + Up Arrow` | टास्कबार को शीर्ष पर ले जाएँ |
 | `SUPER + ALT + Down Arrow` | टास्कबार को नीचे ले जाएँ |
 

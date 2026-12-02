@@ -157,7 +157,7 @@ description: ARGVUS Hyprland の設定で提供されているショートカッ
 | `SUPER + ,` | 通知サイドバーを開く/閉じる |
 | `Middle mouse button (mouse:274)` | 通知サイドバーを開く/閉じる |
 | `SUPER + Backspace` | タスクバーの表示/非表示（フェード）。Floating Windows では ARGVUS Dock も切り替え |
-| `SUPER + Shift + W` | ARGVUS 天気 (`argvus weather-location`) |
+| `SUPER + Shift + W` | ARGVUS 天気 (`argvus weather`) |
 | `SUPER + ALT + Up Arrow` | タスクバーを上に移動 |
 | `SUPER + ALT + Down Arrow` | タスクバーを下に移動 |
 

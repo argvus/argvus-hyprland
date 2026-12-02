@@ -157,7 +157,7 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 | `SUPER + ,` | Apri/Chiudi la barra laterale delle notifiche |
 | `Middle mouse button (mouse:274)` | Apri/Chiudi la barra laterale delle notifiche |
 | `SUPER + Backspace` | Mostra/nascondi la barra delle applicazioni (dissolvenza); in Floating Windows anche il Dock ARGVUS |
-| `SUPER + Shift + W` | ARGVUS Tempo atmosferico (`argvus weather-location`) |
+| `SUPER + Shift + W` | ARGVUS Tempo atmosferico (`argvus weather`) |
 | `SUPER + ALT + Up Arrow` | Sposta la barra delle applicazioni in alto |
 | `SUPER + ALT + Down Arrow` | Sposta la barra delle applicazioni in basso |
 

@@ -1177,6 +1177,7 @@ if _blur_enabled then
   if _effect_state("blur_control-center_enabled") ~= false then
     hl.layer_rule({ match = { namespace = "argvus-keybindings" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-emoji" }, blur = true })
+    hl.layer_rule({ match = { namespace = "argvus-web-apps" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-clipboard" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-password-generator" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, blur = true, ignore_alpha = 0.01 })
@@ -1208,6 +1209,7 @@ hl.layer_rule({ match = { namespace = "argvus-wallpapers" }, animation = "fade" 
 hl.layer_rule({ match = { namespace = "argvus-layout-mode-selector" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-keybindings" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-emoji" }, animation = "fade" })
+hl.layer_rule({ match = { namespace = "argvus-web-apps" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-clipboard" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-password-generator" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade" })
@@ -1307,7 +1309,9 @@ hl.window_rule({
 -- Dedicated TUI application windows use the same compositor frame as the monitors.
 hl.window_rule({
   name = "argvus-tui-applications",
-  match = { class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets)-tui$" },
+  match = {
+    class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather)-tui$",
+  },
   float = true,
   maximize = false,
   center = true,
@@ -1423,7 +1427,7 @@ _argvus_bind("session.keep_awake", mod .. " + ALT + W", hl.dsp.exec_cmd("argvus 
 _argvus_bind("appearance.brightness", mod .. " + SHIFT + B", hl.dsp.exec_cmd("argvus brightness-switch"))
 
 -- Weather location --------------------------------------------------------------------------------
-_argvus_bind("widget.weather", mod .. " + SHIFT + W", hl.dsp.exec_cmd("argvus weather-location"))
+_argvus_bind("widget.weather", mod .. " + SHIFT + W", hl.dsp.exec_cmd("argvus weather"))
 
 -- ARGVUS Dark/Light theme toggle ------------------------------------------------------------------
 _argvus_bind("appearance.mode", mod .. " + F5", hl.dsp.exec_cmd("argvus toggle-mode"))

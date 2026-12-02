@@ -158,7 +158,7 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 | `SUPER + ,` | Thanh bên thông báo Mở/Đóng |
 | `Middle mouse button (mouse:274)` | Thanh bên thông báo Mở/Đóng |
 | `SUPER + Backspace` | Hiện/ẩn thanh tác vụ (mờ dần); trong Floating Windows cũng hiện/ẩn ARGVUS Dock |
-| `SUPER + Shift + W` | ARGVUS Comment (`argvus weather-location`) |
+| `SUPER + Shift + W` | ARGVUS Comment (`argvus weather`) |
 | `SUPER + ALT + Up Arrow` | Di chuyển thanh tác vụ lên trên cùng |
 | `SUPER + ALT + Down Arrow` | Di chuyển thanh tác vụ xuống dưới cùng |
 
