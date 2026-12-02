@@ -166,3 +166,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle mengikuti radius sudut jendela yang berlaku dan pengaturan blur global Hyprland. Saat animasi aktif, transisi selalu memakai fade.
 
 Dalam Floating Windows, tombol × pada bilah judul ARGVUS langsung menutup jendela Kitty terkelola yang hanya berisi shell menganggur atau aplikasi ARGVUS yang dikenali. Kitty meminta konfirmasi jika agen AI, pengelola paket, atau perintah tak dikenal sedang berjalan, termasuk di tab lain, panel terpisah, atau latar belakang. Buka kembali Kitty setelah memperbarui. Jika jendela tidak dapat diidentifikasi, Kitty memakai kebijakan penutupan biasa.
+
+### ARGVUS TUI
+
+Aplikasi TUI ARGVUS terbuka di jendela mengambang yang terpusat tanpa tab. Latar belakang Launcher diburamkan saat transparansi dan efek buram aktif.
+
+**ARGVUS Emoji (TUI)** · 100 × 25 sel

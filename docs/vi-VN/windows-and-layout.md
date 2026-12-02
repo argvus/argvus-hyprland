@@ -166,3 +166,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle tuân theo bán kính bo góc thực tế của cửa sổ và thiết lập làm mờ toàn cục của Hyprland. Khi bật hoạt ảnh, ứng dụng luôn dùng hiệu ứng mờ dần.
 
 Trong chế độ Floating Windows, nút × trên thanh tiêu đề ARGVUS đóng ngay cửa sổ Kitty được quản lý nếu cửa sổ chỉ có shell đang chờ hoặc ứng dụng ARGVUS được nhận diện. Kitty yêu cầu xác nhận nếu có tác nhân AI, trình quản lý gói hoặc lệnh chưa nhận diện đang chạy, kể cả ở thẻ, ngăn khác hoặc trong nền. Hãy mở lại Kitty sau khi cập nhật. Nếu không xác định được cửa sổ, Kitty áp dụng quy tắc đóng thông thường.
+
+### ARGVUS TUI
+
+Các ứng dụng TUI của ARGVUS mở trong cửa sổ nổi ở giữa màn hình, không có thẻ. Nền của Launcher được làm mờ khi bật độ trong suốt và hiệu ứng làm mờ.
+
+**ARGVUS Emoji (TUI)** · 100 × 25 ô

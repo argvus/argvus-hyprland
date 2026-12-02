@@ -1304,6 +1304,28 @@ hl.window_rule({
   center = true,
   size = "1380 840",
 })
+-- Dedicated TUI application windows use the same compositor frame as the monitors.
+hl.window_rule({
+  name = "argvus-tui-applications",
+  match = { class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets)-tui$" },
+  float = true,
+  maximize = false,
+  center = true,
+  size = "1060 700",
+})
+-- Kitty chooses the Emoji window size from its initial grid (100 by 25 cells).
+hl.window_rule({
+  name = "argvus-emoji-tui-window",
+  match = { class = "^argvus-emoji-picker-tui$" },
+  float = true,
+  maximize = false,
+  center = true,
+})
+hl.window_rule({
+  name = "argvus-tui-launcher-blur",
+  match = { class = "^argvus-launcher-tui$" },
+  no_blur = not (_blur_enabled and _theme_effect_enabled("launcher.blur", _blur_default)),
+})
 hl.window_rule({
   match = { class = "argvus-password-generator" },
   float = true,

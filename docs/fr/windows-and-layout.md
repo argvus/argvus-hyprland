@@ -145,3 +145,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle suit le rayon effectif des coins et le flou global de Hyprland. Il utilise un fondu lorsque les animations sont activées.
 
 En mode Floating Windows, le × de la barre de titre ARGVUS ferme immédiatement les fenêtres Kitty gérées qui contiennent uniquement des shells inactifs ou des applications ARGVUS reconnues. Kitty demande une confirmation si un agent IA, un gestionnaire de paquets ou une autre commande inconnue est actif, y compris dans un autre onglet, volet ou en arrière-plan. Rouvrez Kitty après la mise à jour. Si la fenêtre ne peut pas être identifiée, Kitty applique sa règle habituelle.
+
+### ARGVUS TUI
+
+Les applications TUI d’ARGVUS s’ouvrent dans des fenêtres flottantes centrées et sans onglets. L’arrière-plan du lanceur est flouté lorsque la transparence et le flou sont activés.
+
+**ARGVUS Emoji (TUI)** · 100 × 25 cellules

@@ -162,3 +162,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle follows the effective window corner radius and Hyprland’s global blur settings. It uses a fade regardless of the selected animation style and respects the global animation switch.
 
 In Floating Windows, the ARGVUS title-bar × closes managed Kitty windows immediately when they contain only idle shells or recognized ARGVUS apps. Kitty asks for confirmation when an AI agent, package manager or other unrecognized job is active, including in another tab, split or the background. Reopen Kitty after updating. If the integration cannot identify the window, Kitty uses its usual close policy.
+
+### ARGVUS TUI
+
+ARGVUS TUI applications open in centered floating windows without tabs. The Launcher blurs its background when transparency and blur are enabled.
+
+**ARGVUS Emoji (TUI)** · 100 × 25 cells

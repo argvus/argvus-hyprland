@@ -145,3 +145,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle はウィンドウの有効な角丸半径と Hyprland の全体ぼかし設定に従います。アニメーションが有効な場合は常にフェードします。
 
 Floating Windows では、ARGVUS のタイトルバーの × を押すと、待機中のシェルまたは認識済みの ARGVUS アプリだけを含む管理対象の Kitty ウィンドウがすぐに閉じます。AI エージェント、パッケージマネージャー、未知のコマンドが別のタブやペイン、バックグラウンドも含めて動作中の場合は、Kitty が確認します。更新後は Kitty を開き直してください。ウィンドウを識別できない場合は通常の終了ポリシーが適用されます。
+
+### ARGVUS TUI
+
+ARGVUS の TUI アプリは、タブのないフローティングウィンドウとして中央に開きます。透過とぼかしが有効な場合、ランチャーの背景がぼけます。
+
+**ARGVUS Emoji (TUI)** · 100 × 25 セル

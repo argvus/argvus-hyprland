@@ -145,3 +145,9 @@ ARGVUS: `focus_on_activate = true` (`org.argvus.*`, `sh.argvus.*`, `com.argvus.*
 ARGVUS Lifecycle übernimmt den wirksamen Eckenradius und die globale Unschärfe von Hyprland. Bei aktivierten Animationen verwendet es immer eine Überblendung.
 
 Im Modus Floating Windows schließt das × der ARGVUS-Titelleiste verwaltete Kitty-Fenster mit ausschließlich untätigen Shells oder bekannten ARGVUS-Anwendungen sofort. Bei aktiven KI-Agenten, Paketmanagern oder unbekannten Befehlen fragt Kitty nach, auch in anderen Tabs, Splits oder im Hintergrund. Öffne Kitty nach dem Update erneut. Kann die Integration das Fenster nicht identifizieren, gilt die übliche Kitty-Regel.
+
+### ARGVUS TUI
+
+Die ARGVUS-TUI-Anwendungen öffnen sich in zentrierten, schwebenden Fenstern ohne Tabs. Bei aktivierter Transparenz und Unschärfe wird der Hintergrund des Launchers unscharf dargestellt.
+
+**ARGVUS Emoji (TUI)** · 100 × 25 Zellen
