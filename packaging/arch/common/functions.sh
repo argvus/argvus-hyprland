@@ -48,14 +48,6 @@ arch_check_hyprland_payload() {
 
 arch_package_hyprland_payload() {
 	local source_root="${srcdir}/${pkgname}-${pkgver}"
-  local compositor_package dependency
-  compositor_package="$(pacman -Q hyprland)" || return 1
-  compositor_package="${compositor_package#hyprland }"
-  for dependency in "${!depends[@]}"; do
-    if [[ "${depends[dependency]}" == hyprland* ]]; then
-      depends[dependency]="hyprland=${compositor_package}"
-    fi
-  done
 
 	install -Dm755 "${srcdir}/hyprland-plugins-${_plugins_commit}/hyprbars/hyprbars.so" \
 		"${pkgdir}/usr/lib/argvus/hyprland/hyprbars.so"
