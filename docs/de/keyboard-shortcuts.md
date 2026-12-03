@@ -235,3 +235,4 @@ Control Center → Desktop & Eingabe → Tastaturkürzel → Alle Verknüpfungen
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Bildschirmleser (Orca) · `argvus-assistive-tools`

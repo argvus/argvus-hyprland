@@ -235,3 +235,4 @@ Control Center → 桌面和输入 → 键盘快捷键 → 所有快捷键
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → 屏幕阅读器 (Orca) · `argvus-assistive-tools`

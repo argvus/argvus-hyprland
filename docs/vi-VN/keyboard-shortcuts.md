@@ -244,3 +244,4 @@ Control Center → Nhập & vào màn hình nền → Phím tắt → all_shortc
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Trình đọc màn hình (Orca) · `argvus-assistive-tools`

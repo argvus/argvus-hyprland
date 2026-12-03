@@ -235,3 +235,4 @@ Control Center → デスクトップと入力 → キーボードショート�
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → スクリーンリーダー (Orca) · `argvus-assistive-tools`

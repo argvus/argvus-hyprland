@@ -241,3 +241,4 @@ Control Center → & Masukan Desktop → Jalan Pintas Papan Ketik → Semua Jala
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Pembaca layar (Orca) · `argvus-assistive-tools`

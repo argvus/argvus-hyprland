@@ -241,3 +241,4 @@ Control Center → Desktop & Input → Keyboard Shortcuts → All Shortcuts
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Screen reader (by Orca) · `argvus-assistive-tools`

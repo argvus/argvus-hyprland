@@ -241,3 +241,4 @@ Control Center → डेस्कटॉप और इनपुट → कीब
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → स्क्रीन रीडर (Orca) · `argvus-assistive-tools`

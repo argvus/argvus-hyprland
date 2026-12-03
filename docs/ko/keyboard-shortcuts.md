@@ -236,3 +236,4 @@ Control Center → 데스크탑 및 입력 → 키보드 단축키 → 모든 �
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → 화면 읽기 프로그램 (Orca) · `argvus-assistive-tools`

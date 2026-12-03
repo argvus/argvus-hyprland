@@ -245,3 +245,4 @@ Control Center → Desktop " Input → مختصرات لوحة المفاتيح 
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → قارئ الشاشة (Orca) · `argvus-assistive-tools`

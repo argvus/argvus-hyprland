@@ -241,3 +241,4 @@ Control Center → & Entrada na área de trabalho → Atalhos do Teclado → Tod
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Leitor de ecrã (Orca) · `argvus-assistive-tools`

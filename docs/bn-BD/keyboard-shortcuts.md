@@ -241,3 +241,4 @@ Control Center → ডেস্কটপ & ইনপুট → কি-বোর�
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → স্ক্রিন রিডার (Orca) · `argvus-assistive-tools`

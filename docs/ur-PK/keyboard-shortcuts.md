@@ -243,3 +243,4 @@ Control Center → نقل و حمل اور اندراج → فوری ردِعم�
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → اسکرین ریڈر (Orca) · `argvus-assistive-tools`

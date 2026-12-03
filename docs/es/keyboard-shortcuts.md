@@ -235,3 +235,4 @@ Control Center → Escritorio y entrada → Atajos de teclado → Todos los ataj
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Lector de pantalla (Orca) · `argvus-assistive-tools`

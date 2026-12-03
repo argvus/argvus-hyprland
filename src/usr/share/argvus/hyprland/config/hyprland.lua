@@ -1675,8 +1675,23 @@ _argvus_bind("app.password_generator", mod .. " + SHIFT + P", hl.dsp.exec_cmd("a
 
 -- Screenshot / Print ------------------------------------------------------------------------------
 _argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-region"))
-_argvus_bind("ocr.region", mod .. " + CTRL + Print", hl.dsp.exec_cmd("argvus ocr"))
-_argvus_bind("dictation.toggle", mod .. " + CTRL + D", hl.dsp.exec_cmd("argvus dictation toggle"))
+local _custom_shortcuts = _load_generated_table("hypr/custom-shortcuts.lua") or {}
+local function _assistive_bind(id, default_keys, command)
+  local override = _keybinding_overrides[id]
+  local keys = (override and override.keys) or default_keys
+  for _, custom in pairs(_custom_shortcuts) do
+    if custom.enabled ~= false and custom.keys == keys then
+      return
+    end
+  end
+  _argvus_bind(id, default_keys, hl.dsp.exec_cmd(command))
+end
+
+if _path_exists(_system_config .. "/assistive-tools/keybindings.json") then
+  _assistive_bind("ocr.region", mod .. " + CTRL + Print", "argvus ocr")
+  _assistive_bind("dictation.toggle", mod .. " + CTRL + D", "argvus dictation toggle")
+  _assistive_bind("screen_reader.toggle", mod .. " + CTRL + S", "argvus screen-reader toggle")
+end
 _argvus_bind("screenshot.window", mod .. " + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-window"))
 _argvus_bind("screenshot.fullscreen", mod .. " + SHIFT + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-full"))
 
@@ -1781,7 +1796,6 @@ _argvus_bind(
 )
 
 -- User-created global shortcuts. Generated actions are data, never evaluated Lua.
-local _custom_shortcuts = _load_generated_table("hypr/custom-shortcuts.lua") or {}
 for id, binding in pairs(_custom_shortcuts) do
   if type(binding) == "table" and binding.enabled == true then
     local ok, err = pcall(function()

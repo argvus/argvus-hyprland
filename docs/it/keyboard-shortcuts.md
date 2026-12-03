@@ -236,3 +236,4 @@ Control Center → Desktop e input → Scorciatoie da tastiera → Tutte le scor
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Lettore dello schermo (Orca) · `argvus-assistive-tools`

@@ -235,3 +235,4 @@ Control Center → Рабочий стол и ввод → Сочетания к
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Экранный диктор (Orca) · `argvus-assistive-tools`

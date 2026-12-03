@@ -241,3 +241,4 @@ Control Center → Masaüstü & Access → Finger Shortcuts → all_shortcuts
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Ekran okuyucu (Orca) · `argvus-assistive-tools`

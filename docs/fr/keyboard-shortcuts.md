@@ -236,3 +236,4 @@ Control Center → Bureau et saisie → Raccourcis clavier → Tous les raccourc
 
 - `Super+Ctrl+Print` → `argvus ocr`
 - `Super+Ctrl+D` → `argvus dictation toggle`
+- `Super+Ctrl+S` → Lecteur d’écran (Orca) · `argvus-assistive-tools`
