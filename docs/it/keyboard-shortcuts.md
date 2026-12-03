@@ -231,3 +231,8 @@ Il lanciatore principale usa Quickshell/QML con un motore locale Rust per applic
 **ARGVUS Generatore di password** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Desktop e input → Scorciatoie da tastiera → Tutte le scorciatoie
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

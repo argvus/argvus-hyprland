@@ -236,3 +236,8 @@ Peluncur utama memakai Quickshell/QML dan mesin Rust lokal untuk aplikasi, jende
 **ARGVUS Pembuat Kata Sandi** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → & Masukan Desktop → Jalan Pintas Papan Ketik → Semua Jalan Pintas
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

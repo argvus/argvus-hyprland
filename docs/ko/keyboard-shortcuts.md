@@ -231,3 +231,8 @@ Packages에서는 `/`가 상단 **검색** 바에 포커스를 맞춥니다. `En
 **ARGVUS 비밀번호 생성기** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → 데스크탑 및 입력 → 키보드 단축키 → 모든 단축키
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

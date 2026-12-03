@@ -231,3 +231,8 @@ Le lanceur principal utilise Quickshell/QML et un moteur local en Rust. Il reche
 **ARGVUS Générateur de mots de passe** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Bureau et saisie → Raccourcis clavier → Tous les raccourcis
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

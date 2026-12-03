@@ -230,3 +230,8 @@ El lanzador principal usa Quickshell/QML con un motor local en Rust. Busca aplic
 **ARGVUS Generador de contraseñas** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Escritorio y entrada → Atajos de teclado → Todos los atajos
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

@@ -236,3 +236,8 @@ O launcher principal usa Quickshell/QML com um motor local de busca em Rust. Pes
 **ARGVUS Gerador de Senhas** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Desktop e entrada → Atalhos de Teclado → Todos os atalhos
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

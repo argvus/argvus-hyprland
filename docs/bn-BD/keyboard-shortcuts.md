@@ -236,3 +236,8 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 **ARGVUS পাসওয়ার্ড জেনারেটর** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → ডেস্কটপ & ইনপুট → কি-বোর্ড শর্টকাট → সমস্ত শর্টকাট
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

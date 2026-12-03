@@ -60,6 +60,8 @@
     {"id":"session.exit","category":"session","description_key":"keybindings.action.exit","keys":"SUPER + escape","action":"argvus-lifecycle"},
     {"id":"session.reload","category":"session","description_key":"keybindings.action.reload","keys":"SUPER + SHIFT + R","action":"argvus sessionctl reload"},
     {"id":"screenshot.region","category":"screenshots","description_key":"keybindings.action.screenshot_region","keys":"Print","action":"argvus hypr-screenshot --image-region"},
+    {"id":"ocr.region","category":"screenshots","description_key":"keybindings.action.ocr_region","keys":"SUPER + CTRL + Print","action":"argvus ocr"},
+    {"id":"dictation.toggle","category":"applications","description_key":"keybindings.action.dictation_toggle","keys":"SUPER + CTRL + D","action":"argvus dictation toggle"},
     {"id":"screenshot.window","category":"screenshots","description_key":"keybindings.action.screenshot_window","keys":"SUPER + Print","action":"argvus hypr-screenshot --image-window"},
     {"id":"screenshot.fullscreen","category":"screenshots","description_key":"keybindings.action.screenshot_fullscreen","keys":"SUPER + SHIFT + Print","action":"argvus hypr-screenshot --image-full"},
     {"id":"record.toggle","category":"screenshots","description_key":"keybindings.action.record_toggle","keys":"SUPER + G","action":"argvus hypr-screenshot --video-full"},

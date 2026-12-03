@@ -230,3 +230,8 @@ description: Найдите сочетания клавиш, предостав�
 **ARGVUS Генератор паролей** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Рабочий стол и ввод → Сочетания клавиш → Все ярлыки
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

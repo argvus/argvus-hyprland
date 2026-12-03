@@ -236,3 +236,8 @@ The main launcher uses Quickshell/QML with a local Rust search engine. It search
 **ARGVUS Password Generator** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Desktop & Input → Keyboard Shortcuts → All Shortcuts
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

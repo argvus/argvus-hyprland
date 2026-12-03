@@ -1,2 +1,4 @@
 SUPER + SHIFT + P    ARGVUS Password Generator
 Super + Shift + W · ARGVUS Weather
+SUPER + CTRL + Print    OCR
+SUPER + CTRL + D    ARGVUS Dictation

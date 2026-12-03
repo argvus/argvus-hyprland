@@ -238,3 +238,8 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 **ARGVUS پاس ورڈ جنریٹر** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → نقل و حمل اور اندراج → فوری ردِعمل → تمام مختصر
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

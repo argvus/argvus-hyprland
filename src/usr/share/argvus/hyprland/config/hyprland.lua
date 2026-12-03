@@ -1675,6 +1675,8 @@ _argvus_bind("app.password_generator", mod .. " + SHIFT + P", hl.dsp.exec_cmd("a
 
 -- Screenshot / Print ------------------------------------------------------------------------------
 _argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-region"))
+_argvus_bind("ocr.region", mod .. " + CTRL + Print", hl.dsp.exec_cmd("argvus ocr"))
+_argvus_bind("dictation.toggle", mod .. " + CTRL + D", hl.dsp.exec_cmd("argvus dictation toggle"))
 _argvus_bind("screenshot.window", mod .. " + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-window"))
 _argvus_bind("screenshot.fullscreen", mod .. " + SHIFT + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-full"))
 

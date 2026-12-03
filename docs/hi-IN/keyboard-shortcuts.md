@@ -236,3 +236,8 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 **ARGVUS पासवर्ड जनरेटर** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → डेस्कटॉप और इनपुट → कीबोर्ड शॉर्टकट → सभी शॉर्टकट
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

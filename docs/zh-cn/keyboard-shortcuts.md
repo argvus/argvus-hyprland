@@ -230,3 +230,8 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 **ARGVUS 密码生成器** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → 桌面和输入 → 键盘快捷键 → 所有快捷键
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

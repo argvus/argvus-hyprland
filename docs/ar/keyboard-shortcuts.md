@@ -240,3 +240,8 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 **ARGVUS مولّد كلمات المرور** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Desktop " Input → مختصرات لوحة المفاتيح → جميع الطرق القصيرة
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

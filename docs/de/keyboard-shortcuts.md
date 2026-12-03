@@ -230,3 +230,8 @@ Der Hauptstarter verwendet Quickshell/QML mit einer lokalen Rust-Suche für Apps
 **ARGVUS Passwortgenerator** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Desktop & Eingabe → Tastaturkürzel → Alle Verknüpfungen
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

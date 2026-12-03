@@ -236,3 +236,8 @@ Ana başlatıcı Quickshell/QML ve yerel Rust arama motoruyla uygulama, pencere,
 **ARGVUS Parola Üretici** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → Masaüstü & Access → Finger Shortcuts → all_shortcuts
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`

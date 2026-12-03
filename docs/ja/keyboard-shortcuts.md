@@ -230,3 +230,8 @@ Packages では、`/` が最上部の **Search** バーにフォーカスしま�
 **ARGVUS パスワード生成** · `argvus password-generator` · `Super + Shift + P`
 
 Control Center → デスクトップと入力 → キーボードショートカット → すべてのショートカット
+
+### OCR
+
+- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+D` → `argvus dictation toggle`
