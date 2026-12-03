@@ -1179,6 +1179,7 @@ if _blur_enabled then
     hl.layer_rule({ match = { namespace = "argvus-emoji" }, blur = true })
     hl.layer_rule({ match = { namespace = "argvus-web-apps" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-clipboard" }, blur = true, ignore_alpha = 0.01 })
+    hl.layer_rule({ match = { namespace = "argvus-dictation" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-password-generator" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-weather" }, blur = true, ignore_alpha = 0.01 })
@@ -1211,6 +1212,7 @@ hl.layer_rule({ match = { namespace = "argvus-keybindings" }, animation = "fade"
 hl.layer_rule({ match = { namespace = "argvus-emoji" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-web-apps" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-clipboard" }, animation = "fade" })
+hl.layer_rule({ match = { namespace = "argvus-dictation" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-password-generator" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-weather" }, animation = "fade" })
@@ -1306,11 +1308,17 @@ hl.window_rule({
   center = true,
   size = "1380 840",
 })
+hl.window_rule({
+  name = "argvus-speech-recognition",
+  match = { class = "^sh\\.argvus\\.SpeechRecognition$" },
+  float = true,
+  center = true,
+})
 -- Dedicated TUI application windows use the same compositor frame as the monitors.
 hl.window_rule({
   name = "argvus-tui-applications",
   match = {
-    class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather)-tui$",
+    class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition)-tui$",
   },
   float = true,
   maximize = false,
