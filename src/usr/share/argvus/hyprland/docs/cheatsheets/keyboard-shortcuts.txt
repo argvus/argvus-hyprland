@@ -8,6 +8,7 @@ ARGVUS Hugama (inside the terminal)
 Enter                Send
 Shift + Enter        New line (Alt + Enter or Ctrl + J on legacy terminals)
 Shift + Tab          Switch Plan / Build
+F6 / F7              Implement / continue planning, or approve / decline a requested action
 F2                   Commands and warnings
 ?                    Shortcuts (empty draft)
 Left                 Saved threads (empty draft)
