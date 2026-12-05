@@ -44,6 +44,7 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 
 | শর্টকাট | বর্ণনা |
 | --- | --- |
+| `ALT + Tab` | পরবর্তী কর্মক্ষেত্রে যান |
 | `CTRL + ALT + Right Arrow` | কাজের এলাকার মধ্যে স্থানান্তর |
 | `CTRL + ALT + Left Arrow` | কাজের এলাকার মধ্যে স্থানান্তর |
 | `Mouse extra button (mouse:276)` | কাজের এলাকার মধ্যে স্থানান্তর |
@@ -78,7 +79,7 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 | `SUPER + F` | ফুল স্ক্রিন উইন্ডো |
 | `SUPER + E` | উল্লম্ব/অনুভূমিক টগল বিভক্ত করুন |
 | `SUPER + W` | ট্যাবে গ্রুপ/আনগ্রুপ করুন |
-| `SUPER + Tab` | ট্যাবগুলির মধ্যে নেভিগেট করুন |
+| `SUPER + Tab` | পরের উইন্ডোতে ফোকাস করে সামনে আনুন (শুধু ভাসমান উইন্ডো মোডে) |
 | `SUPER + Shift + Left Arrow` | জানালা সরান |
 | `SUPER + Shift + Right Arrow` | জানালা সরান |
 | `SUPER + Shift + Up Arrow` | জানালা সরান |

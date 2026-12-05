@@ -44,6 +44,7 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 
 | Atalho | Descrição |
 | --- | --- |
+| `ALT + Tab` | Ir para o próximo espaço de trabalho |
 | `CTRL + ALT + Right Arrow` | Circular entre ambientes de trabalho |
 | `CTRL + ALT + Left Arrow` | Circular entre ambientes de trabalho |
 | `Mouse extra button (mouse:276)` | Circular entre ambientes de trabalho |
@@ -78,7 +79,7 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 | `SUPER + F` | Ecrã cheia |
 | `SUPER + E` | Alternar split vertical/horizontal |
 | `SUPER + W` | Agrupar/Desagrupar em abas |
-| `SUPER + Tab` | Navegar entre abas |
+| `SUPER + Tab` | Focar e trazer a janela seguinte para a frente (apenas no modo flutuante) |
 | `SUPER + Shift + Left Arrow` | Mover janela |
 | `SUPER + Shift + Right Arrow` | Mover janela |
 | `SUPER + Shift + Up Arrow` | Mover janela |

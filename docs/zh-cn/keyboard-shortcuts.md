@@ -41,6 +41,7 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 
 | 快捷键 | 描述 |
 | --- | --- |
+| `ALT + Tab` | 转到下一个工作区 |
 | `CTRL + ALT + Right Arrow` | 在工作区之间切换 |
 | `CTRL + ALT + Left Arrow` | 在工作区之间切换 |
 | `Mouse extra button (mouse:276)` | 在工作区之间切换 |
@@ -75,7 +76,7 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 | `SUPER + F` | 全屏窗口 |
 | `SUPER + E` | 垂直/水平分割切换 |
 | `SUPER + W` | 分组/取消分组为标签页 |
-| `SUPER + Tab` | 在标签页之间导航 |
+| `SUPER + Tab` | 聚焦下一个窗口并将其置于最前（仅限浮动窗口模式） |
 | `SUPER + Shift + Left Arrow` | 移动窗口 |
 | `SUPER + Shift + Right Arrow` | 移动窗口 |
 | `SUPER + Shift + Up Arrow` | 移动窗口 |

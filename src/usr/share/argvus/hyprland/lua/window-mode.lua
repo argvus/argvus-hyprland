@@ -218,7 +218,52 @@ return function(initial_mode, controls)
     hl.on("hyprland.start", configure_after_load)
   end
 
+  local function cycle_window()
+    if applied ~= "floating" then
+      return
+    end
+    local monitor = hl.get_active_monitor()
+    if not monitor then
+      return
+    end
+    local workspace = hl.get_active_special_workspace(monitor) or hl.get_active_workspace(monitor)
+    if not workspace then
+      return
+    end
+    local candidates = {}
+    for _, window in ipairs(hl.get_windows()) do
+      if window.workspace and window.workspace.id == workspace.id and window.mapped and not window.hidden and window.accepts_input then
+        table.insert(candidates, window)
+      end
+    end
+    -- Raising a window changes stacking order. Its address stays stable for its lifetime.
+    table.sort(candidates, function(a, b)
+      return a.address < b.address
+    end)
+    local active = hl.get_active_window()
+    local current = 0
+    for index, window in ipairs(candidates) do
+      if active and window.address == active.address then
+        current = index
+        break
+      end
+    end
+    for offset = 1, #candidates do
+      local target = candidates[(current + offset - 1) % #candidates + 1]
+      if active and target.address == active.address then
+        return
+      end
+      hl.dispatch(hl.dsp.focus({ window = target }))
+      local focused = hl.get_active_window()
+      if focused and focused.address == target.address then
+        hl.dispatch(hl.dsp.window.bring_to_top())
+        return
+      end
+    end
+  end
+
   local api = {
+    cycle_window = cycle_window,
     apply = apply,
     write_status = function()
       write_status(true)

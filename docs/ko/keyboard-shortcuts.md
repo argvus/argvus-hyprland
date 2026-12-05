@@ -41,6 +41,7 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 
 | 단축키 | 설명 |
 | --- | --- |
+| `ALT + Tab` | 다음 작업 공간으로 이동 |
 | `CTRL + ALT + Right Arrow` | 작업 영역 간 이동 |
 | `CTRL + ALT + Left Arrow` | 작업 영역 간 이동 |
 | `Mouse extra button (mouse:276)` | 작업 영역 간 이동 |
@@ -75,7 +76,7 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 | `SUPER + F` | 전체 화면 창 |
 | `SUPER + E` | 세로/가로 분할 토글 |
 | `SUPER + W` | 탭으로 그룹/그룹 해제 |
-| `SUPER + Tab` | 탭 간 이동 |
+| `SUPER + Tab` | 다음 창에 포커스를 주고 맨 앞으로 가져오기 (플로팅 모드에서만) |
 | `SUPER + Shift + Left Arrow` | 창 이동 |
 | `SUPER + Shift + Right Arrow` | 창 이동 |
 | `SUPER + Shift + Up Arrow` | 창 이동 |

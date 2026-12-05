@@ -42,6 +42,7 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 
 | Phím tắt | Mô tả |
 | --- | --- |
+| `ALT + Tab` | Chuyển đến không gian làm việc tiếp theo |
 | `CTRL + ALT + Right Arrow` | Di chuyển giữa các khu vực làm việc |
 | `CTRL + ALT + Left Arrow` | Di chuyển giữa các khu vực làm việc |
 | `Mouse extra button (mouse:276)` | Di chuyển giữa các khu vực làm việc |
@@ -76,7 +77,7 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 | `SUPER + F` | Cửa sổ toàn màn hình |
 | `SUPER + E` | Chuyển đổi chia dọc/ngang |
 | `SUPER + W` | Nhóm/Ungroup thành các tab |
-| `SUPER + Tab` | Điều hướng giữa các tab |
+| `SUPER + Tab` | Chuyển tiêu điểm sang cửa sổ tiếp theo và đưa nó lên trước (chỉ trong chế độ cửa sổ nổi) |
 | `SUPER + Shift + Left Arrow` | Di chuyển cửa sổ |
 | `SUPER + Shift + Right Arrow` | Di chuyển cửa sổ |
 | `SUPER + Shift + Up Arrow` | Di chuyển cửa sổ |

@@ -44,6 +44,7 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 
 | الاختصار | الوصف |
 | --- | --- |
+| `ALT + Tab` | انتقل إلى مساحة العمل التالية |
 | `CTRL + ALT + Right Arrow` | التنقل بين مناطق العمل |
 | `CTRL + ALT + Left Arrow` | التنقل بين مناطق العمل |
 | `Mouse extra button (mouse:276)` | التنقل بين مناطق العمل |
@@ -78,7 +79,7 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 | `SUPER + F` | نافذة ملء الشاشة |
 | `SUPER + E` | تقسيم التبديل الرأسي/الأفقي |
 | `SUPER + W` | تجميع/فك التجميع في علامات التبويب |
-| `SUPER + Tab` | التنقل بين علامات التبويب |
+| `SUPER + Tab` | التركيز على النافذة التالية وإحضارها إلى المقدمة (في وضع النوافذ العائمة فقط) |
 | `SUPER + Shift + Left Arrow` | تحريك النافذة |
 | `SUPER + Shift + Right Arrow` | تحريك النافذة |
 | `SUPER + Shift + Up Arrow` | تحريك النافذة |

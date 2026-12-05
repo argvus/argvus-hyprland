@@ -41,6 +41,7 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 
 | Raccourci | Description |
 | --- | --- |
+| `ALT + Tab` | Aller à l'espace de travail suivant |
 | `CTRL + ALT + Right Arrow` | Se déplacer entre les zones de travail |
 | `CTRL + ALT + Left Arrow` | Se déplacer entre les zones de travail |
 | `Mouse extra button (mouse:276)` | Se déplacer entre les zones de travail |
@@ -75,7 +76,7 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 | `SUPER + F` | Fenêtre en plein écran |
 | `SUPER + E` | Basculer entre fractionnement vertical/horizontal |
 | `SUPER + W` | Grouper/Dégrouper en onglets |
-| `SUPER + Tab` | Naviguer entre les onglets |
+| `SUPER + Tab` | Activer la fenêtre suivante et la placer au premier plan (mode flottant uniquement) |
 | `SUPER + Shift + Left Arrow` | Déplacer la fenêtre |
 | `SUPER + Shift + Right Arrow` | Déplacer la fenêtre |
 | `SUPER + Shift + Up Arrow` | Déplacer la fenêtre |

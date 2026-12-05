@@ -151,5 +151,52 @@ marker:close()
 api.write_status()
 assert(writes == 2, "stale status marker must be replaced")
 io.open = original_open
+-- Raising a window reorders the compositor list. The cycle must still visit
+-- every eligible window on the active workspace once before wrapping.
+api.apply("floating")
+local active = windows[1]
+local workspace = { id = 1 }
+for index, window in ipairs(windows) do
+  window.workspace = index <= 4 and workspace or { id = 2 }
+  window.accepts_input = true
+end
+windows[4].hidden = true
+hl.get_active_monitor = function()
+  return {}
+end
+hl.get_active_workspace = function()
+  return workspace
+end
+hl.get_active_special_workspace = function()
+  return nil
+end
+hl.get_active_window = function()
+  return active
+end
+hl.dsp.focus = function(options)
+  return options
+end
+hl.dsp.window.bring_to_top = function()
+  return "raise"
+end
+local raised
+hl.dispatch = function(request)
+  if request == "raise" then
+    raised = active
+    for index, window in ipairs(windows) do
+      if window == active then
+        table.remove(windows, index)
+        table.insert(windows, window)
+        break
+      end
+    end
+  else
+    active = request.window
+  end
+end
+for _, address in ipairs({ "0x2", "0x3", "0x1" }) do
+  api.cycle_window()
+  assert(active.address == address and raised == active)
+end
 hl = actual_hl
 print("ARGVUS window mode lifecycle: all assertions passed")

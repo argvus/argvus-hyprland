@@ -41,6 +41,7 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 
 | Shortcut | Beschreibung |
 | --- | --- |
+| `ALT + Tab` | Gehen Sie zum nächsten Arbeitsbereich |
 | `CTRL + ALT + Right Arrow` | Zwischen Arbeitsbereichen wechseln |
 | `CTRL + ALT + Left Arrow` | Zwischen Arbeitsbereichen wechseln |
 | `Mouse extra button (mouse:276)` | Zwischen Arbeitsbereichen wechseln |
@@ -75,7 +76,7 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 | `SUPER + F` | Fenster im Vollbild |
 | `SUPER + E` | Vertikal/Horizontal teilen (umschalten) |
 | `SUPER + W` | In Registerkarten gruppieren/aus Gruppen lösen |
-| `SUPER + Tab` | Zwischen Registerkarten navigieren |
+| `SUPER + Tab` | Nächstes Fenster fokussieren und in den Vordergrund holen (nur im schwebenden Modus) |
 | `SUPER + Shift + Left Arrow` | Fenster verschieben |
 | `SUPER + Shift + Right Arrow` | Fenster verschieben |
 | `SUPER + Shift + Up Arrow` | Fenster verschieben |

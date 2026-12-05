@@ -41,6 +41,7 @@ description: ARGVUS Hyprland の設定で提供されているショートカッ
 
 | ショートカット | 説明 |
 | --- | --- |
+| `ALT + Tab` | 次のワークスペースに移動します |
 | `CTRL + ALT + Right Arrow` | 作業領域間の移動 |
 | `CTRL + ALT + Left Arrow` | 作業領域間の移動 |
 | `Mouse extra button (mouse:276)` | 作業領域間の移動 |
@@ -75,7 +76,7 @@ description: ARGVUS Hyprland の設定で提供されているショートカッ
 | `SUPER + F` | 全画面表示 |
 | `SUPER + E` | 縦/横分割の切り替え |
 | `SUPER + W` | タブにグループ化/グループ解除 |
-| `SUPER + Tab` | タブ間を移動 |
+| `SUPER + Tab` | 次のウィンドウにフォーカスして最前面に表示（フローティングモードのみ） |
 | `SUPER + Shift + Left Arrow` | ウィンドウを移動 |
 | `SUPER + Shift + Right Arrow` | ウィンドウを移動 |
 | `SUPER + Shift + Up Arrow` | ウィンドウを移動 |

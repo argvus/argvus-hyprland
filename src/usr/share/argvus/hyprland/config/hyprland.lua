@@ -1534,8 +1534,12 @@ _argvus_bind("window.group_tabs", mod .. " + W", function()
   }))
 end)
 
--- Navigate between tabs ---------------------------------------------------------------------------
-_argvus_bind("window.next_tab", mod .. " + Tab", hl.dsp.group.next())
+-- Keep the binding ID stable for existing shortcut overrides.
+_argvus_bind("window.next_tab", mod .. " + Tab", function()
+  if argvus_window_mode then
+    argvus_window_mode.cycle_window()
+  end
+end)
 
 -- Navigate between windows ------------------------------------------------------------------------
 _argvus_bind("focus.left", mod .. " + left", hl.dsp.focus({ direction = "left" }))
@@ -1609,6 +1613,7 @@ local function workspace_prev()
   cycle_workspace(-1)
 end
 
+_argvus_bind("workspace.cycle", "ALT + Tab", workspace_next)
 _argvus_bind("workspace.next", "CTRL + ALT + right", workspace_next)
 _argvus_bind("workspace.previous", "CTRL + ALT + left", workspace_prev)
 _argvus_bind("workspace.next_mouse", "mouse:276", workspace_next, { mouse = true })

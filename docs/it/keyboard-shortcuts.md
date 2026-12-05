@@ -41,6 +41,7 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 
 | Scorciatoia | Descrizione |
 | --- | --- |
+| `ALT + Tab` | Vai allo spazio di lavoro successivo |
 | `CTRL + ALT + Right Arrow` | Spostamento tra le aree di lavoro |
 | `CTRL + ALT + Left Arrow` | Spostamento tra le aree di lavoro |
 | `Mouse extra button (mouse:276)` | Spostamento tra le aree di lavoro |
@@ -75,7 +76,7 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 | `SUPER + F` | Finestra a schermo intero |
 | `SUPER + E` | Alterna divisione verticale/orizzontale |
 | `SUPER + W` | Raggruppa/Sciogli in schede |
-| `SUPER + Tab` | Naviga tra le schede |
+| `SUPER + Tab` | Attiva e porta in primo piano la finestra successiva (solo in modalità flottante) |
 | `SUPER + Shift + Left Arrow` | Sposta finestra |
 | `SUPER + Shift + Right Arrow` | Sposta finestra |
 | `SUPER + Shift + Up Arrow` | Sposta finestra |

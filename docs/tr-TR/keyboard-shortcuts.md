@@ -44,6 +44,7 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 
 | Kısayol | Açıklama |
 | --- | --- |
+| `ALT + Tab` | Sonraki çalışma alanına git |
 | `CTRL + ALT + Right Arrow` | Çalışma alanları arasında geçiş |
 | `CTRL + ALT + Left Arrow` | Çalışma alanları arasında geçiş |
 | `Mouse extra button (mouse:276)` | Çalışma alanları arasında geçiş |
@@ -78,7 +79,7 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 | `SUPER + F` | Tam ekran pencere |
 | `SUPER + E` | Dikey/yatay bölünmüş geçiş |
 | `SUPER + W` | Sekmeler halinde grupla/grubu çöz |
-| `SUPER + Tab` | Sekmeler arasında gezinin |
+| `SUPER + Tab` | Sonraki pencereye odaklan ve onu öne getir (yalnızca yüzen pencere modunda) |
 | `SUPER + Shift + Left Arrow` | Pencereyi taşı |
 | `SUPER + Shift + Right Arrow` | Pencereyi taşı |
 | `SUPER + Shift + Up Arrow` | Pencereyi taşı |

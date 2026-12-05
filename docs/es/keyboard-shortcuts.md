@@ -41,6 +41,7 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 
 | Atajo | Descripción |
 | --- | --- |
+| `ALT + Tab` | Ir al siguiente espacio de trabajo |
 | `CTRL + ALT + Right Arrow` | Moverse entre áreas de trabajo |
 | `CTRL + ALT + Left Arrow` | Moverse entre áreas de trabajo |
 | `Mouse extra button (mouse:276)` | Moverse entre áreas de trabajo |
@@ -75,7 +76,7 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 | `SUPER + F` | Ventana a pantalla completa |
 | `SUPER + E` | Alternar división vertical/horizontal |
 | `SUPER + W` | Agrupar/Desagrupar en pestañas |
-| `SUPER + Tab` | Navegar entre pestañas |
+| `SUPER + Tab` | Enfocar y traer al frente la siguiente ventana (solo en modo flotante) |
 | `SUPER + Shift + Left Arrow` | Mover ventana |
 | `SUPER + Shift + Right Arrow` | Mover ventana |
 | `SUPER + Shift + Up Arrow` | Mover ventana |

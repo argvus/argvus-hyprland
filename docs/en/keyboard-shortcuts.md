@@ -44,6 +44,7 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 
 | Shortcut | Description |
 | --- | --- |
+| `ALT + Tab` | Go to the next workspace |
 | `CTRL + ALT + Right Arrow` | Moving between work areas |
 | `CTRL + ALT + Left Arrow` | Moving between work areas |
 | `Mouse extra button (mouse:276)` | Moving between work areas |
@@ -78,7 +79,7 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 | `SUPER + F` | Full screen window |
 | `SUPER + E` | Split vertical/horizontal toggle |
 | `SUPER + W` | Group/Ungroup into tabs |
-| `SUPER + Tab` | Navigate between tabs |
+| `SUPER + Tab` | Focus and raise the next window (Floating Windows only) |
 | `SUPER + Shift + Left Arrow` | Move window |
 | `SUPER + Shift + Right Arrow` | Move window |
 | `SUPER + Shift + Up Arrow` | Move window |

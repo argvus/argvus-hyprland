@@ -44,6 +44,7 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 
 | شارٹ کٹ | تفصیل |
 | --- | --- |
+| `ALT + Tab` | اگلے ورک اسپیس پر جائیں۔ |
 | `CTRL + ALT + Right Arrow` | کام کے علاقوں کے درمیان منتقل ہونا |
 | `CTRL + ALT + Left Arrow` | کام کے علاقوں کے درمیان منتقل ہونا |
 | `Mouse extra button (mouse:276)` | کام کے علاقوں کے درمیان منتقل ہونا |
@@ -78,7 +79,7 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 | `SUPER + F` | فل سکرین ونڈو |
 | `SUPER + E` | عمودی/افقی ٹوگل تقسیم کریں |
 | `SUPER + W` | ٹیبز میں گروپ/انگروپ |
-| `SUPER + Tab` | ٹیبز کے درمیان نیویگیٹ کریں |
+| `SUPER + Tab` | اگلی ونڈو کو فوکس کر کے سامنے لائیں (صرف فلوٹنگ ونڈوز موڈ میں) |
 | `SUPER + Shift + Left Arrow` | ونڈو کو منتقل کریں |
 | `SUPER + Shift + Right Arrow` | ونڈو کو منتقل کریں |
 | `SUPER + Shift + Up Arrow` | ونڈو کو منتقل کریں |

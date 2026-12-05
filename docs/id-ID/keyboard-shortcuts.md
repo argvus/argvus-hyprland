@@ -44,6 +44,7 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 
 | Pintasan | Deskripsi |
 | --- | --- |
+| `ALT + Tab` | Pergi ke ruang kerja berikutnya |
 | `CTRL + ALT + Right Arrow` | Perpindahan antar area kerja |
 | `CTRL + ALT + Left Arrow` | Perpindahan antar area kerja |
 | `Mouse extra button (mouse:276)` | Perpindahan antar area kerja |
@@ -78,7 +79,7 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 | `SUPER + F` | Jendela layar penuh |
 | `SUPER + E` | Pisahkan tombol vertikal/horizontal |
 | `SUPER + W` | Kelompokkan/Pisahkan ke dalam tab |
-| `SUPER + Tab` | Menavigasi antar tab |
+| `SUPER + Tab` | Fokuskan dan tampilkan jendela berikutnya di depan (hanya dalam mode jendela mengambang) |
 | `SUPER + Shift + Left Arrow` | Pindahkan jendela |
 | `SUPER + Shift + Right Arrow` | Pindahkan jendela |
 | `SUPER + Shift + Up Arrow` | Pindahkan jendela |

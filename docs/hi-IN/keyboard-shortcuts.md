@@ -44,6 +44,7 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 
 | शॉर्टकट | विवरण |
 | --- | --- |
+| `ALT + Tab` | अगले कार्यक्षेत्र पर जाएँ |
 | `CTRL + ALT + Right Arrow` | कार्य क्षेत्रों के बीच स्थानांतरण |
 | `CTRL + ALT + Left Arrow` | कार्य क्षेत्रों के बीच स्थानांतरण |
 | `Mouse extra button (mouse:276)` | कार्य क्षेत्रों के बीच स्थानांतरण |
@@ -78,7 +79,7 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 | `SUPER + F` | पूर्ण स्क्रीन विंडो |
 | `SUPER + E` | विभाजित ऊर्ध्वाधर/क्षैतिज टॉगल |
 | `SUPER + W` | टैब में समूह/असमूहीकृत करें |
-| `SUPER + Tab` | टैब के बीच नेविगेट करें |
+| `SUPER + Tab` | अगली विंडो पर फ़ोकस करके उसे सामने लाएँ (केवल फ़्लोटिंग विंडो मोड में) |
 | `SUPER + Shift + Left Arrow` | विंडो हटाएँ |
 | `SUPER + Shift + Right Arrow` | विंडो हटाएँ |
 | `SUPER + Shift + Up Arrow` | विंडो हटाएँ |
