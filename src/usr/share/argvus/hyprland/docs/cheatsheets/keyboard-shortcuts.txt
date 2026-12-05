@@ -4,12 +4,12 @@ SUPER + CTRL + Print    OCR
 SUPER + CTRL + D    ARGVUS Dictation
 SUPER + CTRL + S    Screen reader (by Orca) · argvus-assistive-tools
 
-ARGVUS Hugama (inside the terminal)
+ARGVUS Ferret (inside the terminal)
 Enter                Send
 Shift + Enter        New line (Alt + Enter or Ctrl + J on legacy terminals)
 Shift + Tab          Switch Plan / Build
 F6 / F7              Implement / continue planning, or approve / decline a requested action
-F2                   Commands and warnings
+F2                   Warnings
 ?                    Shortcuts (empty draft)
 Left                 Saved threads (empty draft)
 Ctrl + O             Copy the last response
