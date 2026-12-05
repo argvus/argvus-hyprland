@@ -9,7 +9,9 @@ Enter                Send
 Shift + Enter        New line (Alt + Enter or Ctrl + J on legacy terminals)
 Shift + Tab          Switch Plan / Build
 F6 / F7              Implement / continue planning, or approve / decline a requested action
-F2                   Warnings
+/                    Browse commands
+/permissions         Select model permissions for this thread
+F2                   Warnings (k keep and advance, Esc dismiss and close, Ctrl+O copy)
 ?                    Shortcuts (empty draft)
 Left                 Saved threads (empty draft)
 Ctrl + O             Copy the last response
