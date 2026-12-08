@@ -24,6 +24,7 @@ depends=(
 )
 optdepends=('argvus-session: session lifecycle controller used by reload keybindings and spaces-switch')
 makedepends=('gcc' 'pkgconf' 'patch' 'hyprland>=0.57.0')
+checkdepends=('jq')
 _plugins_commit=d2427d4d15b36df40468f5a58bbd67cdba19835d
 options=('!debug')
 source=(
