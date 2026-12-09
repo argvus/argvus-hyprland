@@ -116,7 +116,10 @@ case "$1" in
   # Options image
   --image-region)
     hyprshot -m region -o "$PATH_IMAGES" -f "$FILENAME_IMAGE_DATETIME"
-    satty --filename "$PATH_IMAGES/$FILENAME_IMAGE_DATETIME"
+    _image_path="$PATH_IMAGES/$FILENAME_IMAGE_DATETIME"
+    # Cancelling the selection (Esc) writes no file: there is nothing to annotate.
+    [ -f "$_image_path" ] || exit 0
+    satty --filename "$_image_path"
     ;;
 
   --image-full)
