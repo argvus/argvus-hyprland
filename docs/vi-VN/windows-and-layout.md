@@ -51,7 +51,7 @@ Các giá trị này được ghi vào trạng thái xuất hiện ARGVUS, và `
 ## Cửa sổ và không gian làm việc
 
 
-Cấu hình được đóng gói mở Trung tâm điều khiển, Snake và Trình phân tích sử dụng đĩa dưới dạng các cửa sổ nổi, căn giữa. Trình phân tích sử dụng đĩa sử dụng cùng hình học  `SUPER + SHIFT + Space` `1399 × 920` ban đầu như cửa sổ bật lên bộ nhớ trên thanh tác vụ, được áp dụng bởi quy tắc lớp cửa sổ của nó khi cửa sổ mở ra. ARGVUS Focus và ARGVUS Clock là các cửa sổ bật lên GTK layer-shell được neo bên cạnh thanh tác vụ, vì vậy chúng không phải là cửa sổ xếp lát và không sử dụng các quy tắc cửa sổ Hyprland. Thẻ báo thức của Đồng hồ là một bề mặt lớp riêng biệt (`argvus-clock-alarm`).
+Cấu hình được đóng gói mở Trung tâm điều khiển, Snake và Trình phân tích sử dụng đĩa dưới dạng các cửa sổ nổi, căn giữa. ARGVUS TODO và ARGVUS Connect cũng mở theo cách tương tự, với kích thước Trung tâm điều khiển `1380 × 840`. Trình phân tích sử dụng đĩa sử dụng cùng hình học  `SUPER + SHIFT + Space` `1399 × 920` ban đầu như cửa sổ bật lên bộ nhớ trên thanh tác vụ, được áp dụng bởi quy tắc lớp cửa sổ của nó khi cửa sổ mở ra. ARGVUS Focus và ARGVUS Clock là các cửa sổ bật lên GTK layer-shell được neo bên cạnh thanh tác vụ, vì vậy chúng không phải là cửa sổ xếp lát và không sử dụng các quy tắc cửa sổ Hyprland. Thẻ báo thức của Đồng hồ là một bề mặt lớp riêng biệt (`argvus-clock-alarm`).
 
 Bảng điều khiển sử dụng một bề mặt lớp toàn màn hình khi hộp thoại modal của nó đang mở. Các quy tắc đã đóng gói sẽ nổi, căn giữa và ghim các cửa sổ của tác nhân Polkit, cổng GTK và KDialog để các hộp thoại được khởi chạy bởi bảng điều khiển luôn nằm trên modal và có thể nhận đầu vào.
 

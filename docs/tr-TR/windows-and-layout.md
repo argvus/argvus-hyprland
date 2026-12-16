@@ -51,7 +51,7 @@ Bu değerler ARGVUS görünüm durumuna yazılır ve `argvus-config`, bunları o
 ## Pencereler ve çalışma alanları
 
 
-Paketlenmiş yapılandırma, Kontrol Merkezi, Snake ve Disk Kullanım Analizörü'nü yüzen, ortalanmış pencereler olarak açar. Disk Kullanım Analizörü, pencere açıldığında pencere sınıfı kuralı tarafından uygulanan görev çubuğu bellek açılır penceresi ile aynı başlangıç  `SUPER + SHIFT + Space` `1399 × 920` geometrisini kullanır. ARGVUS Focus ve ARGVUS Clock, görev çubuğunun yanına sabitlenmiş GTK katman-kabuğu açılır pencereleridir, bu nedenle döşenmiş pencereler değildirler ve Hyprland pencere kurallarını kullanmazlar. Saat alarm kartı ayrı bir katman yüzeyidir (`argvus-clock-alarm`).
+Paketlenmiş yapılandırma, Kontrol Merkezi, Snake ve Disk Kullanım Analizörü'nü yüzen, ortalanmış pencereler olarak açar. ARGVUS TODO ve ARGVUS Connect de aynı şekilde, Kontrol Merkezi ile aynı `1380 × 840` boyutunda açılır. Disk Kullanım Analizörü, pencere açıldığında pencere sınıfı kuralı tarafından uygulanan görev çubuğu bellek açılır penceresi ile aynı başlangıç  `SUPER + SHIFT + Space` `1399 × 920` geometrisini kullanır. ARGVUS Focus ve ARGVUS Clock, görev çubuğunun yanına sabitlenmiş GTK katman-kabuğu açılır pencereleridir, bu nedenle döşenmiş pencereler değildirler ve Hyprland pencere kurallarını kullanmazlar. Saat alarm kartı ayrı bir katman yüzeyidir (`argvus-clock-alarm`).
 
 Kontrol Paneli, modali açıkken tam ekran katman yüzeyi kullanır. Paketlenmiş kurallar, Polkit ajanını, GTK portalını ve KDialog pencerelerini yüzdürür, ortalar ve sabitler, böylece panel tarafından başlatılan dialoglar modalin üzerinde kalır ve giriş alabilir.
 
