@@ -51,7 +51,7 @@ ARGVUS 使用 Hyprland 进行平铺和浮动窗口放置。面向用户的布局
 
 Hyprland 会在活动工作区安排平铺窗口。ARGVUS 也支持浮动实用窗口；`SUPER + SHIFT + Space` 可在平铺布局和浮动布局之间切换当前窗口。工作区移动和窗口焦点由活动快捷键清单控制；详见 [Keyboard shortcuts](/docs/argvus-hyprland/keyboard-shortcuts/)。
 
-打包的配置将控制中心、贪吃蛇和磁盘使用分析器以浮动居中的窗口打开。ARGVUS TODO 和 ARGVUS Connect 以相同方式打开，尺寸与控制中心相同，为 `1380 × 840`。磁盘使用分析器使用与任务栏内存弹出窗口相同的初始几何形状 `1399 × 920`，当窗口打开时，由其窗口类规则应用。ARGVUS Focus 和 ARGVUS Clock 是 GTK 层壳弹出窗口，固定在任务栏旁边，因此它们不是平铺窗口，也不使用 Hyprland 窗口规则。时钟闹钟卡是一个单独的层面 (`argvus-clock-alarm`)。
+打包的配置将控制中心、贪吃蛇和磁盘使用分析器以浮动居中的窗口打开。ARGVUS TODO、ARGVUS Connect 和 ARGVUS Backup 以相同方式打开，尺寸与控制中心相同，为 `1380 × 840`。磁盘使用分析器使用与任务栏内存弹出窗口相同的初始几何形状 `1399 × 920`，当窗口打开时，由其窗口类规则应用。ARGVUS Focus 和 ARGVUS Clock 是 GTK 层壳弹出窗口，固定在任务栏旁边，因此它们不是平铺窗口，也不使用 Hyprland 窗口规则。时钟闹钟卡是一个单独的层面 (`argvus-clock-alarm`)。
 
 控制面板在其模态窗口打开时使用全屏层面。打包规则使 Polkit 代理、GTK 门户和 KDialog 窗口浮动、居中并固定，这样面板启动的对话框可以保持在模态窗口之上并能够接收输入。
 

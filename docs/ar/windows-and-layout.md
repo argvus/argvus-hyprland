@@ -149,6 +149,9 @@ Commands:  argvus-hyprland argvus-window-bar.service argvus-windows.service $XDG
 للمسارات المثبتة والمستخدم. للمسارات المثبتة ومسارات المستخدم.(https://github.com/hyprwm/Hyprland/blob/v>=0.57.0/src/config/values/ConfigValues.cpp)،
 
 يتم ترتيب النوافذ المتجانبة بواسطة Hyprland في مساحة العمل النشطة. ARGVUS يدعم أيضًا نوافذ الأدوات المساعدة العائمة؛ SUPER + SHIFT + Space لتبديل النافذة التي تم التركيز عليها بين التخطيطات المتجانبة والعائمة. يتم التحكم في حركة مساحة العمل وتركيز النافذة من خلال بيان ربط المفاتيح النشط؛ راجع [اختصارات لوحة المفاتيح](/docs/argvus-hyprland/keyboard-shortcuts/).
+
+تُفتح نوافذ ARGVUS TODO وARGVUS Connect وARGVUS Backup عائمة ومتمركزة، بحجم مركز التحكم `1380 × 840`.
+
 - [                                                                        ﺮﻬﻈﻤﻟﺍ](/docs/user-guide/appearance/)
 - [                                                                     ﺕﺎﻋﻮﺿﻮﻤﻟﺍ](/docs/user-guide/appearance/)
 - [                                                                   ﻡﺎﻬﻤﻟﺍ ﻂﻳﺮﺷ](/docs/argvus-shell/taskbar/)
