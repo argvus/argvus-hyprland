@@ -1265,10 +1265,11 @@ hl.window_rule({
   size = "370 420",
   center = true,
 })
--- ARGVUS TODO and ARGVUS Connect open as a window the size of the Control Center.
+-- ARGVUS TODO, ARGVUS Connect and ARGVUS Backup open as a window the size of
+-- the Control Center.
 hl.window_rule({
   name = "argvus-application-windows",
-  match = { class = "^org\\.argvus\\.(Todo|Connect)$" },
+  match = { class = "^org\\.argvus\\.(Todo|Connect|Backup)$" },
   float = true,
   maximize = false,
   size = "1380 840",
