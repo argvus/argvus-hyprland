@@ -139,13 +139,13 @@ case "$1" in
       if [ "$STATE" = "recording" ]; then
         recording_signal SIGUSR2
         echo paused > "$STATE_FILE"
-        notify-send "$(recording_name)" "$MSG_RECORDING_PAUSED"
+        notify-send -a ARGVUS -i media-record "$(recording_name)" "$MSG_RECORDING_PAUSED"
 
       # Recording resumed
       elif [ "$STATE" = "paused" ]; then
         recording_signal SIGUSR2
         echo recording > "$STATE_FILE"
-        notify-send "$(recording_name)" "$MSG_RECORDING_RESUMED"
+        notify-send -a ARGVUS -i media-record "$(recording_name)" "$MSG_RECORDING_RESUMED"
       fi
 
     # Recording started
@@ -153,7 +153,7 @@ case "$1" in
       CAPTURE_OUTPUT=$(hyprctl monitors -j 2>/dev/null | jq -r \
         '(map(select(.focused == true))[0].name // .[0].name // empty)')
       if [ -z "$CAPTURE_OUTPUT" ]; then
-        notify-send "ARGVUS" "$MSG_RECORDING_FAILED"
+        notify-send -a ARGVUS -i media-record "$MSG_RECORDING_FAILED"
         exit 1
       fi
 
@@ -175,7 +175,7 @@ case "$1" in
         --property=Type=exec \
         -- "$@"; then
         rm -f "$STATE_FILE" "$OUTPUT_FILE"
-        notify-send "ARGVUS" "$MSG_RECORDING_FAILED"
+        notify-send -a ARGVUS -i media-record "$MSG_RECORDING_FAILED"
         exit 1
       fi
 
@@ -183,10 +183,10 @@ case "$1" in
       echo recording > "$STATE_FILE"
       if ! wait_until_recording_is_stable; then
         rm -f "$STATE_FILE" "$OUTPUT_FILE"
-        notify-send "ARGVUS" "$MSG_RECORDING_FAILED"
+        notify-send -a ARGVUS -i media-record "$MSG_RECORDING_FAILED"
         exit 1
       fi
-      notify-send "$FILENAME_VIDEO_DATETIME" "$MSG_RECORDING_STARTED"
+      notify-send -a ARGVUS -i media-record "$FILENAME_VIDEO_DATETIME" "$MSG_RECORDING_STARTED"
     fi
     ;;
 
@@ -195,10 +195,10 @@ case "$1" in
       RECORDING_NAME=$(recording_name)
       recording_signal SIGINT
       rm -f "$STATE_FILE" "$OUTPUT_FILE"
-      notify-send "$RECORDING_NAME" "$MSG_RECORDING_STOPED"
+      notify-send -a ARGVUS -i media-record "$RECORDING_NAME" "$MSG_RECORDING_STOPED"
     else
       rm -f "$STATE_FILE" "$OUTPUT_FILE"
-      notify-send "$FILENAME_VIDEO_DATETIME" "$MSG_NO_RECORDING"
+      notify-send -a ARGVUS -i media-record "$FILENAME_VIDEO_DATETIME" "$MSG_NO_RECORDING"
     fi
     ;;
 esac
