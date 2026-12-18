@@ -43,7 +43,7 @@ Her kontrol bağımsızdır ve burada listelenen sayfada bulunur:
 - **Görev Çubuğu → Alanlar** — görev çubuğu üst, sol, sağ ve alt kenar boşlukları, her biri `0` ile `100` arasında. Sticky alt kenar boşluğunu varsayılan olarak `2` yapar; Spaced `18` kullanır.
 - **Görev Çubuğu → Simgeler** — görev çubuğu yardımcı grubu otomatik mi yoksa her zaman genişletilmiş davranışı mı kullanacak.
 - **Hyprland → Windows → Spaces** — iç boşluk ve dış üst/sol/sağ/alt boşluklar, her biri `0`'den `100`'ya kadar.
-- **Hyprland → Borders** — genel sınırlar: yuvarlatılmış köşeleri etkinleştir; etkinleştirildiğinde, yuvarlatma `2`'den `10`'ya kadar seçilebilir. Kenar kalınlığı da burada ayarlanır, `0`'den `10`'ya kadar.
+- **Hyprland → Borders** — genel sınırlar: yuvarlatılmış köşeleri etkinleştir; etkinleştirildiğinde, yuvarlatma `2`'den `10`'ya kadar seçilebilir. Kenar kalınlığı da burada ayarlanır, `0`'den `10`'ya kadar. Köşe yarıçapı bildirim kartları için de geçerlidir.
 - **Hyprland → Kenarlar → Gölge** — pencere gölgesi, varsayılan olarak kapalıdır. Aralığı, render gücünü, keskin köşeleri, ofsetleri ve ölçeği ayarlar ve rengi, bir renk girilmedikçe tema aksanını alfa `99` ile takip eder.
 
 Bu değerler ARGVUS görünüm durumuna yazılır ve `argvus-config`, bunları oturumun uyguladığı oluşturulmuş Hyprland dosyalarına yansıtır. Bir görev çubuğu kenar boşluğu, kabuk yüzeyinin konumunu değiştirir; dış pencere boşluğu ise döşenmiş pencere alanını değiştirir. Benzer bir görsel mesafe üretebilirler, ancak birini değiştirmek diğerini değiştirmez.

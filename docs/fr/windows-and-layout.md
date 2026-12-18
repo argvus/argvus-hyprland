@@ -41,7 +41,7 @@ Chaque contrôle est indépendant et se trouve sur la page indiquée ici :
 - **Barre des tâches → Espaces** — marges de la barre des tâches en haut, à gauche, à droite et en bas, chacune de `0` à `100`. Sticky fixe par défaut la marge inférieure à `2` ; Espacée utilise `18`.
 - **Barre des tâches → Icônes** — si le groupe d'utilitaires de la barre des tâches utilise un comportement automatique ou toujours développé.
 - **Hyprland → Fenêtres → Espaces** — espace intérieur et espaces extérieurs en haut/gauche/droite/bas, chacun de `0` à `100`.
-- **Hyprland → Bordures** — bordures générales : activer les coins arrondis ; lorsqu'activés, l'arrondi est sélectionnable de `2` à `10`. L'épaisseur des bords est également définie ici, de `0` à `10`.
+- **Hyprland → Bordures** — bordures générales : activer les coins arrondis ; lorsqu'activés, l'arrondi est sélectionnable de `2` à `10`. L'épaisseur des bords est également définie ici, de `0` à `10`. Le rayon des coins s'applique aussi aux cartes de notification.
 - **Hyprland → Bordures → Ombre** — l'ombre de la fenêtre, désactivée par défaut. Elle définit la plage, la puissance de rendu, les coins nets, les décalages et l'échelle, et sa couleur suit l'accent du thème avec alpha `99` sauf si une couleur est saisie.
 
 Ces valeurs sont écrites dans l'état d'apparence d'ARGVUS, et `argvus-config` les projette dans les fichiers générés par Hyprland, que la session applique ensuite. Une marge de barre des tâches modifie la position de la surface du shell ; un écart extérieur de fenêtre modifie la zone des fenêtres en mosaïque. Ils peuvent produire une distance visuelle similaire, mais modifier l'un ne change pas l'autre.

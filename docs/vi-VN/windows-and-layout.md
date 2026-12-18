@@ -43,7 +43,7 @@ Mỗi điều khiển là độc lập và nằm trên trang được liệt kê
 - **Thanh tác vụ → Khoảng trống** — lề trên, trái, phải và dưới của thanh tác vụ, mỗi cái từ `0` đến `100`. Sticky mặc định lề dưới là `2`; Spaced sử dụng `18`.
 - **Thanh tác vụ → Biểu tượng** — liệu nhóm tiện ích thanh tác vụ sử dụng hành vi tự động hay luôn mở rộng.
 - **Hyprland → Windows → Spaces** — khoảng cách bên trong và khoảng cách bên ngoài ở trên/trái/phải/dưới, mỗi khoảng từ `0` đến `100`.
-- **Hyprland → Borders** — viền chung: bật bo cong các góc; khi bật, mức bo cong có thể chọn từ `2` đến `10`. Độ dày viền cũng được đặt ở đây, từ `0` đến `10`.
+- **Hyprland → Borders** — viền chung: bật bo cong các góc; khi bật, mức bo cong có thể chọn từ `2` đến `10`. Độ dày viền cũng được đặt ở đây, từ `0` đến `10`. Bán kính góc cũng áp dụng cho thẻ thông báo.
 - **Hyprland → Borders → Shadow** — bóng cửa sổ, mặc định tắt. Nó thiết lập phạm vi, công suất hiển thị, các góc sắc nét, các độ lệch và tỷ lệ, và màu sắc của nó theo màu nhấn của chủ đề với alpha `99` trừ khi một màu được nhập.
 
 Các giá trị này được ghi vào trạng thái xuất hiện ARGVUS, và `argvus-config` chiếu chúng vào các tệp Hyprland được tạo mà phiên sau đó áp dụng. Lề thanh tác vụ thay đổi vị trí bề mặt của shell; khoảng trống cửa sổ bên ngoài thay đổi khu vực cửa sổ xếp gạch. Chúng có thể tạo ra khoảng cách trực quan tương tự, nhưng thay đổi cái này không làm thay đổi cái kia.

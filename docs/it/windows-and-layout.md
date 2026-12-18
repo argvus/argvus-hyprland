@@ -41,7 +41,7 @@ Ogni controllo è indipendente e si trova sulla pagina elencata qui:
 - **Barra delle applicazioni → Spazi** — margini della barra delle applicazioni in alto, a sinistra, a destra e in basso, ciascuno da `0` a `100`. Sticky imposta il margine inferiore a `2`; Spaced usa `18`.
 - **Barra delle applicazioni → Icone** — se il gruppo di utilità della barra delle applicazioni utilizza un comportamento automatico o sempre espanso.
 - **Hyprland → Finestre → Spazi** — gap interno e gap esterni in alto/sinistra/destra/basso, ciascuno da `0` a `100`.
-- **Hyprland → Bordi** — bordi generali: abilita angoli arrotondati; quando abilitato, l'arrotondamento è selezionabile da `2` a `10`. Qui si imposta anche lo spessore del bordo, da `0` a `10`.
+- **Hyprland → Bordi** — bordi generali: abilita angoli arrotondati; quando abilitato, l'arrotondamento è selezionabile da `2` a `10`. Qui si imposta anche lo spessore del bordo, da `0` a `10`. Il raggio degli angoli si applica anche alle schede di notifica.
 - **Hyprland → Bordi → Ombra** — l'ombra della finestra, disattivata per impostazione predefinita. Imposta l'intervallo, la potenza di rendering, angoli netti, offset e scala, e il suo colore segue l'accento del tema con alfa `99` a meno che non venga digitato un colore.
 
 Questi valori vengono scritti nello stato di aspetto di ARGVUS, e `argvus-config` li proietta nei file generati da Hyprland che poi la sessione applica. Un margine della barra delle applicazioni cambia la posizione della superficie della shell; un gap esterno della finestra cambia l'area delle finestre affiancate. Possono produrre una distanza visiva simile, ma cambiare uno non cambia l'altro.

@@ -43,7 +43,7 @@ Setiap kontrol bersifat independen dan berada di halaman yang tercantum di sini:
 - **Bilah Tugas → Ruang** — bilah tugas atas, kiri, kanan, dan bawah, masing-masing dari `0` hingga `100`. Sticky mengatur default margin bawah ke `2`; Spaced menggunakan `18`.
 - **Bilah Tugas → Ikon** — apakah grup utilitas bilah tugas menggunakan perilaku otomatis atau selalu diperluas.
 - **Hyprland → Windows → Spaces** — celah dalam dan celah luar atas/kiri/kanan/bawah, masing-masing dari `0` ke `100`.
-- **Hyprland → Borders** — batas umum: aktifkan sudut membulat; ketika diaktifkan, pembulatan dapat dipilih dari `2` ke `10`. Ketebalan tepi juga diatur di sini, dari `0` ke `10`.
+- **Hyprland → Borders** — batas umum: aktifkan sudut membulat; ketika diaktifkan, pembulatan dapat dipilih dari `2` ke `10`. Ketebalan tepi juga diatur di sini, dari `0` ke `10`. Radius sudut juga berlaku untuk kartu notifikasi.
 - **Hyprland → Borders → Shadow** — bayangan jendela, mati secara default. Ini mengatur jangkauan, daya render, sudut tajam, offset dan skala, dan warnanya mengikuti aksen tema dengan alpha `99` kecuali jika warna diketik.
 
 Nilai-nilai ini dituliskan ke status tampilan ARGVUS, dan `argvus-config` memproyeksikannya ke dalam file Hyprland yang dihasilkan yang kemudian diterapkan oleh sesi. Margin taskbar mengubah posisi permukaan shell; celah jendela luar mengubah area jendela yang ditile. Keduanya dapat menghasilkan jarak visual yang serupa, tetapi mengubah satu tidak mengubah yang lain.

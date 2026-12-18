@@ -41,7 +41,7 @@ Cada control es independiente y se encuentra en la página que se indica aquí:
 - **Barra de tareas → Espacios** — márgenes de la barra de tareas superior, izquierdo, derecho e inferior, cada uno de `0` a `100`. Sticky establece por defecto el margen inferior en `2`; Spaced usa `18`.
 - **Barra de tareas → Iconos** — si el grupo de utilidades de la barra de tareas utiliza comportamiento automático o siempre expandido.
 - **Hyprland → Ventanas → Espacios** — espacio interno y márgenes externos superior/izquierdo/derecho/inferior, cada uno de `0` a `100`.
-- **Hyprland → Bordes** — bordes generales: habilitar esquinas redondeadas; cuando está habilitado, el redondeo se puede seleccionar de `2` a `10`. El grosor del borde también se establece aquí, de `0` a `10`.
+- **Hyprland → Bordes** — bordes generales: habilitar esquinas redondeadas; cuando está habilitado, el redondeo se puede seleccionar de `2` a `10`. El grosor del borde también se establece aquí, de `0` a `10`. El radio de las esquinas también se aplica a las tarjetas de notificación.
 - **Hyprland → Bordes → Sombra** — la sombra de la ventana, desactivada por defecto. Establece el rango, potencia de renderizado, esquinas definidas, desplazamientos y escala, y su color sigue el acento del tema con alfa `99` a menos que se escriba un color.
 
 Estos valores se escriben en el estado de apariencia de ARGVUS, y `argvus-config` los proyecta en los archivos generados de Hyprland que luego aplica la sesión. Un margen de la barra de tareas cambia la posición de la superficie del shell; un espacio entre ventanas externas cambia el área de ventanas en mosaico. Pueden producir una distancia visual similar, pero cambiar uno no cambia el otro.
