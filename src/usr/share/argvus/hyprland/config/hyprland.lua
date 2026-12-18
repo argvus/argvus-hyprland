@@ -1334,7 +1334,7 @@ hl.window_rule({
 hl.window_rule({
   name = "argvus-tui-applications",
   match = {
-    class = "^argvus-(launcher|clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition|ocr)-tui$",
+    class = "^argvus-(clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition|ocr)-tui$",
   },
   float = true,
   maximize = false,
@@ -1349,6 +1349,17 @@ hl.window_rule({
   maximize = false,
   center = true,
 })
+-- The Launcher opens next to the taskbar. `argvus launcher` calls this global again
+-- before opening the window, because moving the taskbar does not reload Hyprland.
+do
+  local ok, place = pcall(dofile, _system_config .. "/hyprland/lua/launcher-window.lua")
+  if ok then
+    argvus_launcher_window = place
+    place(_spaces_taskbar_pos)
+  else
+    print("ARGVUS: launcher window rule unavailable: " .. tostring(place))
+  end
+end
 hl.window_rule({
   name = "argvus-tui-launcher-blur",
   match = { class = "^argvus-launcher-tui$" },
