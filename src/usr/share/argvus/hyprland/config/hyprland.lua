@@ -1162,7 +1162,9 @@ local _blur_layer_surfaces = {
   { namespace = "argvus-control-panel|quickshell", surface = "control-panel" },
   { namespace = "argvus-widget-telemetry", surface = "widget-telemetry" },
   { namespace = "argvus-launcher", surface = "launcher" },
-  { namespace = "dunst" },
+  -- Dunst names its layer surface "notifications". All cards share that surface:
+  -- ignore_alpha keeps the rounded corners and the gaps between cards unblurred.
+  { namespace = "notifications", ignore_alpha = 0.2 },
 }
 
 -- The loading splash must appear and leave in a single frame. A layer fade
@@ -1192,7 +1194,7 @@ if _blur_enabled then
       if surface == "taskbar" then
         hl.layer_rule({ match = { namespace = layer.namespace }, blur = true, ignore_alpha = 0.01 })
       else
-        hl.layer_rule({ match = { namespace = layer.namespace }, blur = true })
+        hl.layer_rule({ match = { namespace = layer.namespace }, blur = true, ignore_alpha = layer.ignore_alpha })
       end
     end
   end
@@ -1219,6 +1221,9 @@ hl.layer_rule({ match = { namespace = "argvus-password-generator" }, animation =
 hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-weather" }, animation = "fade" })
 hl.layer_rule({ match = { namespace = "argvus-ai-agents" }, animation = "fade" })
+
+-- Notification cards enter from the screen edge they are anchored to.
+hl.layer_rule({ match = { namespace = "notifications" }, animation = "slide right" })
 
 -- The Shell fades the taskbar itself when SUPER + Backspace toggles it, so the
 -- compositor must map and unmap the surface without a layer animation.

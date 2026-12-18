@@ -120,6 +120,17 @@ apply_file_rounding() {
 apply_taskbar_rounding() {
   apply_file_rounding "$TASKBAR_CSS"
   apply_file_rounding "$TASKBAR_SYSINFO_CSS"
+  apply_notification_rounding
+}
+
+# The notification cards have the same corners as the windows. The command does
+# nothing when they already match. Notifications are optional here: a failure
+# must not stop the layout change.
+apply_notification_rounding() {
+  command -v argvus >/dev/null 2>&1 || return 0
+  _card_rounding="$ROUNDING"
+  [ "$ROUNDED" = 1 ] || _card_rounding=0
+  argvus notifications corners "$_card_rounding" >/dev/null 2>&1 || true
 }
 
 apply_runtime() {
