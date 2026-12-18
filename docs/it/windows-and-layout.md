@@ -148,6 +148,6 @@ In Floating Windows, la × della barra del titolo ARGVUS chiude subito le finest
 
 ### ARGVUS TUI
 
-Le applicazioni TUI di ARGVUS si aprono in finestre flottanti centrate e senza schede. Il Launcher sfoca lo sfondo quando trasparenza e sfocatura sono attive.
+Le applicazioni TUI di ARGVUS si aprono in finestre flottanti centrate e senza schede. Il Launcher fa eccezione: la sua finestra si apre di 115 × 25 celle, centrata orizzontalmente e a 40 px dalla barra delle applicazioni. Con la barra in alto scorre dall'alto, con la barra in basso dal basso, e resta visibile su tutti gli spazi di lavoro mentre è aperta. Il Launcher sfoca lo sfondo quando trasparenza e sfocatura sono attive.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 celle

@@ -169,6 +169,6 @@ Trong chế độ Floating Windows, nút × trên thanh tiêu đề ARGVUS đón
 
 ### ARGVUS TUI
 
-Các ứng dụng TUI của ARGVUS mở trong cửa sổ nổi ở giữa màn hình, không có thẻ. Nền của Launcher được làm mờ khi bật độ trong suốt và hiệu ứng làm mờ.
+Các ứng dụng TUI của ARGVUS mở trong cửa sổ nổi ở giữa màn hình, không có thẻ. Launcher là ngoại lệ: cửa sổ mở với kích thước 115 × 25 ô, căn giữa theo chiều ngang và cách thanh tác vụ 40 px. Khi thanh tác vụ ở trên, cửa sổ trượt xuống từ trên; khi ở dưới, trượt lên từ dưới, và luôn hiển thị trên mọi không gian làm việc khi đang mở. Nền của Launcher được làm mờ khi bật độ trong suốt và hiệu ứng làm mờ.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 ô

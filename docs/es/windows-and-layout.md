@@ -147,6 +147,6 @@ En Floating Windows, la × de la barra de título de ARGVUS cierra al instante l
 
 ### ARGVUS TUI
 
-Las aplicaciones TUI de ARGVUS se abren en ventanas flotantes centradas y sin pestañas. El lanzador difumina el fondo cuando la transparencia y el desenfoque están activados.
+Las aplicaciones TUI de ARGVUS se abren en ventanas flotantes centradas y sin pestañas. El lanzador es la excepción: su ventana se abre de 115 × 25 celdas, centrada horizontalmente y a 40 px de la barra de tareas. Con la barra arriba, desciende desde arriba; con la barra abajo, sube desde abajo. Mientras está abierta, permanece visible en todas las áreas de trabajo. El lanzador difumina el fondo cuando la transparencia y el desenfoque están activados.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 celdas

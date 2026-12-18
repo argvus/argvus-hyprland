@@ -169,6 +169,6 @@ Floating Windows modunda ARGVUS başlık çubuğundaki ×, yalnızca boşta kabu
 
 ### ARGVUS TUI
 
-ARGVUS TUI uygulamaları sekmesiz, ortalanmış yüzen pencerelerde açılır. Saydamlık ve bulanıklaştırma etkinken başlatıcının arka planı bulanıklaşır.
+ARGVUS TUI uygulamaları sekmesiz, ortalanmış yüzen pencerelerde açılır. Başlatıcı bir istisnadır: penceresi 115 × 25 hücre boyutunda açılır, yatayda ortalanır ve görev çubuğundan 40 px uzakta durur. Görev çubuğu üstteyse yukarıdan, altta ise aşağıdan kayarak açılır ve açık olduğu sürece tüm çalışma alanlarında görünür. Saydamlık ve bulanıklaştırma etkinken başlatıcının arka planı bulanıklaşır.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 hücre

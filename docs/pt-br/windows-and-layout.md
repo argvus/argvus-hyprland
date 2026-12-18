@@ -166,6 +166,6 @@ Em Floating Windows, o × da barra de título do ARGVUS fecha imediatamente jane
 
 ### ARGVUS TUI
 
-As aplicações TUI do ARGVUS abrem em janelas flutuantes centralizadas e sem abas. O Launcher desfoca o fundo quando a transparência e o desfoque estão ativos.
+As aplicações TUI do ARGVUS abrem em janelas flutuantes centralizadas e sem abas. O Launcher é a exceção: a janela abre com 115 × 25 células, centralizada na horizontal e a 40 px da barra de tarefas. Com a barra no topo, ela desliza de cima; com a barra embaixo, sobe de baixo, e fica visível em todas as áreas de trabalho enquanto estiver aberta. O Launcher desfoca o fundo quando a transparência e o desfoque estão ativos.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 células

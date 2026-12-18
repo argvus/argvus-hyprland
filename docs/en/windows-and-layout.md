@@ -165,6 +165,6 @@ In Floating Windows, the ARGVUS title-bar × closes managed Kitty windows immedi
 
 ### ARGVUS TUI
 
-ARGVUS TUI applications open in centered floating windows without tabs. The Launcher blurs its background when transparency and blur are enabled.
+ARGVUS TUI applications open in centered floating windows without tabs. The Launcher is the exception: its window opens at 115 × 25 cells, centered horizontally and 40 px from the taskbar. It slides down from the top when the taskbar is at the top, and up from the bottom when the taskbar is at the bottom. It stays visible on every workspace while open. The Launcher blurs its background when transparency and blur are enabled.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 cells

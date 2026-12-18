@@ -148,6 +148,6 @@ Im Modus Floating Windows schließt das × der ARGVUS-Titelleiste verwaltete Kit
 
 ### ARGVUS TUI
 
-Die ARGVUS-TUI-Anwendungen öffnen sich in zentrierten, schwebenden Fenstern ohne Tabs. Bei aktivierter Transparenz und Unschärfe wird der Hintergrund des Launchers unscharf dargestellt.
+Die ARGVUS-TUI-Anwendungen öffnen sich in zentrierten, schwebenden Fenstern ohne Tabs. Der Launcher ist die Ausnahme: Sein Fenster öffnet sich mit 115 × 25 Zellen, horizontal zentriert und 40 px von der Taskleiste entfernt. Liegt die Taskleiste oben, gleitet es von oben herein, liegt sie unten, von unten. Solange es geöffnet ist, bleibt es auf allen Arbeitsflächen sichtbar. Bei aktivierter Transparenz und Unschärfe wird der Hintergrund des Launchers unscharf dargestellt.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 Zellen

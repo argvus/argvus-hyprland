@@ -148,6 +148,6 @@ En mode Floating Windows, le × de la barre de titre ARGVUS ferme immédiatement
 
 ### ARGVUS TUI
 
-Les applications TUI d’ARGVUS s’ouvrent dans des fenêtres flottantes centrées et sans onglets. L’arrière-plan du lanceur est flouté lorsque la transparence et le flou sont activés.
+Les applications TUI d’ARGVUS s’ouvrent dans des fenêtres flottantes centrées et sans onglets. Le lanceur fait exception : sa fenêtre s’ouvre en 115 × 25 cellules, centrée horizontalement et à 40 px de la barre des tâches. Si la barre est en haut, la fenêtre glisse depuis le haut ; si elle est en bas, depuis le bas. Tant qu’elle est ouverte, elle reste visible sur tous les espaces de travail. L’arrière-plan du lanceur est flouté lorsque la transparence et le flou sont activés.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 cellules

@@ -169,6 +169,6 @@ Dalam Floating Windows, tombol × pada bilah judul ARGVUS langsung menutup jende
 
 ### ARGVUS TUI
 
-Aplikasi TUI ARGVUS terbuka di jendela mengambang yang terpusat tanpa tab. Latar belakang Launcher diburamkan saat transparansi dan efek buram aktif.
+Aplikasi TUI ARGVUS terbuka di jendela mengambang yang terpusat tanpa tab. Launcher menjadi pengecualian: jendelanya terbuka dengan ukuran 115 × 25 sel, terpusat secara horizontal dan berjarak 40 px dari taskbar. Jika taskbar di atas, jendela meluncur dari atas; jika di bawah, meluncur dari bawah. Selama terbuka, jendela tetap terlihat di semua workspace. Latar belakang Launcher diburamkan saat transparansi dan efek buram aktif.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 sel
