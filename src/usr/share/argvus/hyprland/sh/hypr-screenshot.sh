@@ -123,7 +123,8 @@ case "$1" in
     ;;
 
   --image-full)
-    hyprshot -m output -o "$PATH_IMAGES" -f "$FILENAME_IMAGE_DATETIME"
+    # Capture the whole active monitor immediately, without any mouse selection.
+    hyprshot -m active -m output -o "$PATH_IMAGES" -f "$FILENAME_IMAGE_DATETIME"
     ;;
 
   --image-window)
