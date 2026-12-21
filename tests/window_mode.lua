@@ -105,6 +105,16 @@ callbacks["window.open"](sixth)
 assert(sixth.floating)
 api.apply("tile")
 assert(sixth.floating, "pending application rules must retain their natural floating origin")
+-- Layout remains available when the decoration plugin cannot initialize.
+third.floating = false
+api = factory("tile", function()
+  error("hyprbars unavailable")
+end)
+api.apply("floating")
+assert(api.is_floating() and third.floating)
+api.apply("tile")
+assert(not api.is_floating() and not third.floating)
+api = factory("tile")
 -- Decorations may reset layout state after the natural floating origin is seen.
 api.apply("floating")
 local seventh = { address = "0x7", pid = 70, initial_class = "decorated-dialog", mapped = true, floating = true, pending_tile = true }

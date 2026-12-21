@@ -14,6 +14,7 @@ return function(initial_mode, controls)
   local applied = "tile"
   local last_error = ""
   local changing = false
+  local decoration_error
   local opened = {}
   for _, window in ipairs(hl.get_windows()) do
     opened[window.address] = true
@@ -127,8 +128,15 @@ return function(initial_mode, controls)
       -- Decoration changes can schedule property refreshes that alter layout.
       -- Apply them before converting windows so the requested mode wins.
       if controls then
-        controls(mode)
-        hl.exec_scheduled_prop_refresh_immediately()
+        local configured, reason = pcall(controls, mode)
+        local problem = not configured and tostring(reason) or nil
+        if problem and problem ~= decoration_error then
+          print("ARGVUS: window controls unavailable: " .. problem)
+        end
+        decoration_error = problem
+        if configured then
+          hl.exec_scheduled_prop_refresh_immediately()
+        end
       end
       -- Snapshot every tiled member before a dispatcher can affect its group.
       if mode == "floating" then
@@ -269,7 +277,7 @@ return function(initial_mode, controls)
       write_status(true)
     end,
     is_floating = function()
-      return mode == "floating"
+      return applied == "floating"
     end,
   }
   local ok, failure = pcall(apply, initial_mode)

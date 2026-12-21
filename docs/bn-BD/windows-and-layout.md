@@ -131,6 +131,8 @@ argvus control-center hyprland animations windows
 
 সেশনটি `argvus-windows.service` এবং `argvus-window-bar.service`-এর মালিক। পরে এটি তার Quickshell শিশুটি Tile-এ নিষ্ক্রিয় রাখে। hyprbars প্লাগইনটি `argvus-hyprland` দ্বারা bundled, Hyprland >=0.57.0 ABI-এর জন্য x86_64-এ তৈরি; এটি ব্যবহারকারীর হোম ডিরেক্টরিতে compiled নয়। কম্পোজিটর ABI আপডেট দিয়ে প্লাগইনটি পুনর্নির্মাণ করুন।
 
+তৈরি প্যাকেজটির জন্য কম্পাইলের সময় ব্যবহৃত Hyprland প্যাকেজের ঠিক একই সংস্করণ প্রয়োজন। Hyprland আপগ্রেডের সময় উভয় প্যাকেজ একসঙ্গে পুনর্নির্মাণ ও আপডেট করুন।
+
 টাস্কবার ও টেলিমেট্রি উইজেট `argvus-shell.service` পরিচালিত Quickshell প্রক্রিয়ার স্বাধীন সারফেস। প্রতিটি সারফেস নিয়ন্ত্রণ করতে `argvus-taskbar.service` ও `argvus-widget-telemetry.service` ব্যবহার করুন।
 
 Commands: `argvus windows list --json`, `watch --json`, `position top|bottom`, `restore-all`, এবং `minimize|restore|activate|maximize|close ADDRESS`। উইন্ডোর ঠিকানা তালিকা থেকে আসে। `position top --persist` পছন্দ সংরক্ষণ/প্রকল্প করে মূল বার পুনরায় শুরু না করেই। কনফিগারেশন এবং রUNTIME ত্রুটি বিশদ জার্নালে লেখা হয়; দৃশ্যমান কর্ম ব্যর্থতাগুলিও অনূদিত নোটিফিকেশন দেখায়।

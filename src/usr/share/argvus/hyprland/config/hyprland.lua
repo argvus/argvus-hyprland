@@ -1505,18 +1505,22 @@ _argvus_bind("window.toggle_floating", mod .. " + SHIFT + space", function()
   if argvus_window_mode and argvus_window_mode.is_floating() then
     return
   end
-  hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
+  local win = hl.get_active_window()
+  if not win then
+    return
+  end
+  hl.dispatch(hl.dsp.window.float({ action = "toggle", window = win }))
   hl.exec_scheduled_prop_refresh_immediately()
 
-  local win = hl.get_active_window()
-
-  if win and win.floating then
+  local monitor = win.monitor
+  if win.floating and monitor then
+    local size, reserved = monitor.mode, monitor.reserved
     hl.dispatch(hl.dsp.window.resize({
-      x = 1399,
-      y = 920,
+      x = math.max(1, math.min(1399, math.floor(size.width - reserved.left - reserved.right))),
+      y = math.max(1, math.min(920, math.floor(size.height - reserved.top - reserved.bottom))),
+      window = win,
     }))
-
-    hl.dispatch(hl.dsp.window.center())
+    hl.dispatch(hl.dsp.window.center({ window = win }))
   end
 end)
 

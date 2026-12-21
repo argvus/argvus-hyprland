@@ -1,6 +1,17 @@
 -- Additional server-side title bars are intentionally uniform in Floating.
-local plugin = os.getenv("ARGVUS_HYPRBARS_PLUGIN") or "/usr/lib/argvus/hyprland/hyprbars.so"
-hl.plugin.load(plugin)
+local directory = "/usr/lib/argvus/hyprland/"
+local plugin = os.getenv("ARGVUS_HYPRBARS_PLUGIN")
+if not plugin then
+  local manifest = io.open(directory .. "hyprbars.path", "r")
+  local name = manifest and manifest:read("*l")
+  if manifest then
+    manifest:close()
+  end
+  if name and name:match("^hyprbars%-%x+%.so$") then
+    plugin = directory .. name
+  end
+end
+hl.plugin.load(plugin or directory .. "hyprbars.so")
 
 local function palette()
   local config = os.getenv("ARGVUS_CONFIG_HOME") or os.getenv("XDG_CONFIG_HOME") or (os.getenv("HOME") .. "/.config")
