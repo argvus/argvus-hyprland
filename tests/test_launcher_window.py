@@ -12,7 +12,7 @@ MODULE = ROOT / "src/usr/share/argvus/hyprland/lua/launcher-window.lua"
 
 @unittest.skipUnless(shutil.which("Hyprland"), "Hyprland is required")
 class LauncherWindow(unittest.TestCase):
-    def test_rule_follows_the_taskbar_edge(self):
+    def test_rule_covers_the_monitor(self):
         Path("/tmp/argvus").mkdir(exist_ok=True)
         with tempfile.TemporaryDirectory(prefix="lw-", dir="/tmp/argvus") as directory:
             environment = dict(os.environ, XDG_RUNTIME_DIR=directory,

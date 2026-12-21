@@ -171,6 +171,6 @@ Dalam Floating Windows, tombol × pada bilah judul ARGVUS langsung menutup jende
 
 ### ARGVUS TUI
 
-Aplikasi TUI ARGVUS terbuka di jendela mengambang yang terpusat tanpa tab. Launcher menjadi pengecualian: jendelanya terbuka dengan ukuran 115 × 25 sel, terpusat secara horizontal dan berjarak 40 px dari taskbar. Jika taskbar di atas, jendela meluncur dari atas; jika di bawah, meluncur dari bawah. Selama terbuka, jendela tetap terlihat di semua workspace. Latar belakang Launcher diburamkan saat transparansi dan efek buram aktif.
+Aplikasi TUI ARGVUS terbuka di jendela mengambang yang terpusat tanpa tab. Launcher menjadi pengecualian: ia berjalan seperti Launcher GTK, sebagai panel Kitty pada layer overlay layer-shell yang menutupi seluruh monitor, termasuk taskbar. Ini bukan jendela, sehingga aturan jendela, bingkai, bayangan, sudut membulat, maupun animasi jendela tidak berlaku. Latar di sekitar panel sepenuhnya transparan; saat blur aktif, Hyprland memburamkan semua yang ada di belakangnya, termasuk taskbar, tanpa tint; saat blur nonaktif, desktop terlihat tanpa diburamkan. TUI menggambar panelnya sendiri dengan bingkai berukuran 115 × 25 sel, terpusat secara horizontal dengan sepertiga ruang vertikal kosong di atasnya. Panel bersifat buram seperti panel Launcher GTK, sehingga pengaturan transparansi Launcher tidak berlaku untuknya. Keyboard dikunci selama Launcher terbuka. Klik latar atau tekan Esc untuk menutup Launcher.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 sel

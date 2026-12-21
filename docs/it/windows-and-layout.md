@@ -150,6 +150,6 @@ In Floating Windows, la × della barra del titolo ARGVUS chiude subito le finest
 
 ### ARGVUS TUI
 
-Le applicazioni TUI di ARGVUS si aprono in finestre flottanti centrate e senza schede. Il Launcher fa eccezione: la sua finestra si apre di 115 × 25 celle, centrata orizzontalmente e a 40 px dalla barra delle applicazioni. Con la barra in alto scorre dall'alto, con la barra in basso dal basso, e resta visibile su tutti gli spazi di lavoro mentre è aperta. Il Launcher sfoca lo sfondo quando trasparenza e sfocatura sono attive.
+Le applicazioni TUI di ARGVUS si aprono in finestre flottanti centrate e senza schede. Il Launcher fa eccezione: funziona come il Launcher GTK, come pannello Kitty sul livello overlay di layer-shell che copre tutto il monitor, barra delle applicazioni compresa. Non è una finestra, quindi non si applicano regole di finestra, bordo, ombra, angoli arrotondati né animazione di finestra. Lo sfondo attorno al pannello è completamente trasparente; con la sfocatura attiva, Hyprland sfoca tutto ciò che sta dietro, barra delle applicazioni compresa, senza tinta; con la sfocatura disattivata, il desktop si vede non sfocato. La TUI disegna un proprio pannello con bordo di 115 × 25 celle, centrato orizzontalmente e con un terzo dello spazio verticale libero sopra. Il pannello è opaco, come il pannello del Launcher GTK, quindi l'impostazione di trasparenza del Launcher non si applica. La tastiera viene catturata mentre il Launcher è aperto. Un clic sullo sfondo o Esc chiude il Launcher.
 
 **ARGVUS Emoji (TUI)** · 100 × 25 celle

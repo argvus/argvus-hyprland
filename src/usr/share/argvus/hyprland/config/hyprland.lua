@@ -1162,6 +1162,8 @@ local _blur_layer_surfaces = {
   { namespace = "argvus-control-panel|quickshell", surface = "control-panel" },
   { namespace = "argvus-widget-telemetry", surface = "widget-telemetry" },
   { namespace = "argvus-launcher", surface = "launcher" },
+  -- The Launcher TUI: a Kitty panel on the overlay layer, blurred like the GTK one.
+  { namespace = "argvus-launcher-tui", surface = "launcher" },
   -- Dunst names its layer surface "notifications". All cards share that surface:
   -- ignore_alpha keeps the rounded corners and the gaps between cards unblurred.
   { namespace = "notifications", ignore_alpha = 0.2 },
@@ -1348,22 +1350,6 @@ hl.window_rule({
   float = true,
   maximize = false,
   center = true,
-})
--- The Launcher opens next to the taskbar. `argvus launcher` calls this global again
--- before opening the window, because moving the taskbar does not reload Hyprland.
-do
-  local ok, place = pcall(dofile, _system_config .. "/hyprland/lua/launcher-window.lua")
-  if ok then
-    argvus_launcher_window = place
-    place(_spaces_taskbar_pos)
-  else
-    print("ARGVUS: launcher window rule unavailable: " .. tostring(place))
-  end
-end
-hl.window_rule({
-  name = "argvus-tui-launcher-blur",
-  match = { class = "^argvus-launcher-tui$" },
-  no_blur = not (_blur_enabled and _theme_effect_enabled("launcher.blur", _blur_default)),
 })
 hl.window_rule({
   match = { class = "argvus-password-generator" },
