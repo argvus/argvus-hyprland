@@ -164,6 +164,9 @@ In **Spaced + Floating**، ۔ﮯﮨ ﺎﺘﮭﭩﯿﺑ ﺭﺪﻧﺍ ﮯﮐ ﺭ�
  انسٹال اور صارف کے راستوں کے لیے۔ انسٹال کردہ اور صارف کے راستوں کے لیے۔(https://github.com/hyprwm/Hyprland/blob/v>=0.57.0/src/config/values/ConfigValues.cpp)،
 
 ٹائل شدہ کھڑکیوں کو Hyprland کے ذریعہ فعال ورک اسپیس پر ترتیب دیا گیا ہے۔ ARGVUS فلوٹنگ یوٹیلیٹی ونڈوز کو بھی سپورٹ کرتا ہے۔ SUPER + SHIFT + Space فوکسڈ ونڈو کو ٹائلڈ اور فلوٹنگ لے آؤٹ کے درمیان ٹوگل کرتا ہے۔ ورک اسپیس کی نقل و حرکت اور ونڈو فوکس کو فعال کی بائنڈنگ مینی فیسٹ کے ذریعے کنٹرول کیا جاتا ہے۔ دیکھیں [کی بورڈ شارٹ کٹس](/docs/argvus-hyprland/keyboard-shortcuts/)۔
+
+ARGVUS TODO، ARGVUS Connect اور ARGVUS Backup تیرتی ہوئی، مرکز میں رکھی ہوئی ونڈوز کے طور پر، کنٹرول سینٹر کے سائز `1380 × 840` میں، ونڈو اور ٹرمینل انٹرفیس دونوں میں کھلتی ہیں۔
+
 - [                                                                     ﻞﮑﺷ ﯼﺮﮨﺎﻇ](/docs/user-guide/appearance/)
 - [                                                                       ﺕﺎﻋﻮﺿﻮﻣ](/docs/user-guide/appearance/)
 - [                                                                      ﺭﺎﺑ ﮏﺳﺎﭨ](/docs/argvus-shell/taskbar/)
