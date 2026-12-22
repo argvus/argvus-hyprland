@@ -173,4 +173,4 @@ Trong chế độ Floating Windows, nút × trên thanh tiêu đề ARGVUS đón
 
 Các ứng dụng TUI của ARGVUS mở trong cửa sổ nổi ở giữa màn hình, không có thẻ. Launcher là ngoại lệ: nó chạy giống Launcher GTK, dưới dạng bảng Kitty trên lớp overlay của layer-shell, phủ kín toàn màn hình, kể cả thanh tác vụ. Nó không phải cửa sổ nên không áp dụng quy tắc cửa sổ, viền, bóng đổ, góc bo tròn hay hiệu ứng cửa sổ. Nền quanh bảng hoàn toàn trong suốt; khi bật làm mờ, Hyprland làm mờ mọi thứ phía sau, kể cả thanh tác vụ, không có lớp màu; khi tắt, màn hình nền hiện ra không bị mờ. TUI tự vẽ bảng có viền 115 × 25 ô, căn giữa theo chiều ngang và chừa một phần ba khoảng trống phía trên. Bảng đục như bảng Launcher GTK, nên cài đặt độ trong suốt của Launcher không áp dụng cho nó. Bàn phím được giữ khi Launcher đang mở. Nhấp vào nền hoặc nhấn Esc để đóng Launcher.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 ô
+**ARGVUS Emoji (TUI)** · 110 × 28 ô

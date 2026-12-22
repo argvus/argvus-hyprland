@@ -170,4 +170,4 @@ Em Floating Windows, o × da barra de título do ARGVUS fecha imediatamente jane
 
 As aplicações TUI do ARGVUS abrem em janelas flutuantes centradas e sem separadores. O Launcher é a exceção: funciona como o Launcher GTK, como um painel Kitty na camada overlay do layer-shell que cobre o monitor inteiro, incluindo a barra de tarefas. Não é uma janela, pelo que não se aplicam regras de janela, contorno, sombra, cantos arredondados nem animação de janela. O fundo à volta do painel é totalmente transparente; com o desfoque ativo, o Hyprland desfoca tudo o que está atrás, incluindo a barra de tarefas, sem tom; com o desfoque desativado, o ambiente de trabalho aparece sem desfoque. A TUI desenha o seu próprio painel com contorno de 115 × 25 células, centrado na horizontal e com um terço do espaço vertical livre por cima. O painel é opaco, como o painel do Launcher GTK, pelo que a definição de transparência do Launcher não se aplica. O teclado fica capturado enquanto o Launcher estiver aberto. Clicar no fundo ou premir Esc fecha o Launcher.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 células
+**ARGVUS Emoji (TUI)** · 110 × 28 células

@@ -152,4 +152,4 @@ En mode Floating Windows, le × de la barre de titre ARGVUS ferme immédiatement
 
 Les applications TUI d’ARGVUS s’ouvrent dans des fenêtres flottantes centrées et sans onglets. Le lanceur fait exception : il fonctionne comme le lanceur GTK, sous forme de panneau Kitty sur la couche overlay de layer-shell qui couvre tout le moniteur, barre des tâches comprise. Ce n’est pas une fenêtre : aucune règle de fenêtre, bordure, ombre, coin arrondi ni animation de fenêtre ne s’applique. Le fond autour du panneau est entièrement transparent ; lorsque le flou est activé, Hyprland floute tout ce qui se trouve derrière, barre des tâches comprise, sans teinte ; sans flou, le bureau apparaît non flouté. La TUI dessine son propre panneau encadré de 115 × 25 cellules, centré horizontalement avec un tiers de l’espace vertical libre au-dessus. Le panneau est opaque, comme le panneau du lanceur GTK ; le réglage de transparence du lanceur ne s’applique pas. Le clavier est capturé pendant que le lanceur est ouvert. Un clic sur le fond ou la touche Échap ferme le lanceur.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 cellules
+**ARGVUS Emoji (TUI)** · 110 × 28 cellules

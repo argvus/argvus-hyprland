@@ -152,4 +152,4 @@ Im Modus Floating Windows schließt das × der ARGVUS-Titelleiste verwaltete Kit
 
 Die ARGVUS-TUI-Anwendungen öffnen sich in zentrierten, schwebenden Fenstern ohne Tabs. Der Launcher ist die Ausnahme: Er läuft wie der GTK-Launcher als Kitty-Panel auf der Layer-Shell-Overlay-Ebene, das den gesamten Monitor abdeckt, einschließlich der Taskleiste. Er ist kein Fenster, daher gelten keine Fensterregeln, kein Rahmen, Schatten, keine Ecken und keine Fensteranimation. Der Hintergrund um das Panel ist vollständig transparent; ist die Unschärfe aktiviert, macht Hyprland alles dahinter unscharf, einschließlich der Taskleiste, ohne Tönung. Ist sie deaktiviert, scheint der Desktop unverschwommen durch. Die TUI zeichnet ein eigenes Panel mit Rahmen, 115 × 25 Zellen groß, horizontal zentriert und mit einem Drittel des freien vertikalen Platzes darüber. Das Panel ist undurchsichtig wie das GTK-Launcher-Panel; die Transparenz-Einstellung des Launchers gilt dafür nicht. Während der Launcher geöffnet ist, wird die Tastatur abgefangen. Ein Klick auf den Hintergrund oder Esc schließt den Launcher.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 Zellen
+**ARGVUS Emoji (TUI)** · 110 × 28 Zellen

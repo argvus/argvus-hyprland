@@ -173,4 +173,4 @@ Floating Windows modunda ARGVUS başlık çubuğundaki ×, yalnızca boşta kabu
 
 ARGVUS TUI uygulamaları sekmesiz, ortalanmış yüzen pencerelerde açılır. Başlatıcı bir istisnadır: GTK başlatıcısı gibi çalışır; panel çubuğu dahil tüm monitörü kaplayan layer-shell overlay katmanında bir Kitty paneli olarak açılır. Pencere değildir; bu yüzden pencere kuralları, kenarlık, gölge, yuvarlak köşe ve pencere animasyonu uygulanmaz. Panelin çevresindeki arka plan tamamen saydamdır; bulanıklaştırma etkinken Hyprland, görev çubuğu dahil arkadaki her şeyi tonsuz bulanıklaştırır; kapalıyken masaüstü bulanıklaştırılmadan görünür. TUI, 115 × 25 hücrelik kenarlıklı kendi panelini çizer; panel yatayda ortalanır ve üstteki boş dikey alanın üçte biri kadar boşluk bırakılır. Panel GTK başlatıcı paneli gibi opaktır; başlatıcının saydamlık ayarı buna uygulanmaz. Başlatıcı açıkken klavye yakalanır. Arka plana tıklamak ya da Esc tuşuna basmak başlatıcıyı kapatır.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 hücre
+**ARGVUS Emoji (TUI)** · 110 × 28 hücre

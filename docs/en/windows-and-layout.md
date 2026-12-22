@@ -169,4 +169,4 @@ In Floating Windows, the ARGVUS title-bar × closes managed Kitty windows immedi
 
 ARGVUS TUI applications open in centered floating windows without tabs. The Launcher is the exception: it runs like the GTK Launcher, as a Kitty panel on the layer-shell overlay layer that covers the whole monitor, taskbar included. It is not a window, so no window rule, border, shadow, rounding or window animation applies. The backdrop around the panel is fully transparent. When blur is enabled, Hyprland blurs everything behind it, taskbar included, without any tint; when blur is disabled, the desktop shows through unblurred. The TUI draws its own bordered 115 × 25 cell panel, centered horizontally with a third of the free vertical space above it. The panel is opaque, like the GTK Launcher panel, so the launcher transparency setting does not apply to it. The keyboard is grabbed while the Launcher is open. Clicking the backdrop or pressing Esc closes the Launcher.
 
-**ARGVUS Emoji (TUI)** · 100 × 25 cells
+**ARGVUS Emoji (TUI)** · 110 × 28 cells
