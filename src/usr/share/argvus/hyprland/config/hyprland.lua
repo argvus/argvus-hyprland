@@ -1338,7 +1338,7 @@ hl.window_rule({
 hl.window_rule({
   name = "argvus-tui-applications",
   match = {
-    class = "^argvus-(clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition|ocr)-tui$",
+    class = "^argvus-(clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition|ocr|projects|ssh)-tui$",
   },
   float = true,
   maximize = false,
