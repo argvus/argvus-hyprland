@@ -1283,6 +1283,16 @@ hl.window_rule({
   size = "1380 840",
   center = true,
 })
+-- ARGVUS Firewall opens the same way in both interfaces, but larger: the size
+-- matches WINDOW_SIZE of its GTK window.
+hl.window_rule({
+  name = "argvus-firewall-window",
+  match = { class = "^(org\\.argvus\\.Firewall|argvus-firewall-tui)$" },
+  float = true,
+  maximize = false,
+  size = "1399 920",
+  center = true,
+})
 hl.window_rule({ match = { class = "nm-connection-editor" }, float = true })
 hl.window_rule({
   match = { class = "kitty", title = ".*nmtui.*" },
