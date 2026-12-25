@@ -1355,6 +1355,15 @@ hl.window_rule({
   center = true,
   size = "1060 700",
 })
+-- The wallpaper gallery needs room for three columns of thumbnails.
+hl.window_rule({
+  name = "argvus-wallpapers-tui-window",
+  match = { class = "^argvus-wallpapers-tui$" },
+  float = true,
+  maximize = false,
+  center = true,
+  size = "1380 840",
+})
 -- Kitty chooses the Emoji window size from its initial grid (100 by 25 cells).
 hl.window_rule({
   name = "argvus-emoji-tui-window",
