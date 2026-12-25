@@ -56,7 +56,7 @@ Das Kontrollpanel verwendet eine Layer-Oberfläche im Vollbildmodus, während se
 
 `hyprpicker`, geöffnet mit `SUPER + P`, verwendet keine Hyprland-Animationen. Diese Ausnahme betrifft nur den Farbwähler; andere Animationen folgen weiterhin den globalen Einstellungen.
 
-ARGVUS Wallpapers wird beim Öffnen eingeblendet.
+Das GTK-Fenster von ARGVUS Wallpapers wird beim Öffnen eingeblendet. Seine Terminal-Galerie öffnet sich als schwebendes, zentriertes Fenster mit `1380 × 840`.
 
 ### Arbeitsbereichsplatzierung für Browser und IDEs
 

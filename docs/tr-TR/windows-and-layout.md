@@ -57,7 +57,7 @@ Kontrol Paneli, modali açıkken tam ekran katman yüzeyi kullanır. Paketlenmi�
 
 `hyprpicker`, `SUPER + P` ile açıldığında, Hyprland animasyonlarını kullanmaz. Bu istisna yalnızca renk seçiciyi etkiler; diğer animasyonlar küresel ayarları takip etmeye devam eder.
 
-ARGVUS Wallpapers açılırken yavaşça görünür.
+ARGVUS Wallpapers’ın GTK penceresi açılırken yavaşça görünür. Terminal galerisi, `1380 × 840` boyutunda, ortalanmış yüzen bir pencere olarak açılır.
 
 ### Tarayıcılar ve IDE'ler için çalışma alanı yerleşimi
 

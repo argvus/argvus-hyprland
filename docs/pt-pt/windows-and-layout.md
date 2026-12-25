@@ -58,7 +58,7 @@ O Control Panel usa uma superfície layer-shell em ecrã cheia enquanto o modal 
 
 O `hyprpicker`, aberto por `SUPER + P`, não usa animação do Hyprland. Essa exceção afeta apenas o seletor de cores; as demais animações continuam seguindo as definições globais.
 
-O ARGVUS Wallpapers abre com um efeito de fade.
+A janela GTK do ARGVUS Wallpapers aparece com fade ao abrir. A sua galeria do terminal abre como uma janela flutuante centrada de `1380 × 840`.
 
 ### Posicionamento de workspace para navegadores e IDEs
 

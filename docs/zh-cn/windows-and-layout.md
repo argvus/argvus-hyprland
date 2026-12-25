@@ -57,7 +57,7 @@ Hyprland 会在活动工作区安排平铺窗口。ARGVUS 也支持浮动实用�
 
 `hyprpicker` 与 `SUPER + P` 一起打开时，不使用 Hyprland 动画。此例外仅影响颜色选择器；其他动画继续遵循全局设置。
 
-ARGVUS Wallpapers 打开时会淡入。
+ARGVUS Wallpapers 的 GTK 窗口打开时会淡入。其终端图库以浮动、居中的 `1380 × 840` 窗口打开。
 
 ### 浏览器和 IDE 的工作区放置
 

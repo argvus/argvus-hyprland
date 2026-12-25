@@ -56,7 +56,7 @@ Le Panneau de Contrôle utilise une surface de couche plein écran pendant que s
 
 `hyprpicker`, ouvert avec `SUPER + P`, n'utilise pas les animations de calque de Hyprland. Les sélecteurs de thème et de disposition utilisent un fondu à l'ouverture et à la fermeture. Les autres animations continuent à suivre les paramètres globaux.
 
-ARGVUS Wallpapers s’ouvre avec un fondu.
+La fenêtre GTK d’ARGVUS Wallpapers apparaît en fondu à l’ouverture. Sa galerie du terminal s’ouvre dans une fenêtre flottante centrée de `1380 × 840`.
 
 ### Placement des espaces de travail pour les navigateurs et les IDE
 

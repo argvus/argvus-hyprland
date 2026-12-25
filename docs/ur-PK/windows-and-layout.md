@@ -73,7 +73,7 @@ argvus config set hyprland.window_rules.browser.workspace 3
 
  argvus-clock-alarm  1399 × 920  SUPER + SHIFT + Space  `argvus-config`  `SUPER + SHIFT + Space`  `1399 × 920`  `argvus-clock-alarm` `hyprpicker`، ﻮﺟ `SUPER + P` ﺎﯿﮔ ﻻ﻿ﻮﮭﮐ ﮫﺗﺎﺳ ﮯﮐ، Hyprland ۔ﮟﯿﮨ ﯽﺘﮭﮐﺭ
 
-ARGVUS Wallpapers کھلتے وقت آہستہ آہستہ ظاہر ہوتا ہے۔
+ARGVUS Wallpapers کی GTK ونڈو کھلتے وقت آہستہ آہستہ ظاہر ہوتی ہے۔ اس کی ٹرمینل گیلری `1380 × 840` کی مرکز میں تیرتی ہوئی ونڈو کے طور پر کھلتی ہے۔
 
 ###                                 ﮧﮕﺟ ﯽﮐ ﺲﯿﭙﺳﺍ ﮎﺭﻭ ﮯﯿﻟ ﮯﮐ ﺰﯾﺍ ﯼﮈ ﯽﺋﺁ ﺭﻭﺍ ﺯﺭﺯﺅﺍﺮﺑ
 

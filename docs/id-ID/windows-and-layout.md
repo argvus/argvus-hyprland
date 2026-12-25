@@ -57,7 +57,7 @@ Panel Kontrol menggunakan permukaan lapisan layar penuh saat modalnya terbuka. A
 
 `hyprpicker`, dibuka dengan `SUPER + P`, tidak menggunakan animasi Hyprland. Pengecualian ini hanya memengaruhi pemilih warna; animasi lain tetap mengikuti pengaturan global.
 
-ARGVUS Wallpapers muncul dengan efek pudar saat dibuka.
+Jendela GTK ARGVUS Wallpapers muncul dengan efek pudar saat dibuka. Galeri terminalnya dibuka sebagai jendela mengambang di tengah, berukuran `1380 × 840`.
 
 ### Penempatan workspace untuk browser dan IDE
 

@@ -57,7 +57,7 @@ Bảng điều khiển sử dụng một bề mặt lớp toàn màn hình khi h
 
 `hyprpicker`, mở bằng `SUPER + P`, không sử dụng các hiệu ứng hoạt hình Hyprland. Ngoại lệ này chỉ ảnh hưởng đến công cụ chọn màu; các hiệu ứng hoạt hình khác vẫn tiếp tục theo cài đặt toàn cục.
 
-ARGVUS Wallpapers hiện dần khi mở.
+Cửa sổ GTK của ARGVUS Wallpapers hiện dần khi mở. Thư viện trong terminal mở thành cửa sổ nổi, căn giữa, kích thước `1380 × 840`.
 
 ### Vị trí không gian làm việc cho trình duyệt và IDE
 

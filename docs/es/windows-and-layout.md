@@ -56,7 +56,7 @@ El Panel de Control utiliza una superficie de capa de pantalla completa mientras
 
 `hyprpicker`, abierta con `SUPER + P`, no utiliza animaciones de Hyprland. Esta excepción afecta únicamente al selector de color; otras animaciones continúan siguiendo la configuración global.
 
-ARGVUS Wallpapers aparece con un fundido al abrirse.
+La ventana GTK de ARGVUS Wallpapers aparece con un fundido al abrirse. Su galería de terminal se abre como una ventana flotante centrada de `1380 × 840`.
 
 ### Ubicación de espacios de trabajo para navegadores e IDEs
 

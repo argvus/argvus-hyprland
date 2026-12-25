@@ -59,7 +59,7 @@ description:                        .ARGVUS ﻲﻓ ﺕﺎﺣﻮﻠﻟﺍ ﺔﺣ�
 
  argvus-clock-alarm  1399 × 920  SUPER + SHIFT + Space  `argvus-config`  `SUPER + SHIFT + Space`  `1399 × 920`  `argvus-clock-alarm` `hyprpicker`، ﻊﻣ ﺡﻮﺘﻔﻤﻟﺍ `SUPER + P`، ﺕﺎﻣﻮﺳﺭ ﻡﺪﺨﺘﺴﻳ ﻻ﻿ Hyprland ﺔﻣﺎﻌ
 
-يظهر ARGVUS Wallpapers تدريجيًا عند فتحه.
+تظهر نافذة GTK الخاصة بـ ARGVUS Wallpapers تدريجيًا عند فتحها. يفتح معرض الطرفية نافذة عائمة في المنتصف بحجم `1380 × 840`.
 
 ###                             ﺕﺎﻴﺠﻣﺮﺒﻟﺍ ﺮﻳﻮﻄﺗ ﺕﺎﺌﻴﺑﻭ ﺕﺎﺤﻔﺼﺘﻤﻠﻟ ﻞﻤﻌﻟﺍ ﺔﺣﺎﺴﻣ ﻊﻳﺯﻮﺗ
 

@@ -58,7 +58,7 @@ The Control Panel uses a full-monitor layer surface while its modal is open. The
 
 `hyprpicker`, opened with `SUPER + P`, does not use Hyprland layer animations. The theme and layout selectors use a fade animation when they open and close. Other animations continue to follow the global settings.
 
-ARGVUS Wallpapers fades in when opened.
+The GTK window of ARGVUS Wallpapers fades in when opened. Its terminal gallery opens as a floating, centered window of `1380 × 840`.
 
 ### Workspace placement for browsers and IDEs
 
