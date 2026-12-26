@@ -122,6 +122,7 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 | Raccourci | Description |
 | --- | --- |
 | `Print` | Ouvrir ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Ouvrir l’historique des captures (`argvus capture history`) |
 | `SUPER + Print` | Capturer la fenêtre active, sans clic (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Capturer le moniteur actif (`argvus capture image monitor`) |
 | `SUPER + G` | Démarrer, mettre en pause ou reprendre l'enregistrement de l'écran (`argvus capture video toggle`) |

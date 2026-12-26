@@ -122,6 +122,7 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 | Atajo | Descripción |
 | --- | --- |
 | `Print` | Abrir ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Abrir el historial de capturas (`argvus capture history`) |
 | `SUPER + Print` | Capturar la ventana enfocada, sin necesidad de clic (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Capturar el monitor enfocado (`argvus capture image monitor`) |
 | `SUPER + G` | Iniciar, pausar o reanudar la grabación de pantalla (`argvus capture video toggle`) |

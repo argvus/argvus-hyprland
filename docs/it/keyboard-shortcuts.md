@@ -122,6 +122,7 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 | Scorciatoia | Descrizione |
 | --- | --- |
 | `Print` | Apri ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Apri la cronologia delle acquisizioni (`argvus capture history`) |
 | `SUPER + Print` | Cattura la finestra attiva, senza clic (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Cattura il monitor attivo (`argvus capture image monitor`) |
 | `SUPER + G` | Avvia, metti in pausa o riprendi la registrazione dello schermo (`argvus capture video toggle`) |

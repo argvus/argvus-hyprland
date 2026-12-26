@@ -123,6 +123,7 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 | Phím tắt | Mô tả |
 | --- | --- |
 | `Print` | Mở ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Mở lịch sử chụp (`argvus capture history`) |
 | `SUPER + Print` | Chụp cửa sổ đang lấy nét, không cần nhấp chuột (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Chụp màn hình đang lấy nét (`argvus capture image monitor`) |
 | `SUPER + G` | Bắt đầu, tạm dừng hoặc tiếp tục ghi màn hình (`argvus capture video toggle`) |

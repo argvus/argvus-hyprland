@@ -122,6 +122,7 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 | Tastenkürzel | Beschreibung |
 | --- | --- |
 | `Print` | ARGVUS Capture öffnen (`argvus capture`) |
+| `SHIFT + Print` | Den Aufnahmeverlauf öffnen (`argvus capture history`) |
 | `SUPER + Print` | Das aktuelle Fenster aufnehmen, ohne Klick (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Den fokussierten Monitor aufnehmen (`argvus capture image monitor`) |
 | `SUPER + G` | Bildschirmaufnahme starten, pausieren oder fortsetzen (`argvus capture video toggle`) |

@@ -125,6 +125,7 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 | الاختصار | الوصف |
 | --- | --- |
 | `Print` | فتح ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | فتح سجل الالتقاطات (`argvus capture history`) |
 | `SUPER + Print` | التقاط النافذة المحددة بدون نقر (`argvus capture image window`) |
 | `SUPER + Shift + Print` | التقاط الشاشة المحددة (`argvus capture image monitor`) |
 | `SUPER + G` | بدء تسجيل الشاشة أو إيقافه مؤقتًا أو استئنافه (`argvus capture video toggle`) |

@@ -122,6 +122,7 @@ description: ARGVUS Hyprland の設定で提供されているショートカッ
 | ショートカット | 説明 |
 | --- | --- |
 | `Print` | ARGVUS Capture を開く（`argvus capture`） |
+| `SHIFT + Print` | 撮影履歴を開く（`argvus capture history`） |
 | `SUPER + Print` | フォーカスしているウィンドウをクリックなしで撮影（`argvus capture image window`） |
 | `SUPER + Shift + Print` | フォーカスしているモニターを撮影（`argvus capture image monitor`） |
 | `SUPER + G` | 画面録画を開始、一時停止、または再開（`argvus capture video toggle`） |

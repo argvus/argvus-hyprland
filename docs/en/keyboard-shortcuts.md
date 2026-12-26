@@ -125,6 +125,7 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 | Shortcut | Description |
 | --- | --- |
 | `Print` | Open ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Open the capture history (`argvus capture history`) |
 | `SUPER + Print` | Capture the focused window, with no click needed (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Capture the focused monitor (`argvus capture image monitor`) |
 | `SUPER + G` | Start, pause or resume screen recording (`argvus capture video toggle`) |

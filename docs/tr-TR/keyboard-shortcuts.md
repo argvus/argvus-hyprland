@@ -125,6 +125,7 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 | Kısayol | Açıklama |
 | --- | --- |
 | `Print` | ARGVUS Capture'ı aç (`argvus capture`) |
+| `SHIFT + Print` | Yakalama geçmişini aç (`argvus capture history`) |
 | `SUPER + Print` | Odaklanmış pencereyi tıklamadan yakala (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Odaklanmış monitörü yakala (`argvus capture image monitor`) |
 | `SUPER + G` | Ekran kaydını başlat, duraklat veya sürdür (`argvus capture video toggle`) |

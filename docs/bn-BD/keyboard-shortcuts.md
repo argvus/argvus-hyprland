@@ -125,6 +125,7 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 | শর্টকাট | বর্ণনা |
 | --- | --- |
 | `Print` | ARGVUS Capture খুলুন (`argvus capture`) |
+| `SHIFT + Print` | ক্যাপচারের ইতিহাস খুলুন (`argvus capture history`) |
 | `SUPER + Print` | ফোকাস করা উইন্ডো ক্যাপচার করুন, ক্লিকের দরকার নেই (`argvus capture image window`) |
 | `SUPER + Shift + Print` | ফোকাস করা মনিটর ক্যাপচার করুন (`argvus capture image monitor`) |
 | `SUPER + G` | স্ক্রিন রেকর্ডিং শুরু, বিরতি বা আবার শুরু করুন (`argvus capture video toggle`) |

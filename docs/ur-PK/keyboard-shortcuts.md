@@ -125,6 +125,7 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 | شارٹ کٹ | تفصیل |
 | --- | --- |
 | `Print` | ARGVUS Capture کھولیں (`argvus capture`) |
+| `SHIFT + Print` | کیپچر کی سرگزشت کھولیں (`argvus capture history`) |
 | `SUPER + Print` | فوکس شدہ ونڈو کیپچر کریں، کلک کی ضرورت نہیں (`argvus capture image window`) |
 | `SUPER + Shift + Print` | فوکس شدہ مانیٹر کیپچر کریں (`argvus capture image monitor`) |
 | `SUPER + G` | اسکرین ریکارڈنگ شروع کریں، وقفے پر کریں یا دوبارہ شروع کریں (`argvus capture video toggle`) |

@@ -125,6 +125,7 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 | शॉर्टकट | विवरण |
 | --- | --- |
 | `Print` | ARGVUS Capture खोलें (`argvus capture`) |
+| `SHIFT + Print` | कैप्चर का इतिहास खोलें (`argvus capture history`) |
 | `SUPER + Print` | फ़ोकस की गई विंडो कैप्चर करें, क्लिक की ज़रूरत नहीं (`argvus capture image window`) |
 | `SUPER + Shift + Print` | फ़ोकस किया गया मॉनिटर कैप्चर करें (`argvus capture image monitor`) |
 | `SUPER + G` | स्क्रीन रिकॉर्डिंग शुरू, रोकें या फिर से शुरू करें (`argvus capture video toggle`) |

@@ -122,6 +122,7 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 | 단축키 | 설명 |
 | --- | --- |
 | `Print` | ARGVUS Capture 열기 (`argvus capture`) |
+| `SHIFT + Print` | 캡처 기록 열기 (`argvus capture history`) |
 | `SUPER + Print` | 클릭 없이 포커스된 창 캡처 (`argvus capture image window`) |
 | `SUPER + Shift + Print` | 포커스된 모니터 캡처 (`argvus capture image monitor`) |
 | `SUPER + G` | 화면 녹화 시작, 일시 정지 또는 재개 (`argvus capture video toggle`) |

@@ -122,6 +122,7 @@ description: Найдите сочетания клавиш, предостав�
 | Сочетание клавиш | Описание |
 | --- | --- |
 | `Print` | Открыть ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Открыть историю снимков (`argvus capture history`) |
 | `SUPER + Print` | Снять активное окно без клика (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Снять активный монитор (`argvus capture image monitor`) |
 | `SUPER + G` | Начать, приостановить или продолжить запись экрана (`argvus capture video toggle`) |

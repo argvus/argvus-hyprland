@@ -125,6 +125,7 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 | Atalho | Descrição |
 | --- | --- |
 | `Print` | Abrir o ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Abrir o histórico de capturas (`argvus capture history`) |
 | `SUPER + Print` | Capturar a janela em foco, sem necessidade de clique (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Capturar o monitor em foco (`argvus capture image monitor`) |
 | `SUPER + G` | Iniciar, pausar ou retomar a gravação do ecrã (`argvus capture video toggle`) |

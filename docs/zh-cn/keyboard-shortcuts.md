@@ -122,6 +122,7 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 | 快捷键 | 描述 |
 | --- | --- |
 | `Print` | 打开 ARGVUS Capture（`argvus capture`） |
+| `SHIFT + Print` | 打开截图历史记录（`argvus capture history`） |
 | `SUPER + Print` | 截取当前聚焦的窗口，无需点击（`argvus capture image window`） |
 | `SUPER + Shift + Print` | 截取当前聚焦的显示器（`argvus capture image monitor`） |
 | `SUPER + G` | 开始、暂停或继续录屏（`argvus capture video toggle`） |

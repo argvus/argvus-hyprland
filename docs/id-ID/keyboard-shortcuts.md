@@ -125,6 +125,7 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 | Pintasan | Deskripsi |
 | --- | --- |
 | `Print` | Buka ARGVUS Capture (`argvus capture`) |
+| `SHIFT + Print` | Buka riwayat tangkapan (`argvus capture history`) |
 | `SUPER + Print` | Tangkap jendela yang sedang fokus tanpa klik (`argvus capture image window`) |
 | `SUPER + Shift + Print` | Tangkap monitor yang sedang fokus (`argvus capture image monitor`) |
 | `SUPER + G` | Mulai, jeda, atau lanjutkan perekaman layar (`argvus capture video toggle`) |
