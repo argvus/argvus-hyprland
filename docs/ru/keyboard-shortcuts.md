@@ -121,11 +121,13 @@ description: Найдите сочетания клавиш, предостав�
 
 | Сочетание клавиш | Описание |
 | --- | --- |
-| `Print` | Снять выделенную область |
-| `SUPER + Print` | Снять активное окно |
-| `SUPER + Shift + Print` | Снять весь экран |
-| `SUPER + G` | Начать/Приостановить/Возобновить запись экрана |
-| `SUPER + Shift + G` | Остановить и сохранить запись экрана |
+| `Print` | Открыть ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Снять активное окно без клика (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Снять активный монитор (`argvus capture image monitor`) |
+| `SUPER + G` | Начать, приостановить или продолжить запись экрана (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Остановить и сохранить запись экрана (`argvus capture video stop`) |
+
+Клавиши в наложении, настройки и создаваемые файлы описаны на странице [ARGVUS Capture](/docs/components/argvus-capture/).
 
 ### Сессия
 
@@ -234,6 +236,6 @@ Control Center → Рабочий стол и ввод → Сочетания к
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (область выбирается в ARGVUS Capture в режиме «Текст»)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Экранный диктор (Orca) · `argvus-assistive-tools`

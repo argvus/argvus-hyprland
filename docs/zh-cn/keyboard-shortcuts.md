@@ -121,11 +121,13 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 
 | 快捷键 | 描述 |
 | --- | --- |
-| `Print` | 捕获选定区域 |
-| `SUPER + Print` | 捕获当前窗口 |
-| `SUPER + Shift + Print` | 捕获整个屏幕 |
-| `SUPER + G` | 开始/暂停/继续录屏 |
-| `SUPER + Shift + G` | 停止并保存录屏 |
+| `Print` | 打开 ARGVUS Capture（`argvus capture`） |
+| `SUPER + Print` | 截取当前聚焦的窗口，无需点击（`argvus capture image window`） |
+| `SUPER + Shift + Print` | 截取当前聚焦的显示器（`argvus capture image monitor`） |
+| `SUPER + G` | 开始、暂停或继续录屏（`argvus capture video toggle`） |
+| `SUPER + Shift + G` | 停止并保存录屏（`argvus capture video stop`） |
+
+覆盖层中的按键、偏好设置及其创建的文件，参见 [ARGVUS Capture](/docs/components/argvus-capture/)。
 
 ### 会话
 
@@ -234,6 +236,6 @@ Control Center → 桌面和输入 → 键盘快捷键 → 所有快捷键
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr`（区域在 ARGVUS Capture 的文字模式中选择）
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → 屏幕阅读器 (Orca) · `argvus-assistive-tools`

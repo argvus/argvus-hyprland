@@ -124,11 +124,13 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 
 | Kısayol | Açıklama |
 | --- | --- |
-| `Print` | Seçilen alanı yakala |
-| `SUPER + Print` | Odaklanmış pencereyi yakala |
-| `SUPER + Shift + Print` | Tüm ekranı yakala |
-| `SUPER + G` | Start/Pause/Resume ekran kaydı |
-| `SUPER + Shift + G` | Ekran kaydını durdurun ve kaydedin |
+| `Print` | ARGVUS Capture'ı aç (`argvus capture`) |
+| `SUPER + Print` | Odaklanmış pencereyi tıklamadan yakala (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Odaklanmış monitörü yakala (`argvus capture image monitor`) |
+| `SUPER + G` | Ekran kaydını başlat, duraklat veya sürdür (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Kaydı durdur ve kaydet (`argvus capture video stop`) |
+
+Kaplamadaki tuşlar, tercihler ve oluşturulan dosyalar için [ARGVUS Capture](/docs/components/argvus-capture/) sayfasına bakın.
 
 ### Oturum
 
@@ -240,6 +242,6 @@ Control Center → Masaüstü & Access → Finger Shortcuts → all_shortcuts
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (bölge, Metin modunda ARGVUS Capture'da seçilir)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Ekran okuyucu (Orca) · `argvus-assistive-tools`

@@ -124,11 +124,13 @@ description: ARGVUS Hyprland কনফিগারেশন দ্বারা �
 
 | শর্টকাট | বর্ণনা |
 | --- | --- |
-| `Print` | নির্বাচিত এলাকা ক্যাপচার |
-| `SUPER + Print` | ফোকাসড উইন্ডো ক্যাপচার |
-| `SUPER + Shift + Print` | পুরো স্ক্রীন ক্যাপচার |
-| `SUPER + G` | Start/Pause/Resume স্ক্রিন রেকর্ডিং |
-| `SUPER + Shift + G` | স্ক্রীন রেকর্ডিং বন্ধ করুন এবং সংরক্ষণ করুন |
+| `Print` | ARGVUS Capture খুলুন (`argvus capture`) |
+| `SUPER + Print` | ফোকাস করা উইন্ডো ক্যাপচার করুন, ক্লিকের দরকার নেই (`argvus capture image window`) |
+| `SUPER + Shift + Print` | ফোকাস করা মনিটর ক্যাপচার করুন (`argvus capture image monitor`) |
+| `SUPER + G` | স্ক্রিন রেকর্ডিং শুরু, বিরতি বা আবার শুরু করুন (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | রেকর্ডিং বন্ধ করে সংরক্ষণ করুন (`argvus capture video stop`) |
+
+ওভারলের কী, পছন্দসমূহ এবং এর তৈরি ফাইলের জন্য [ARGVUS Capture](/docs/components/argvus-capture/) দেখুন।
 
 ### অধিবেশন
 
@@ -240,6 +242,6 @@ Control Center → ডেস্কটপ & ইনপুট → কি-বোর�
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (এলাকা ARGVUS Capture-এ টেক্সট মোডে বেছে নেওয়া হয়)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → স্ক্রিন রিডার (Orca) · `argvus-assistive-tools`

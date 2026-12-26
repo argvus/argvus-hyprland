@@ -124,11 +124,13 @@ Run  data/generated/hypr/custom-shortcuts.lua  $XDG_CONFIG_HOME/argvus/config/hy
 
 | شارٹ کٹ | تفصیل |
 | --- | --- |
-| `Print` | منتخب علاقے پر قبضہ |
-| `SUPER + Print` | کیپچر فوکسڈ ونڈو |
-| `SUPER + Shift + Print` | پوری سکرین پر قبضہ |
-| `SUPER + G` | /Pause/Resume اسکرین ریکارڈنگ شروع کریں |
-| `SUPER + Shift + G` | اسکرین ریکارڈنگ کو روکیں اور محفوظ کریں |
+| `Print` | ARGVUS Capture کھولیں (`argvus capture`) |
+| `SUPER + Print` | فوکس شدہ ونڈو کیپچر کریں، کلک کی ضرورت نہیں (`argvus capture image window`) |
+| `SUPER + Shift + Print` | فوکس شدہ مانیٹر کیپچر کریں (`argvus capture image monitor`) |
+| `SUPER + G` | اسکرین ریکارڈنگ شروع کریں، وقفے پر کریں یا دوبارہ شروع کریں (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | ریکارڈنگ روکیں اور محفوظ کریں (`argvus capture video stop`) |
+
+اوورلے کی کلیدوں، ترجیحات اور اس کی بنائی ہوئی فائلوں کے لیے [ARGVUS Capture](/docs/components/argvus-capture/) دیکھیں۔
 
 ### سیشن
 
@@ -242,6 +244,6 @@ Control Center → نقل و حمل اور اندراج → فوری ردِعم�
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (علاقہ ARGVUS Capture میں، متن کے موڈ میں منتخب ہوتا ہے)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → اسکرین ریڈر (Orca) · `argvus-assistive-tools`

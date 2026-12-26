@@ -121,11 +121,13 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 
 | Raccourci | Description |
 | --- | --- |
-| `Print` | Capturer la zone sélectionnée |
-| `SUPER + Print` | Capturer la fenêtre active |
-| `SUPER + Shift + Print` | Capturer tout l'écran |
-| `SUPER + G` | Démarrer/Pause/Reprendre l'enregistrement de l'écran |
-| `SUPER + Shift + G` | Arrêter et sauvegarder l'enregistrement de l'écran |
+| `Print` | Ouvrir ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Capturer la fenêtre active, sans clic (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Capturer le moniteur actif (`argvus capture image monitor`) |
+| `SUPER + G` | Démarrer, mettre en pause ou reprendre l'enregistrement de l'écran (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Arrêter et sauvegarder l'enregistrement de l'écran (`argvus capture video stop`) |
+
+Voir [ARGVUS Capture](/docs/components/argvus-capture/) pour les touches de la superposition, les préférences et les fichiers créés.
 
 ### Séance
 
@@ -235,6 +237,6 @@ Control Center → Bureau et saisie → Raccourcis clavier → Tous les raccourc
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (la zone se sélectionne dans ARGVUS Capture, en mode Texte)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Lecteur d’écran (Orca) · `argvus-assistive-tools`

@@ -121,11 +121,13 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 
 | Tastenkürzel | Beschreibung |
 | --- | --- |
-| `Print` | Ausgewählten Bereich aufnehmen |
-| `SUPER + Print` | Aktuelles Fenster aufnehmen |
-| `SUPER + Shift + Print` | Gesamten Bildschirm aufnehmen |
-| `SUPER + G` | Bildschirmaufnahme starten/pausieren/fortsetzen |
-| `SUPER + Shift + G` | Bildschirmaufnahme stoppen und speichern |
+| `Print` | ARGVUS Capture öffnen (`argvus capture`) |
+| `SUPER + Print` | Das aktuelle Fenster aufnehmen, ohne Klick (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Den fokussierten Monitor aufnehmen (`argvus capture image monitor`) |
+| `SUPER + G` | Bildschirmaufnahme starten, pausieren oder fortsetzen (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Bildschirmaufnahme beenden und speichern (`argvus capture video stop`) |
+
+Die Tasten der Überlagerung, die Einstellungen und die erzeugten Dateien sind unter [ARGVUS Capture](/docs/components/argvus-capture/) beschrieben.
 
 ### Sitzung
 
@@ -234,6 +236,6 @@ Control Center → Desktop & Eingabe → Tastaturkürzel → Alle Verknüpfungen
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (der Bereich wird in ARGVUS Capture im Textmodus gewählt)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Bildschirmleser (Orca) · `argvus-assistive-tools`

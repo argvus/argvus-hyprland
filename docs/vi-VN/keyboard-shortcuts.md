@@ -122,11 +122,13 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 
 | Phím tắt | Mô tả |
 | --- | --- |
-| `Print` | Chụp khu vực đã chọn |
-| `SUPER + Print` | Chụp cửa sổ lấy nét |
-| `SUPER + Shift + Print` | Chụp toàn bộ màn hình |
-| `SUPER + G` | Ghi màn hình Start/Pause/Resume |
-| `SUPER + Shift + G` | Dừng và lưu ghi màn hình |
+| `Print` | Mở ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Chụp cửa sổ đang lấy nét, không cần nhấp chuột (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Chụp màn hình đang lấy nét (`argvus capture image monitor`) |
+| `SUPER + G` | Bắt đầu, tạm dừng hoặc tiếp tục ghi màn hình (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Dừng và lưu ghi màn hình (`argvus capture video stop`) |
+
+Xem [ARGVUS Capture](/docs/components/argvus-capture/) để biết phím trong lớp phủ, tùy chọn và các tệp được tạo.
 
 ### Phiên
 
@@ -243,6 +245,6 @@ Control Center → Nhập & vào màn hình nền → Phím tắt → all_shortc
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (vùng được chọn trong ARGVUS Capture ở chế độ Văn bản)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Trình đọc màn hình (Orca) · `argvus-assistive-tools`

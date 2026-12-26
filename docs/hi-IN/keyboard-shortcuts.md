@@ -124,11 +124,13 @@ description: ARGVUS Hyprland कॉन्फ़िगरेशन द्वा�
 
 | शॉर्टकट | विवरण |
 | --- | --- |
-| `Print` | चयनित क्षेत्र पर कब्जा |
-| `SUPER + Print` | फोकस्ड विंडो कैप्चर करें |
-| `SUPER + Shift + Print` | संपूर्ण स्क्रीन कैप्चर करें |
-| `SUPER + G` | Start/Pause/Resume स्क्रीन रिकॉर्डिंग |
-| `SUPER + Shift + G` | स्क्रीन रिकॉर्डिंग रोकें और सहेजें |
+| `Print` | ARGVUS Capture खोलें (`argvus capture`) |
+| `SUPER + Print` | फ़ोकस की गई विंडो कैप्चर करें, क्लिक की ज़रूरत नहीं (`argvus capture image window`) |
+| `SUPER + Shift + Print` | फ़ोकस किया गया मॉनिटर कैप्चर करें (`argvus capture image monitor`) |
+| `SUPER + G` | स्क्रीन रिकॉर्डिंग शुरू, रोकें या फिर से शुरू करें (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | रिकॉर्डिंग रोकें और सहेजें (`argvus capture video stop`) |
+
+ओवरले की कुंजियों, सेटिंग्स और उसकी बनाई फ़ाइलों के लिए [ARGVUS Capture](/docs/components/argvus-capture/) देखें।
 
 ### सत्र
 
@@ -240,6 +242,6 @@ Control Center → डेस्कटॉप और इनपुट → कीब
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (क्षेत्र ARGVUS Capture में, टेक्स्ट मोड में चुना जाता है)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → स्क्रीन रीडर (Orca) · `argvus-assistive-tools`

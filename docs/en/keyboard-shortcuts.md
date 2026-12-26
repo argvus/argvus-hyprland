@@ -124,11 +124,13 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 
 | Shortcut | Description |
 | --- | --- |
-| `Print` | Capture selected area |
-| `SUPER + Print` | Capture focused window |
-| `SUPER + Shift + Print` | Capture entire screen |
-| `SUPER + G` | Start/Pause/Resume screen recording |
-| `SUPER + Shift + G` | Stop and save screen recording |
+| `Print` | Open ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Capture the focused window, with no click needed (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Capture the focused monitor (`argvus capture image monitor`) |
+| `SUPER + G` | Start, pause or resume screen recording (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Stop and save screen recording (`argvus capture video stop`) |
+
+See [ARGVUS Capture](/docs/components/argvus-capture/) for the keys in the overlay, the preferences and the files it creates.
 
 ### Session
 
@@ -240,6 +242,6 @@ Control Center → Desktop & Input → Keyboard Shortcuts → All Shortcuts
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (the region is selected in ARGVUS Capture, in Text mode)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Screen reader (by Orca) · `argvus-assistive-tools`

@@ -121,11 +121,13 @@ description: ARGVUS Hyprland の設定で提供されているショートカッ
 
 | ショートカット | 説明 |
 | --- | --- |
-| `Print` | 選択範囲をキャプチャ |
-| `SUPER + Print` | フォーカスされたウィンドウをキャプチャ |
-| `SUPER + Shift + Print` | 画面全体をキャプチャ |
-| `SUPER + G` | 画面録画を開始/一時停止/再開 |
-| `SUPER + Shift + G` | 録画を停止して保存 |
+| `Print` | ARGVUS Capture を開く（`argvus capture`） |
+| `SUPER + Print` | フォーカスしているウィンドウをクリックなしで撮影（`argvus capture image window`） |
+| `SUPER + Shift + Print` | フォーカスしているモニターを撮影（`argvus capture image monitor`） |
+| `SUPER + G` | 画面録画を開始、一時停止、または再開（`argvus capture video toggle`） |
+| `SUPER + Shift + G` | 録画を停止して保存（`argvus capture video stop`） |
+
+オーバーレイのキー、設定、作成されるファイルについては、[ARGVUS Capture](/docs/components/argvus-capture/) を参照してください。
 
 ### セッション
 
@@ -234,6 +236,6 @@ Control Center → デスクトップと入力 → キーボードショート�
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr`（範囲は ARGVUS Capture の文字モードで選択）
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → スクリーンリーダー (Orca) · `argvus-assistive-tools`

@@ -121,11 +121,13 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 
 | Scorciatoia | Descrizione |
 | --- | --- |
-| `Print` | Cattura area selezionata |
-| `SUPER + Print` | Cattura finestra attiva |
-| `SUPER + Shift + Print` | Cattura schermo intero |
-| `SUPER + G` | Avvia/Pausa/Riprendi registrazione schermo |
-| `SUPER + Shift + G` | Ferma e salva registrazione schermo |
+| `Print` | Apri ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Cattura la finestra attiva, senza clic (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Cattura il monitor attivo (`argvus capture image monitor`) |
+| `SUPER + G` | Avvia, metti in pausa o riprendi la registrazione dello schermo (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Ferma e salva la registrazione dello schermo (`argvus capture video stop`) |
+
+Vedi [ARGVUS Capture](/docs/components/argvus-capture/) per i tasti dell’overlay, le preferenze e i file creati.
 
 ### Sessione
 
@@ -235,6 +237,6 @@ Control Center → Desktop e input → Scorciatoie da tastiera → Tutte le scor
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (l’area si seleziona in ARGVUS Capture, in modalità Testo)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Lettore dello schermo (Orca) · `argvus-assistive-tools`

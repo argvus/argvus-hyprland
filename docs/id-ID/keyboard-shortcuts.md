@@ -124,11 +124,13 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 
 | Pintasan | Deskripsi |
 | --- | --- |
-| `Print` | Tangkap area yang dipilih |
-| `SUPER + Print` | Tangkap jendela terfokus |
-| `SUPER + Shift + Print` | Tangkap seluruh layar |
-| `SUPER + G` | Perekaman layar Start/Pause/Resume |
-| `SUPER + Shift + G` | Hentikan dan simpan rekaman layar |
+| `Print` | Buka ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Tangkap jendela yang sedang fokus tanpa klik (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Tangkap monitor yang sedang fokus (`argvus capture image monitor`) |
+| `SUPER + G` | Mulai, jeda, atau lanjutkan perekaman layar (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Hentikan dan simpan perekaman layar (`argvus capture video stop`) |
+
+Lihat [ARGVUS Capture](/docs/components/argvus-capture/) untuk tombol di overlay, preferensi, dan berkas yang dibuat.
 
 ### Sesi
 
@@ -240,6 +242,6 @@ Control Center → & Masukan Desktop → Jalan Pintas Papan Ketik → Semua Jala
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (area dipilih di ARGVUS Capture, dalam mode Teks)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Pembaca layar (Orca) · `argvus-assistive-tools`

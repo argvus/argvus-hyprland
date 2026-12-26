@@ -121,11 +121,13 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 
 | Atajo | Descripción |
 | --- | --- |
-| `Print` | Capturar área seleccionada |
-| `SUPER + Print` | Capturar ventana enfocada |
-| `SUPER + Shift + Print` | Capturar toda la pantalla |
-| `SUPER + G` | Iniciar/Pausar/Continuar grabación de pantalla |
-| `SUPER + Shift + G` | Detener y guardar grabación de pantalla |
+| `Print` | Abrir ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Capturar la ventana enfocada, sin necesidad de clic (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Capturar el monitor enfocado (`argvus capture image monitor`) |
+| `SUPER + G` | Iniciar, pausar o reanudar la grabación de pantalla (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Detener y guardar la grabación de pantalla (`argvus capture video stop`) |
+
+Consulte [ARGVUS Capture](/docs/components/argvus-capture/) para las teclas de la superposición, las preferencias y los archivos que crea.
 
 ### Sesión
 
@@ -234,6 +236,6 @@ Control Center → Escritorio y entrada → Atajos de teclado → Todos los ataj
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (la región se elige en ARGVUS Capture, en modo Texto)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Lector de pantalla (Orca) · `argvus-assistive-tools`

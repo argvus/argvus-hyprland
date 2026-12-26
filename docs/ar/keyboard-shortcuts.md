@@ -124,11 +124,13 @@ description: ARGVUS Hyprland.  ﻦﻳﻮﻜﺗ ﺔﻄﺳﺍﻮﺑ ﺔﻣﺪﻘ�
 
 | الاختصار | الوصف |
 | --- | --- |
-| `Print` | التقاط المنطقة المحددة |
-| `SUPER + Print` | التقاط نافذة مركزة |
-| `SUPER + Shift + Print` | التقاط الشاشة بأكملها |
-| `SUPER + G` | بدء تسجيل الشاشة /Pause/Resume |
-| `SUPER + Shift + G` | إيقاف وحفظ تسجيل الشاشة |
+| `Print` | فتح ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | التقاط النافذة المحددة بدون نقر (`argvus capture image window`) |
+| `SUPER + Shift + Print` | التقاط الشاشة المحددة (`argvus capture image monitor`) |
+| `SUPER + G` | بدء تسجيل الشاشة أو إيقافه مؤقتًا أو استئنافه (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | إيقاف التسجيل وحفظه (`argvus capture video stop`) |
+
+انظر [ARGVUS Capture](/docs/components/argvus-capture/) للمفاتيح داخل الطبقة والتفضيلات والملفات التي ينشئها.
 
 ### جلسة
 
@@ -244,6 +246,6 @@ Control Center → Desktop " Input → مختصرات لوحة المفاتيح 
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (تُحدَّد المنطقة في ARGVUS Capture، في وضع النص)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → قارئ الشاشة (Orca) · `argvus-assistive-tools`

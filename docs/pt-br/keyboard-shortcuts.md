@@ -124,11 +124,13 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 
 | Atalho | Descrição |
 | --- | --- |
-| `Print` | Capturar área selecionada |
-| `SUPER + Print` | Capturar janela em foco |
-| `SUPER + Shift + Print` | Capturar tela inteira |
-| `SUPER + G` | Iniciar/Pausar/Retomar gravação de tela |
-| `SUPER + Shift + G` | Parar e salvar gravação de tela |
+| `Print` | Abrir o ARGVUS Capture (`argvus capture`) |
+| `SUPER + Print` | Capturar a janela em foco, sem precisar de clique (`argvus capture image window`) |
+| `SUPER + Shift + Print` | Capturar o monitor em foco (`argvus capture image monitor`) |
+| `SUPER + G` | Iniciar, pausar ou retomar a gravação de tela (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | Parar e salvar a gravação de tela (`argvus capture video stop`) |
+
+Veja o [ARGVUS Capture](/pt/docs/components/argvus-capture/) para as teclas da sobreposição, as preferências e os arquivos que ele cria.
 
 ### Sessão
 
@@ -240,6 +242,6 @@ Control Center → Desktop e entrada → Atalhos de Teclado → Todos os atalhos
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (a área é selecionada no ARGVUS Capture, no modo Texto)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → Leitor de tela (Orca) · `argvus-assistive-tools`

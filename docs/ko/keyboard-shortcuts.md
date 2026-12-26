@@ -121,11 +121,13 @@ description: ARGVUS Hyprland 설정에서 제공하는 단축키를 찾으세요
 
 | 단축키 | 설명 |
 | --- | --- |
-| `Print` | 선택 영역 캡처 |
-| `SUPER + Print` | 활성 창 캡처 |
-| `SUPER + Shift + Print` | 전체 화면 캡처 |
-| `SUPER + G` | 화면 녹화 시작/일시정지/재개 |
-| `SUPER + Shift + G` | 화면 녹화 중지 및 저장 |
+| `Print` | ARGVUS Capture 열기 (`argvus capture`) |
+| `SUPER + Print` | 클릭 없이 포커스된 창 캡처 (`argvus capture image window`) |
+| `SUPER + Shift + Print` | 포커스된 모니터 캡처 (`argvus capture image monitor`) |
+| `SUPER + G` | 화면 녹화 시작, 일시 정지 또는 재개 (`argvus capture video toggle`) |
+| `SUPER + Shift + G` | 화면 녹화 중지 및 저장 (`argvus capture video stop`) |
+
+오버레이의 키, 환경설정, 생성되는 파일은 [ARGVUS Capture](/docs/components/argvus-capture/)를 참고하세요.
 
 ### 세션
 
@@ -235,6 +237,6 @@ Control Center → 데스크탑 및 입력 → 키보드 단축키 → 모든 �
 
 ### OCR
 
-- `Super+Ctrl+Print` → `argvus ocr`
+- `Super+Ctrl+Print` → `argvus ocr` (영역은 ARGVUS Capture의 텍스트 모드에서 선택)
 - `Super+Ctrl+D` → `argvus dictation toggle`
 - `Super+Ctrl+S` → 화면 읽기 프로그램 (Orca) · `argvus-assistive-tools`
