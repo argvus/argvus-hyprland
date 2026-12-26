@@ -1,6 +1,11 @@
 SUPER + SHIFT + P    ARGVUS Password Generator
 Super + Shift + W · ARGVUS Weather
+Print                Capture an area, window or monitor (ARGVUS Capture)
+SUPER + Print        Capture the focused window
+SUPER + SHIFT + Print    Capture the entire monitor
 SUPER + CTRL + Print    OCR
+SUPER + G            Start, pause or resume the screen recording
+SUPER + SHIFT + G    Stop and save the screen recording
 SUPER + CTRL + D    ARGVUS Dictation
 SUPER + CTRL + S    Screen reader (by Orca) · argvus-assistive-tools
 

@@ -11,16 +11,10 @@ depends=(
   'argvus'
   'argvus-launcher'
   'bash'
-  'gpu-screen-recorder'
   'hyprland>=0.57.0'
-  'hyprshot'
   'jq'
-  'libnotify'
-  'libpulse'
   'procps-ng'
-  'satty'
   'systemd'
-  'xdg-user-dirs'
 )
 optdepends=('argvus-session: session lifecycle controller used by reload keybindings and spaces-switch')
 makedepends=('gcc' 'pkgconf' 'patch' 'hyprland>=0.57.0')

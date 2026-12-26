@@ -1173,9 +1173,9 @@ local _blur_layer_surfaces = {
 -- would show the compositor background around a half-visible spinner at login.
 hl.layer_rule({ match = { namespace = "argvus-loading-theme" }, no_anim = true })
 
--- The slurp selection overlay must leave in one frame. With a layer slide or fade
--- still running, grim captures the closing overlay together with the chosen area.
-hl.layer_rule({ match = { namespace = "selection" }, no_anim = true })
+-- The capture surfaces cover the screen, so they appear and leave in one frame. With
+-- a layer slide or fade still running, a capture or a recording would include them.
+hl.layer_rule({ match = { namespace = "^argvus-capture(-countdown|-frame)?$" }, no_anim = true })
 
 if _blur_enabled then
   if _effect_state("blur_control-center_enabled") ~= false then
@@ -1184,6 +1184,7 @@ if _blur_enabled then
     hl.layer_rule({ match = { namespace = "argvus-web-apps" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-clipboard" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-ocr" }, blur = true, ignore_alpha = 0.01 })
+    hl.layer_rule({ match = { namespace = "argvus-capture-history" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-dictation" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-password-generator" }, blur = true, ignore_alpha = 0.01 })
     hl.layer_rule({ match = { namespace = "argvus-lock-timeout" }, blur = true, ignore_alpha = 0.01 })
@@ -1348,12 +1349,19 @@ hl.window_rule({
 hl.window_rule({
   name = "argvus-tui-applications",
   match = {
-    class = "^argvus-(clipboard|ai-agents|calculator|removable-devices|snippets|web-apps|weather|speech-recognition|ocr|projects|ssh)-tui$",
+    class = "^argvus-(clipboard|ai-agents|calculator|capture|removable-devices|snippets|web-apps|weather|speech-recognition|ocr|projects|ssh)-tui$",
   },
   float = true,
   maximize = false,
   center = true,
   size = "1060 700",
+})
+-- A pinned capture floats over the windows and stays on every workspace.
+hl.window_rule({
+  name = "argvus-capture-pin",
+  match = { class = "^argvus-capture-pin$" },
+  float = true,
+  pin = true,
 })
 -- The wallpaper gallery needs room for three columns of thumbnails.
 hl.window_rule({
@@ -1717,15 +1725,15 @@ end
 _argvus_bind("app.browser", mod .. " + B", hl.dsp.exec_cmd(_browser_cmd))
 
 -- Screen recording --------------------------------------------------------------------------------
-_argvus_bind("record.toggle", mod .. " + G", hl.dsp.exec_cmd("argvus hypr-screenshot --video-full"))
-_argvus_bind("record.stop", mod .. " + SHIFT + G", hl.dsp.exec_cmd("argvus hypr-screenshot --video-full-stop"))
+_argvus_bind("record.toggle", mod .. " + G", hl.dsp.exec_cmd("argvus capture video toggle"))
+_argvus_bind("record.stop", mod .. " + SHIFT + G", hl.dsp.exec_cmd("argvus capture video stop"))
 
 -- Clipboard history -------------------------------------------------------------------------------
 _argvus_bind("system.clipboard", mod .. " + H", hl.dsp.exec_cmd("argvus clipboard"))
 _argvus_bind("app.password_generator", mod .. " + SHIFT + P", hl.dsp.exec_cmd("argvus password-generator"))
 
 -- Screenshot / Print ------------------------------------------------------------------------------
-_argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-region"))
+_argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus capture"))
 local _custom_shortcuts = _load_generated_table("hypr/custom-shortcuts.lua") or {}
 local function _assistive_bind(id, default_keys, command)
   local override = _keybinding_overrides[id]
@@ -1743,8 +1751,8 @@ if _path_exists(_system_config .. "/assistive-tools/keybindings.json") then
   _assistive_bind("dictation.toggle", mod .. " + CTRL + D", "argvus dictation toggle")
   _assistive_bind("screen_reader.toggle", mod .. " + CTRL + S", "argvus screen-reader toggle")
 end
-_argvus_bind("screenshot.window", mod .. " + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-window"))
-_argvus_bind("screenshot.fullscreen", mod .. " + SHIFT + Print", hl.dsp.exec_cmd("argvus hypr-screenshot --image-full"))
+_argvus_bind("screenshot.window", mod .. " + Print", hl.dsp.exec_cmd("argvus capture image window"))
+_argvus_bind("screenshot.fullscreen", mod .. " + SHIFT + Print", hl.dsp.exec_cmd("argvus capture image monitor"))
 
 -- Mode Resize Window (keyboard) -------------------------------------------------------------------
 local _in_resize = false
