@@ -1273,12 +1273,14 @@ hl.window_rule({
   size = "370 420",
   center = true,
 })
--- ARGVUS TODO, ARGVUS Connect, ARGVUS Backup and ARGVUS Wellness open as a
--- window the size of the Control Center, both the GTK window and the terminal interface
--- (`argvus tui-terminal --class argvus-<app>-tui`).
+-- ARGVUS TODO, ARGVUS Connect, ARGVUS Backup, ARGVUS Wellness and ARGVUS Viewer
+-- open as a window the size of the Control Center, both the GTK window and the
+-- terminal interface (`argvus tui-terminal --class argvus-<app>-tui`).
 hl.window_rule({
   name = "argvus-application-windows",
-  match = { class = "^(org\\.argvus\\.(Todo|Connect|Backup|Wellness)|argvus-(todo|connect|backup|wellness)-tui)$" },
+  match = {
+    class = "^(org\\.argvus\\.(Todo|Connect|Backup|Wellness|Viewer)|argvus-(todo|connect|backup|wellness)-tui)$",
+  },
   float = true,
   maximize = false,
   size = "1380 840",
