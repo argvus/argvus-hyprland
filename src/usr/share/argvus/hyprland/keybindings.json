@@ -61,6 +61,7 @@
     {"id":"session.exit","category":"session","description_key":"keybindings.action.exit","keys":"SUPER + escape","action":"argvus-lifecycle"},
     {"id":"session.reload","category":"session","description_key":"keybindings.action.reload","keys":"SUPER + SHIFT + R","action":"argvus sessionctl reload"},
     {"id":"screenshot.region","category":"screenshots","description_key":"keybindings.action.screenshot_region","keys":"Print","action":"argvus capture"},
+    {"id":"screenshot.history","category":"screenshots","description_key":"keybindings.action.screenshot_history","keys":"SHIFT + Print","action":"argvus capture history"},
     {"id":"screenshot.window","category":"screenshots","description_key":"keybindings.action.screenshot_window","keys":"SUPER + Print","action":"argvus capture image window"},
     {"id":"screenshot.fullscreen","category":"screenshots","description_key":"keybindings.action.screenshot_fullscreen","keys":"SUPER + SHIFT + Print","action":"argvus capture image monitor"},
     {"id":"record.toggle","category":"screenshots","description_key":"keybindings.action.record_toggle","keys":"SUPER + G","action":"argvus capture video toggle"},

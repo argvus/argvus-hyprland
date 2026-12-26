@@ -1,6 +1,7 @@
 SUPER + SHIFT + P    ARGVUS Password Generator
 Super + Shift + W · ARGVUS Weather
 Print                Capture an area, window or monitor (ARGVUS Capture)
+SHIFT + Print        Capture history
 SUPER + Print        Capture the focused window
 SUPER + SHIFT + Print    Capture the entire monitor
 SUPER + CTRL + Print    OCR

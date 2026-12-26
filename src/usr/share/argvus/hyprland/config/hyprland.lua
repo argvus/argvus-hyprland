@@ -1734,6 +1734,7 @@ _argvus_bind("app.password_generator", mod .. " + SHIFT + P", hl.dsp.exec_cmd("a
 
 -- Screenshot / Print ------------------------------------------------------------------------------
 _argvus_bind("screenshot.region", "Print", hl.dsp.exec_cmd("argvus capture"))
+_argvus_bind("screenshot.history", "SHIFT + Print", hl.dsp.exec_cmd("argvus capture history"))
 local _custom_shortcuts = _load_generated_table("hypr/custom-shortcuts.lua") or {}
 local function _assistive_bind(id, default_keys, command)
   local override = _keybinding_overrides[id]
