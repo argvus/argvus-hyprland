@@ -178,9 +178,9 @@ argvus_window_mode = dofile("''' + str(ROOT / "src/usr/share/argvus/hyprland/lua
                     self.assertEqual(idle.wait(timeout=5), 0)
                     cli("windows", "close-titlebar", active_address)
 
-                    def kitty_confirmation():
+                    def kitty_confirmation(process=active):
                         result = subprocess.run(
-                            ["ps", "-o", "args=", "--ppid", str(active.pid)],
+                            ["ps", "-o", "args=", "--ppid", str(process.pid)],
                             capture_output=True, text=True,
                         )
                         return "Are you sure you want to close this OS Window?" in result.stdout
@@ -208,6 +208,26 @@ argvus_window_mode = dofile("''' + str(ROOT / "src/usr/share/argvus/hyprland/lua
                     ordinary = spawn([*kitty_args, "-o", "confirm_os_window_close=0", "sleep", "60"])
                     cli("windows", "close", kitty_window(ordinary))
                     self.assertEqual(ordinary.wait(timeout=5), 0)
+
+                    # The launcher marks single-application windows with their class.
+                    # A Kitty that only inherits another window's mark still asks.
+                    def marked_window(window_class):
+                        process = spawn(["env", f"ARGVUS_APP_WINDOW={window_class}",
+                                         *kitty_args, "sleep", "60"])
+                        address = kitty_window(process)
+                        until(lambda: (root / "argvus-kitty" / f"{process.pid}.sock").is_socket())
+                        return process, address
+
+                    application, application_address = marked_window("argvus-test-kitty")
+                    cli("windows", "close-titlebar", application_address)
+                    self.assertEqual(application.wait(timeout=5), 0)
+
+                    nested, nested_address = marked_window("argvus-other-app")
+                    cli("windows", "close-titlebar", nested_address)
+                    until(lambda: kitty_confirmation(nested))
+                    self.assertIsNone(nested.poll())
+                    nested.terminate()
+                    nested.wait(timeout=5)
                 # Taskbar clicks focus an inactive window, minimize the active
                 # one, then restore it. Explicit activate never minimizes.
                 def click_normal():
