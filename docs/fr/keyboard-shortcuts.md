@@ -85,6 +85,8 @@ Le tableau liste les raccourcis du manifeste de base (`/usr/share/argvus/hyprlan
 | `SUPER + Right mouse button (mouse:273)` | Mode redimensionnement de la fenêtre (fenêtre flottante uniquement) |
 | `SUPER + R` | Entrer en mode redimensionnement de la fenêtre (fenêtre flottante uniquement) |
 
+Les applications ARGVUS se ferment immédiatement. Les terminaux, les agents d'IA et les gestionnaires de fichiers de terminal demandent confirmation tant qu'une tâche est en cours.
+
 ### Applications
 
 | Raccourci | Description |

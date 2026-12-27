@@ -88,6 +88,8 @@ Tablo, temel manifestonun (`/usr/share/argvus/hyprland/keybindings.json`) varsay
 | `SUPER + Right mouse button (mouse:273)` | Pencere yeniden boyutlandırma modu (yalnızca kayan pencere) |
 | `SUPER + R` | Pencere yeniden boyutlandırma moduna girin (yalnızca kayan pencere) |
 
+ARGVUS uygulamaları hemen kapanır. Terminaller, yapay zekâ ajanları ve terminal dosya yöneticileri, bir şey çalışırken kapatmadan önce onay ister.
+
 ### Uygulamalar
 
 | Kısayol | Açıklama |

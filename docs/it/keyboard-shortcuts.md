@@ -85,6 +85,8 @@ La tabella elenca i collegamenti del manifesto base (`/usr/share/argvus/hyprland
 | `SUPER + Right mouse button (mouse:273)` | Modalità ridimensionamento finestra (solo finestra flottante) |
 | `SUPER + R` | Entra in modalità ridimensionamento finestra (solo finestra flottante) |
 
+Le applicazioni ARGVUS si chiudono subito. Terminali, agenti IA e gestori di file da terminale chiedono conferma mentre è in esecuzione un'attività.
+
 ### Applicazioni
 
 | Scorciatoia | Descrizione |

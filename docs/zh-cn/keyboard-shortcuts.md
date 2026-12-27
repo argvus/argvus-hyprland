@@ -85,6 +85,8 @@ description: 查找 ARGVUS Hyprland 配置提供的快捷键。
 | `SUPER + Right mouse button (mouse:273)` | 窗口调整大小模式（仅浮动窗口） |
 | `SUPER + R` | 进入窗口调整大小模式（仅浮动窗口） |
 
+ARGVUS 应用会立即关闭。终端、AI 代理和终端文件管理器在有任务运行时会先要求确认。
+
 ### 应用程序
 
 | 快捷键 | 描述 |

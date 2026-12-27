@@ -86,6 +86,8 @@ Bảng liệt kê các phím liên kết của tệp cơ sở (`/usr/share/argvu
 | `SUPER + Right mouse button (mouse:273)` | Chế độ thay đổi kích thước cửa sổ (chỉ cửa sổ nổi) |
 | `SUPER + R` | Vào chế độ thay đổi kích thước cửa sổ (chỉ cửa sổ nổi) |
 
+Các ứng dụng ARGVUS đóng ngay lập tức. Thiết bị đầu cuối, tác nhân AI và trình quản lý tệp trong thiết bị đầu cuối sẽ yêu cầu xác nhận khi có tác vụ đang chạy.
+
 ### Ứng dụng
 
 | Phím tắt | Mô tả |

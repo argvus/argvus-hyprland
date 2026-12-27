@@ -85,6 +85,8 @@ Die Tabelle listet die Belegungen des Basismanifests (`/usr/share/argvus/hyprlan
 | `SUPER + Right mouse button (mouse:273)` | Fenstergrößenmodus (nur schwebendes Fenster) |
 | `SUPER + R` | Fenstergrößenmodus eingeben (nur schwebendes Fenster) |
 
+ARGVUS-Anwendungen schließen sofort. Terminals, KI-Agenten und Terminal-Dateimanager fragen vor dem Schließen nach einer Bestätigung, solange etwas läuft.
+
 ### Anwendungen
 
 | Tastenkürzel | Beschreibung |

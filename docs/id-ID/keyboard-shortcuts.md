@@ -88,6 +88,8 @@ Tabel ini mencantumkan pengikatan dari manifest dasar (`/usr/share/argvus/hyprla
 | `SUPER + Right mouse button (mouse:273)` | Mode pengubahan ukuran jendela (hanya jendela mengambang) |
 | `SUPER + R` | Masuk ke mode pengubahan ukuran jendela (hanya jendela mengambang) |
 
+Aplikasi ARGVUS langsung tertutup. Terminal, agen AI, dan pengelola berkas terminal meminta konfirmasi selama ada proses yang sedang berjalan.
+
 ### Aplikasi
 
 | Pintasan | Deskripsi |

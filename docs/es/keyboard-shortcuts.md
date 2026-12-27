@@ -85,6 +85,8 @@ La tabla enumera las combinaciones del manifiesto base (`/usr/share/argvus/hyprl
 | `SUPER + Right mouse button (mouse:273)` | Modo de cambio de tamaño de ventana (solo ventana flotante) |
 | `SUPER + R` | Entrar en modo de cambio de tamaño de ventana (solo ventana flotante) |
 
+Las aplicaciones de ARGVUS se cierran de inmediato. Las terminales, los agentes de IA y los gestores de archivos de terminal piden confirmación mientras hay algo en ejecución.
+
 ### Aplicaciones
 
 | Atajo | Descripción |

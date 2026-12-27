@@ -88,6 +88,8 @@ The table lists the bindings of the base manifest (`/usr/share/argvus/hyprland/k
 | `SUPER + Right mouse button (mouse:273)` | Window resize mode (floating window only) |
 | `SUPER + R` | Enter window resize mode (floating window only) |
 
+ARGVUS applications, such as Control Center, Password Generator and System Monitor, close at once. Terminals, AI agents and terminal file managers ask for confirmation while something is running.
+
 ### Applications
 
 | Shortcut | Description |

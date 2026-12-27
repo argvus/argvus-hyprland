@@ -88,6 +88,8 @@ A tabela lista os atalhos do manifesto base (`/usr/share/argvus/hyprland/keybind
 | `SUPER + Right mouse button (mouse:273)` | Modo redimensionar janela (apenas flutuante) |
 | `SUPER + R` | Entrar modo redimensionar janela (apenas flutuante) |
 
+As aplicações do ARGVUS fecham de imediato. Os terminais, os agentes de IA e os gestores de ficheiros de terminal pedem confirmação enquanto algo estiver em execução.
+
 ### Aplicações
 
 | Atalho | Descrição |
