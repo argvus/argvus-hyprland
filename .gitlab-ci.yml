@@ -2,7 +2,7 @@
 # .github/workflows/.
 include:
   - project: orbitbits/packaging
-    ref: feat/gitlab-ci
+    ref: main
     file: /ci/gitlab/arch-package.yml
     inputs:
       pkgbuild_dir: packaging/arch/remote
