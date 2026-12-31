@@ -46,3 +46,5 @@ mapfile
 orbitbits
 ORBITBITS
 stylua
+checkdepends
+luac
