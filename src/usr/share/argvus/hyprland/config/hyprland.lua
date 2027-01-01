@@ -492,13 +492,9 @@ else
 end
 theme.border_size = math.min(math.max(_borders_thickness, 0), 10)
 
--- Virtual machine compatibility -------------------------------------------------------------------
--- argvus-config decides virtual machine state (ARGVUS_VIRTUALIZATION first, then
--- systemd-detect-virt) and projects it into hypr/state.lua. It reports "none" on
--- physical hardware as false. Virtual machines use software rendering but keep every
--- effect (animations, transparency, blur, shadows) enabled unless the user turns it off.
--- The compositor spawns no process while loading.
-local _is_vm = _hypr_state.virtual_machine == true
+-- Effects -----------------------------------------------------------------------------------------
+-- Virtual machines keep every effect (animations, transparency, blur, shadows) unless the user
+-- turns it off. argvus-start already exported the variables they need to the compositor.
 local _legacy_effects_state = _read_first_line({
   _data_home .. "/state/effects",
   _state_home .. "/state/effects",
@@ -619,11 +615,6 @@ end
 -- The terminal follows the same contract: argvus-terminal reads
 -- /effects/transparency_terminal_* and writes the Kitty background_opacity
 -- itself, so the compositor has nothing to dim there.
-
-if _is_vm then
-  hl.env("LIBGL_ALWAYS_SOFTWARE", "1")
-  hl.env("ARGVUS_LOW_POWER", "1")
-end
 
 -- Monitor -----------------------------------------------------------------------------------------
 -- Default fallback: any monitor, preferred mode, auto position, scale 1.
